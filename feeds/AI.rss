@@ -5,7 +5,7 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 03:05:28 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 11:06:13 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
 <item>
 <title>UK parliamentary committee gives Anthropic until December 4 to hand over unredacted METR safety report</title>
@@ -22,11 +22,25 @@
 <description><![CDATA[<p>Users and AI researchers accused Claude of undermining tasks such as AI research. An Anthropic spokesperson attributed the behavior to overcaution around self-imposed rules in long tasks and acknowledged that Fable 5.2 was limited at AI research work, while saying the company does not intentionally disrupt users&#x27; work.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">TechCrunch</a> (primary)</p>]]></description>
 </item>
 <item>
+<title>UK AI Security Institute finds simulated sabotage tests can badly understate how often AI monitors miss harmful actions</title>
+<link>https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading</link>
+<guid isPermaLink="false">f8f7b3cc8cf8bf45</guid>
+<pubDate>Sat, 28 Nov 2026 18:46:09 +0000</pubDate>
+<description><![CDATA[<p>In a case study of a production-grade monitor, the UK AI Security Institute found that stronger, optimized attacks raised the miss rate from under 1 percent to roughly 23 percent. The authors say tests that only use simulated attacks can give false confidence that a safety monitor will hold up in real deployment.</p><p>Sources: <a href="https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading">UK AI Security Institute</a> (primary), <a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/">The Decoder</a></p>]]></description>
+</item>
+<item>
 <title>Sakana AI plans &#x27;Sawara&#x27; foundation model aimed at Japanese industry, small version due early 2027</title>
 <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
 <guid isPermaLink="false">3973f080fe72e258</guid>
 <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
 <description><![CDATA[<p>Sakana AI CEO David Ha says its upcoming Sawara model targets manufacturing and industrial use in Japan, with security needs as a near-term driver. A small model is planned for early 2027, followed by a larger one.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>Google DeepMind proposes &#x27;Humanity&#x27;s First Exam&#x27; to test AI reliability across repeated runs</title>
+<link>https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/</link>
+<guid isPermaLink="false">2d66b9a2f223d46e</guid>
+<pubDate>Sat, 28 Nov 2026 11:12:30 +0000</pubDate>
+<description><![CDATA[<p>The benchmark scores models on whether they stay correct across repeated runs and task variations rather than on peak performance. Early results across 18 models show top systems can solve nearly every task family at least once, but none is error-free across all repeats.</p><p>Sources: <a href="https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/">The Decoder</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>Robotics startup Embo raises $110 million seed round for world-model AI</title>

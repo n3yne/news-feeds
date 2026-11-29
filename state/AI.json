@@ -1334,6 +1334,64 @@
     "user",
     "work"
    ]
+  },
+  {
+   "id": "f8f7b3cc8cf8bf45",
+   "title": "UK AI Security Institute finds simulated sabotage tests can badly understate how often AI monitors miss harmful actions",
+   "description": "In a case study of a production-grade monitor, the UK AI Security Institute found that stronger, optimized attacks raised the miss rate from under 1 percent to roughly 23 percent. The authors say tests that only use simulated attacks can give false confidence that a safety monitor will hold up in real deployment.",
+   "link": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+   "source_name": "UK AI Security Institute",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+    }
+   ],
+   "published": "2026-11-28T18:46:09+00:00",
+   "added": "2026-11-29T11:06:13+00:00",
+   "tokens": [
+    "actions",
+    "ai",
+    "badly",
+    "can",
+    "finds",
+    "harmful",
+    "how",
+    "institute",
+    "miss",
+    "monitors",
+    "often",
+    "sabotage",
+    "security",
+    "simulated",
+    "tests",
+    "uk",
+    "understate"
+   ]
+  },
+  {
+   "id": "2d66b9a2f223d46e",
+   "title": "Google DeepMind proposes 'Humanity's First Exam' to test AI reliability across repeated runs",
+   "description": "The benchmark scores models on whether they stay correct across repeated runs and task variations rather than on peak performance. Early results across 18 models show top systems can solve nearly every task family at least once, but none is error-free across all repeats.",
+   "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "source_name": "The Decoder",
+   "sources": [],
+   "published": "2026-11-28T11:12:30+00:00",
+   "added": "2026-11-29T11:06:13+00:00",
+   "tokens": [
+    "across",
+    "ai",
+    "deepmind",
+    "exam",
+    "first",
+    "google",
+    "humanity",
+    "proposes",
+    "reliability",
+    "repeated",
+    "runs",
+    "test"
+   ]
   }
  ]
 }
