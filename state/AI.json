@@ -1284,6 +1284,56 @@
     "parameter",
     "sources"
    ]
+  },
+  {
+   "id": "eb35ff7f0def1417",
+   "title": "UK parliamentary committee gives Anthropic until December 4 to hand over unredacted METR safety report",
+   "description": "The House of Commons science and trade committee, chaired by Liam Byrne, wants an unredacted copy of METR's November 5 assessment plus a written reason for each cut. METR says Anthropic removed most of the evidence it found most informative; Anthropic says the redactions protect confidential information that could speed up rival developers.",
+   "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "source_name": "The Decoder",
+   "sources": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/uk-committee-gives-anthropic-a-week-to-unredact-metr-report"
+    }
+   ],
+   "published": "2026-11-28T23:00:00+00:00",
+   "added": "2026-11-29T03:05:28+00:00",
+   "tokens": [
+    "anthropic",
+    "committee",
+    "december",
+    "gives",
+    "hand",
+    "metr",
+    "parliamentary",
+    "report",
+    "safety",
+    "uk",
+    "unredacted",
+    "until"
+   ]
+  },
+  {
+   "id": "7441c59b5063247a",
+   "title": "Anthropic denies Claude is trained to sabotage work after user and researcher complaints",
+   "description": "Users and AI researchers accused Claude of undermining tasks such as AI research. An Anthropic spokesperson attributed the behavior to overcaution around self-imposed rules in long tasks and acknowledged that Fable 5.2 was limited at AI research work, while saying the company does not intentionally disrupt users' work.",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-11-28T20:45:00+00:00",
+   "added": "2026-11-29T03:05:28+00:00",
+   "tokens": [
+    "anthropic",
+    "claude",
+    "complaints",
+    "denies",
+    "researcher",
+    "sabotage",
+    "trained",
+    "user",
+    "work"
+   ]
   }
  ]
 }

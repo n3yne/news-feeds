@@ -5,8 +5,22 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 01:07:19 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 03:05:28 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>UK parliamentary committee gives Anthropic until December 4 to hand over unredacted METR safety report</title>
+<link>https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/</link>
+<guid isPermaLink="false">eb35ff7f0def1417</guid>
+<pubDate>Sat, 28 Nov 2026 23:00:00 +0000</pubDate>
+<description><![CDATA[<p>The House of Commons science and trade committee, chaired by Liam Byrne, wants an unredacted copy of METR&#x27;s November 5 assessment plus a written reason for each cut. METR says Anthropic removed most of the evidence it found most informative; Anthropic says the redactions protect confidential information that could speed up rival developers.</p><p>Sources: <a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/">The Decoder</a> (primary), <a href="https://aiweekly.co/alerts/uk-committee-gives-anthropic-a-week-to-unredact-metr-report">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic denies Claude is trained to sabotage work after user and researcher complaints</title>
+<link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+<guid isPermaLink="false">7441c59b5063247a</guid>
+<pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
+<description><![CDATA[<p>Users and AI researchers accused Claude of undermining tasks such as AI research. An Anthropic spokesperson attributed the behavior to overcaution around self-imposed rules in long tasks and acknowledged that Fable 5.2 was limited at AI research work, while saying the company does not intentionally disrupt users&#x27; work.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">TechCrunch</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>Sakana AI plans &#x27;Sawara&#x27; foundation model aimed at Japanese industry, small version due early 2027</title>
 <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
