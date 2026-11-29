@@ -5,7 +5,7 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 19:06:16 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 01:07:19 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
 <item>
 <title>Sakana AI plans &#x27;Sawara&#x27; foundation model aimed at Japanese industry, small version due early 2027</title>
@@ -13,6 +13,27 @@
 <guid isPermaLink="false">3973f080fe72e258</guid>
 <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
 <description><![CDATA[<p>Sakana AI CEO David Ha says its upcoming Sawara model targets manufacturing and industrial use in Japan, with security needs as a near-term driver. A small model is planned for early 2027, followed by a larger one.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>Robotics startup Embo raises $110 million seed round for world-model AI</title>
+<link>https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</link>
+<guid isPermaLink="false">964c87b5f05255b6</guid>
+<pubDate>Sat, 28 Nov 2026 10:48:00 +0000</pubDate>
+<description><![CDATA[<p>Embo is building world-model AI for robots and has secured a $110 million seed round, The Decoder reports.</p><p>Sources: <a href="https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/">The Decoder</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Ant Group open-sources LingSante-3.1-flash, a 560B-parameter medical MoE model</title>
+<link>https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/</link>
+<guid isPermaLink="false">ae4039eff4967e39</guid>
+<pubDate>Sat, 28 Nov 2026 09:45:00 +0000</pubDate>
+<description><![CDATA[<p>The MIT-licensed open-weight model activates 25B parameters per token and supports a 1M-token context window. It targets medical AI use cases.</p><p>Sources: <a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">MarkTechPost</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Anthropic shares close above $83 IPO price after two sessions below it</title>
+<link>https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/</link>
+<guid isPermaLink="false">171e0978b51153cf</guid>
+<pubDate>Sat, 28 Nov 2026 03:36:00 +0000</pubDate>
+<description><![CDATA[<p>Anthropic&#x27;s stock finished above its $83 offering price after dipping under it in the prior two sessions, according to Unite AI. The recovery follows the company&#x27;s record Nasdaq debut earlier this month.</p><p>Sources: <a href="https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/">Unite.AI</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>Bloomberg traces restricted Nvidia GB300 rack at Chinese data center to Gigabyte</title>

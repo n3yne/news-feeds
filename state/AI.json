@@ -1216,6 +1216,74 @@
     "sber",
     "under"
    ]
+  },
+  {
+   "id": "171e0978b51153cf",
+   "title": "Anthropic shares close above $83 IPO price after two sessions below it",
+   "description": "Anthropic's stock finished above its $83 offering price after dipping under it in the prior two sessions, according to Unite AI. The recovery follows the company's record Nasdaq debut earlier this month.",
+   "link": "https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/",
+   "source_name": "Unite.AI",
+   "sources": [],
+   "published": "2026-11-28T03:36:00+00:00",
+   "added": "2026-11-29T01:07:19+00:00",
+   "tokens": [
+    "83",
+    "above",
+    "anthropic",
+    "below",
+    "close",
+    "ipo",
+    "price",
+    "sessions",
+    "shares",
+    "two"
+   ]
+  },
+  {
+   "id": "964c87b5f05255b6",
+   "title": "Robotics startup Embo raises $110 million seed round for world-model AI",
+   "description": "Embo is building world-model AI for robots and has secured a $110 million seed round, The Decoder reports.",
+   "link": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+   "source_name": "The Decoder",
+   "sources": [],
+   "published": "2026-11-28T10:48:00+00:00",
+   "added": "2026-11-29T01:07:19+00:00",
+   "tokens": [
+    "110",
+    "ai",
+    "embo",
+    "million",
+    "model",
+    "raises",
+    "robotics",
+    "round",
+    "seed",
+    "startup",
+    "world"
+   ]
+  },
+  {
+   "id": "ae4039eff4967e39",
+   "title": "Ant Group open-sources LingSante-3.1-flash, a 560B-parameter medical MoE model",
+   "description": "The MIT-licensed open-weight model activates 25B parameters per token and supports a 1M-token context window. It targets medical AI use cases.",
+   "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+   "source_name": "MarkTechPost",
+   "sources": [],
+   "published": "2026-11-28T09:45:00+00:00",
+   "added": "2026-11-29T01:07:19+00:00",
+   "tokens": [
+    "560b",
+    "ant",
+    "flash",
+    "group",
+    "lingsante",
+    "medical",
+    "model",
+    "moe",
+    "open",
+    "parameter",
+    "sources"
+   ]
   }
  ]
 }
