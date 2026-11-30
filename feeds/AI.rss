@@ -5,8 +5,29 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 17:06:20 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 19:05:48 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Amazon plans to sell Trainium AI chips directly to outside data centers from late 2027</title>
+<link>https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/</link>
+<guid isPermaLink="false">efc2e26aba94912c</guid>
+<pubDate>Mon, 30 Nov 2026 19:05:48 +0000</pubDate>
+<description><![CDATA[<p>Amazon will begin shipping its Trainium accelerators to other companies&#x27; data centers in late 2027, according to a Bloomberg report. Today the chips can only be rented through AWS, and Amazon is also building tooling to translate PyTorch code to run on Trainium.</p><p>Sources: <a href="https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/">The Decoder</a> (primary), <a href="https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>Google adds a separate setting to keep Search activity out of generative AI training</title>
+<link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
+<guid isPermaLink="false">edc6d3799d6043c0</guid>
+<pubDate>Mon, 30 Nov 2026 19:05:48 +0000</pubDate>
+<description><![CDATA[<p>Users will be able to opt out of having future Search activity used to train generative AI without having to turn off Search history entirely. The control rolls out globally over the coming months.</p><p>Sources: <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google</a> (primary), <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google</a>, <a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>Indian AI app-builder Rocket shuts down after investors cancel funding round</title>
+<link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
+<guid isPermaLink="false">bd47087ce50da699</guid>
+<pubDate>Mon, 30 Nov 2026 19:05:48 +0000</pubDate>
+<description><![CDATA[<p>Rocket, a Lovable and Replit rival backed by Accel and Salesforce Ventures, is closing after investors pulled a planned round. The startup reportedly has only months of runway left.</p><p>Sources: <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">TechCrunch</a></p>]]></description>
+</item>
 <item>
 <title>Google and Molecule.one use Gemini 4 and an autonomous lab to discover a new nitrogen-removal chemical reaction</title>
 <link>https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1</link>

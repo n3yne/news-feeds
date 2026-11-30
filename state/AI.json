@@ -1709,6 +1709,95 @@
     "removal",
     "use"
    ]
+  },
+  {
+   "id": "efc2e26aba94912c",
+   "title": "Amazon plans to sell Trainium AI chips directly to outside data centers from late 2027",
+   "description": "Amazon will begin shipping its Trainium accelerators to other companies' data centers in late 2027, according to a Bloomberg report. Today the chips can only be rented through AWS, and Amazon is also building tooling to translate PyTorch code to run on Trainium.",
+   "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+   "source_name": "The Decoder",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+    }
+   ],
+   "published": "2026-11-30T19:05:48+00:00",
+   "added": "2026-11-30T19:05:48+00:00",
+   "tokens": [
+    "2027",
+    "ai",
+    "amazon",
+    "centers",
+    "chips",
+    "data",
+    "directly",
+    "late",
+    "outside",
+    "plans",
+    "sell",
+    "trainium"
+   ]
+  },
+  {
+   "id": "edc6d3799d6043c0",
+   "title": "Google adds a separate setting to keep Search activity out of generative AI training",
+   "description": "Users will be able to opt out of having future Search activity used to train generative AI without having to turn off Search history entirely. The control rolls out globally over the coming months.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source_name": "Google",
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    }
+   ],
+   "published": "2026-11-30T19:05:48+00:00",
+   "added": "2026-11-30T19:05:48+00:00",
+   "tokens": [
+    "activity",
+    "adds",
+    "ai",
+    "generative",
+    "google",
+    "keep",
+    "out",
+    "search",
+    "separate",
+    "setting",
+    "training"
+   ]
+  },
+  {
+   "id": "bd47087ce50da699",
+   "title": "Indian AI app-builder Rocket shuts down after investors cancel funding round",
+   "description": "Rocket, a Lovable and Replit rival backed by Accel and Salesforce Ventures, is closing after investors pulled a planned round. The startup reportedly has only months of runway left.",
+   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    }
+   ],
+   "published": "2026-11-30T19:05:48+00:00",
+   "added": "2026-11-30T19:05:48+00:00",
+   "tokens": [
+    "ai",
+    "app",
+    "builder",
+    "cancel",
+    "down",
+    "funding",
+    "indian",
+    "investors",
+    "rocket",
+    "round",
+    "shuts"
+   ]
   }
  ]
 }
