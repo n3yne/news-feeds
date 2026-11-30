@@ -5,8 +5,15 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 19:05:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 21:05:50 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Historian uses pre-release OpenAI model to identify artist of anonymous 1808 sketchbook</title>
+<link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
+<guid isPermaLink="false">c8cabeee555b2f5a</guid>
+<pubDate>Mon, 30 Nov 2026 20:09:00 +0000</pubDate>
+<description><![CDATA[<p>A Wilfrid Laurier historian with early access to OpenAI&#x27;s latest model found the likely artist, a French nobleman, in about 20 minutes by following a lead from a 2014 thesis footnote. He confirmed it from a diary entry and cautions AI is not ready for high-level historical interpretation.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a></p>]]></description>
+</item>
 <item>
 <title>Amazon plans to sell Trainium AI chips directly to outside data centers from late 2027</title>
 <link>https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/</link>
@@ -48,6 +55,34 @@
 <guid isPermaLink="false">e357eaaae9c80a4c</guid>
 <pubDate>Mon, 30 Nov 2026 15:59:00 +0000</pubDate>
 <description><![CDATA[<p>Anthropic pushed pretraining of its next model from November to January to improve weight security and alignment, and moved more than 100 technical staff to safety work. Dario Amodei&#x27;s essay also proposes a 60 to 90 day legal waiting period and agency-set capability thresholds that could block training or deployment.</p><p>Sources: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario Amodei</a> (primary), <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch</a>, <a href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>Apple signs news publisher deals to feed Siri AI answers</title>
+<link>https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</link>
+<guid isPermaLink="false">51c9434796862cd6</guid>
+<pubDate>Mon, 30 Nov 2026 15:05:00 +0000</pubDate>
+<description><![CDATA[<p>Apple announced partnerships with more than 20 publishers, including AP, BBC, CNN and The Guardian, so Siri AI can give more current answers with links to sources. Terms were not disclosed and more publishers will be added.</p><p>Sources: <a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/">Apple Newsroom</a> (primary), <a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>UK prime minister says DWP cyberattack was enabled by AI tools</title>
+<link>https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/</link>
+<guid isPermaLink="false">92199d73ac520fe0</guid>
+<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
+<description><![CDATA[<p>The UK PM confirmed that the November 26-27 attack that took Universal Credit and state-pension services offline used AI tools. Benefit payments continued and no data theft has been evidenced so far.</p><p>Sources: <a href="https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/">City AM</a> (primary), <a href="https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/">City AM</a></p>]]></description>
+</item>
+<item>
+<title>EU Commission commits Europe to 15% of global computing capacity by 2030</title>
+<link>https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/</link>
+<guid isPermaLink="false">857988e9f0495dc2</guid>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+<description><![CDATA[<p>A Commission policy document sets a target for Europe to hold 15 percent of global computing capacity by 2030, with a progress review planned for March 2027.</p><p>Sources: <a href="https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/">Eunews</a> (primary), <a href="https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/">Eunews</a></p>]]></description>
+</item>
+<item>
+<title>Nuvacore raises $200M+ Series A for Arm-based data-center CPUs at $2.2B valuation</title>
+<link>https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm</link>
+<guid isPermaLink="false">aed1dd0cd32ccf07</guid>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+<description><![CDATA[<p>The startup, founded by former Nuvia-era chip engineers, closed a round led by Coatue to build Arm-based CPUs for AI data centers.</p><p>Sources: <a href="https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm">Axios</a> (primary), <a href="https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm">Axios</a></p>]]></description>
 </item>
 <item>
 <title>AWS adds AI-native Docs, Sheets and Slides to its Quick workspace</title>
