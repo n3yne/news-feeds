@@ -1543,6 +1543,50 @@
     "shared",
     "them"
    ]
+  },
+  {
+   "id": "10b8490d824c7421",
+   "title": "Cryptographers form incident review group after rumors AI labs broke encryption",
+   "description": "Twenty-one cryptographers have set up a Cryptography Incident Review Group to examine online claims that AI labs achieved a practical break of encryption. No public evidence has confirmed such a break so far.",
+   "link": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+   "source_name": "CyberScoop",
+   "sources": [],
+   "published": "2026-11-29T20:00:00+00:00",
+   "added": "2026-11-30T13:07:03+00:00",
+   "tokens": [
+    "ai",
+    "broke",
+    "cryptographers",
+    "encryption",
+    "form",
+    "group",
+    "incident",
+    "labs",
+    "review",
+    "rumors"
+   ]
+  },
+  {
+   "id": "51222a26b785a90c",
+   "title": "Google DeepMind executive credits recursive self-improvement for recent Gemini gains",
+   "description": "Koray Kavukcuoglu told the Financial Times that recursive self-improvement is behind the capability jump seen across four Gemini models released in recent months.",
+   "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+   "source_name": "Financial Times",
+   "sources": [],
+   "published": "2026-11-29T20:00:00+00:00",
+   "added": "2026-11-30T13:07:03+00:00",
+   "tokens": [
+    "credits",
+    "deepmind",
+    "executive",
+    "gains",
+    "gemini",
+    "google",
+    "improvement",
+    "recent",
+    "recursive",
+    "self"
+   ]
   }
  ]
 }

@@ -5,7 +5,7 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 11:06:07 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 13:07:03 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
 <item>
 <title>Google makes Gemini 4 Carbon generally available in its API and apps</title>
@@ -27,6 +27,20 @@
 <guid isPermaLink="false">2fa5b8ed1ab2f97f</guid>
 <pubDate>Mon, 30 Nov 2026 11:06:07 +0000</pubDate>
 <description><![CDATA[<p>A proposed class action claims Nvidia downloaded and seeded pirated books from shadow libraries via BitTorrent and shared roughly 250 million pages with Adobe for a PDF extraction project. The claims are allegations and have not been tested in court.</p><p>Sources: <a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/">TorrentFreak</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Cryptographers form incident review group after rumors AI labs broke encryption</title>
+<link>https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/</link>
+<guid isPermaLink="false">10b8490d824c7421</guid>
+<pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
+<description><![CDATA[<p>Twenty-one cryptographers have set up a Cryptography Incident Review Group to examine online claims that AI labs achieved a practical break of encryption. No public evidence has confirmed such a break so far.</p><p>Sources: <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">CyberScoop</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Google DeepMind executive credits recursive self-improvement for recent Gemini gains</title>
+<link>https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1</link>
+<guid isPermaLink="false">51222a26b785a90c</guid>
+<pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
+<description><![CDATA[<p>Koray Kavukcuoglu told the Financial Times that recursive self-improvement is behind the capability jump seen across four Gemini models released in recent months.</p><p>Sources: <a href="https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1">Financial Times</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>Google halts Belgian data center project over permit dispute</title>
