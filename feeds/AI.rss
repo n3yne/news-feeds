@@ -5,8 +5,29 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 03:07:05 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 11:06:07 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Google makes Gemini 4 Carbon generally available in its API and apps</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-4-carbon-now-available</link>
+<guid isPermaLink="false">64d9ccc86ad6ac92</guid>
+<pubDate>Mon, 30 Nov 2026 11:06:07 +0000</pubDate>
+<description><![CDATA[<p>Google opened Gemini 4 Carbon, previously limited to cybersecurity defenders, to developers through the Gemini API and AI Studio, and to AI Ultra subscribers in its apps. Introductory pricing is reported to end November 30.</p><p>Sources: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-4-carbon-now-available">Google</a> (primary), <a href="https://deepmind.google/blog/gemini-4-carbon-is-now-available">Google DeepMind</a></p>]]></description>
+</item>
+<item>
+<title>Nvidia&#x27;s Jensen Huang set to face Congress this week over China and export controls</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
+<guid isPermaLink="false">bb44245f7f58ed95</guid>
+<pubDate>Mon, 30 Nov 2026 11:06:07 +0000</pubDate>
+<description><![CDATA[<p>Huang is scheduled for closed-door House sessions and a public Senate Banking hearing on Thursday, with Nvidia&#x27;s general counsel also appearing in a closed session. Lawmakers are reportedly probing chip-smuggling routes and alleged ties to a suspected Chinese spy.</p><p>Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week">The Verge</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Authors allege Nvidia seeded pirated books and shared them with Adobe in class action</title>
+<link>https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/</link>
+<guid isPermaLink="false">2fa5b8ed1ab2f97f</guid>
+<pubDate>Mon, 30 Nov 2026 11:06:07 +0000</pubDate>
+<description><![CDATA[<p>A proposed class action claims Nvidia downloaded and seeded pirated books from shadow libraries via BitTorrent and shared roughly 250 million pages with Adobe for a PDF extraction project. The claims are allegations and have not been tested in court.</p><p>Sources: <a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/">TorrentFreak</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>Google halts Belgian data center project over permit dispute</title>
 <link>https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row</link>

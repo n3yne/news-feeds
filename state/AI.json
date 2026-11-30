@@ -1473,6 +1473,76 @@
     "stripe",
     "surge"
    ]
+  },
+  {
+   "id": "64d9ccc86ad6ac92",
+   "title": "Google makes Gemini 4 Carbon generally available in its API and apps",
+   "description": "Google opened Gemini 4 Carbon, previously limited to cybersecurity defenders, to developers through the Gemini API and AI Studio, and to AI Ultra subscribers in its apps. Introductory pricing is reported to end November 30.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-4-carbon-now-available",
+   "source_name": "Google",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available"
+    }
+   ],
+   "published": "2026-11-30T11:06:07+00:00",
+   "added": "2026-11-30T11:06:07+00:00",
+   "tokens": [
+    "api",
+    "apps",
+    "available",
+    "carbon",
+    "gemini",
+    "generally",
+    "google",
+    "makes"
+   ]
+  },
+  {
+   "id": "bb44245f7f58ed95",
+   "title": "Nvidia's Jensen Huang set to face Congress this week over China and export controls",
+   "description": "Huang is scheduled for closed-door House sessions and a public Senate Banking hearing on Thursday, with Nvidia's general counsel also appearing in a closed session. Lawmakers are reportedly probing chip-smuggling routes and alleged ties to a suspected Chinese spy.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source_name": "The Verge",
+   "sources": [],
+   "published": "2026-11-30T11:06:07+00:00",
+   "added": "2026-11-30T11:06:07+00:00",
+   "tokens": [
+    "china",
+    "congress",
+    "controls",
+    "export",
+    "face",
+    "huang",
+    "jensen",
+    "nvidia",
+    "set",
+    "week"
+   ]
+  },
+  {
+   "id": "2fa5b8ed1ab2f97f",
+   "title": "Authors allege Nvidia seeded pirated books and shared them with Adobe in class action",
+   "description": "A proposed class action claims Nvidia downloaded and seeded pirated books from shadow libraries via BitTorrent and shared roughly 250 million pages with Adobe for a PDF extraction project. The claims are allegations and have not been tested in court.",
+   "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "source_name": "TorrentFreak",
+   "sources": [],
+   "published": "2026-11-30T11:06:07+00:00",
+   "added": "2026-11-30T11:06:07+00:00",
+   "tokens": [
+    "action",
+    "adobe",
+    "allege",
+    "authors",
+    "books",
+    "class",
+    "nvidia",
+    "pirated",
+    "seeded",
+    "shared",
+    "them"
+   ]
   }
  ]
 }
