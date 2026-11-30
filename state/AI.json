@@ -1587,6 +1587,128 @@
     "recursive",
     "self"
    ]
+  },
+  {
+   "id": "e357eaaae9c80a4c",
+   "title": "Anthropic delays next frontier model pretraining by six weeks and shifts 100+ staff to safety as Amodei urges legislation",
+   "description": "Anthropic pushed pretraining of its next model from November to January to improve weight security and alignment, and moved more than 100 technical staff to safety work. Dario Amodei's essay also proposes a 60 to 90 day legal waiting period and agency-set capability thresholds that could block training or deployment.",
+   "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "source_name": "Dario Amodei",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+    }
+   ],
+   "published": "2026-11-30T15:59:00+00:00",
+   "added": "2026-11-30T17:06:20+00:00",
+   "tokens": [
+    "100",
+    "amodei",
+    "anthropic",
+    "delays",
+    "frontier",
+    "legislation",
+    "model",
+    "next",
+    "pretraining",
+    "safety",
+    "shifts",
+    "six",
+    "staff",
+    "urges",
+    "weeks"
+   ]
+  },
+  {
+   "id": "5f048030b85f3562",
+   "title": "Nvidia adds compliance and security chiefs and requires non-US neoclouds to run GPU fleet monitoring software",
+   "description": "Nvidia announced expanded export-control and national security programs, including new chief compliance and chief security officer roles. All non-US neocloud customers must use its open-source Fleet Intelligence software, whose attestation data could help regulators verify GPU locations, ahead of Jensen Huang's congressional testimony this week.",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+   "source_name": "Nvidia",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    }
+   ],
+   "published": "2026-11-30T16:15:00+00:00",
+   "added": "2026-11-30T17:06:20+00:00",
+   "tokens": [
+    "adds",
+    "chiefs",
+    "compliance",
+    "fleet",
+    "gpu",
+    "monitoring",
+    "neoclouds",
+    "non",
+    "nvidia",
+    "requires",
+    "run",
+    "security",
+    "software",
+    "us"
+   ]
+  },
+  {
+   "id": "f1a2d46377aa272d",
+   "title": "AWS adds AI-native Docs, Sheets and Slides to its Quick workspace",
+   "description": "Amazon Web Services unveiled Quick Docs, Quick Sheets and Quick Slides, where AI agents can edit, comment and make tracked changes alongside users. Quick Docs enters preview in December, the other two follow in January 2027, and AWS Quick starts at $20 per user per month.",
+   "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+   "source_name": "Amazon",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    }
+   ],
+   "published": "2026-11-30T13:47:00+00:00",
+   "added": "2026-11-30T17:06:20+00:00",
+   "tokens": [
+    "adds",
+    "ai",
+    "aws",
+    "docs",
+    "native",
+    "quick",
+    "sheets",
+    "slides",
+    "workspace"
+   ]
+  },
+  {
+   "id": "ae051d696072fe58",
+   "title": "Google and Molecule.one use Gemini 4 and an autonomous lab to discover a new nitrogen-removal chemical reaction",
+   "description": "Gemini 4 Argon paired with Molecule.one's platform and a robotic lab proposed and refined a one-pot reaction that deletes a nitrogen atom to join two building blocks, working across a broad range of compounds within about a month. Human researchers still caught a missed ingredient incompatibility and some misread citations; a preprint is on ChemRxiv.",
+   "link": "https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1",
+   "source_name": "ChemRxiv",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    }
+   ],
+   "published": "2026-11-30T17:00:00+00:00",
+   "added": "2026-11-30T17:06:20+00:00",
+   "tokens": [
+    "autonomous",
+    "chemical",
+    "discover",
+    "gemini",
+    "google",
+    "lab",
+    "molecule",
+    "nitrogen",
+    "one",
+    "reaction",
+    "removal",
+    "use"
+   ]
   }
  ]
 }
