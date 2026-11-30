@@ -5,8 +5,29 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 11:06:13 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 03:07:05 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Google halts Belgian data center project over permit dispute</title>
+<link>https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row</link>
+<guid isPermaLink="false">4f65b7da14f090ef</guid>
+<pubDate>Sun, 29 Nov 2026 15:34:00 +0000</pubDate>
+<description><![CDATA[<p>Work on Google&#x27;s planned data center in Farciennes, Wallonia, has stopped after local officials said the site lacked the proper permit. Google confirmed the halt to Politico.</p><p>Sources: <a href="https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row">The Next Web</a> (primary), <a href="https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row">The Next Web</a></p>]]></description>
+</item>
+<item>
+<title>China Telecom trains open-weight AI model entirely on Huawei Ascend chips</title>
+<link>https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs</link>
+<guid isPermaLink="false">f3ccb7247af21c54</guid>
+<pubDate>Sun, 29 Nov 2026 12:58:00 +0000</pubDate>
+<description><![CDATA[<p>A technical paper from China Telecom describes an open-weight model trained wholly on Huawei Ascend hardware, as US export curbs tighten. It is presented as evidence that Chinese labs can reduce reliance on Nvidia chips.</p><p>Sources: <a href="https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs">South China Morning Post</a> (primary), <a href="https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs">South China Morning Post</a></p>]]></description>
+</item>
+<item>
+<title>Stripe data shows AI shopping agents driving Black Friday spending surge</title>
+<link>https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/</link>
+<guid isPermaLink="false">9c2950516e79173b</guid>
+<pubDate>Sun, 29 Nov 2026 11:12:00 +0000</pubDate>
+<description><![CDATA[<p>Stripe figures indicate agent-driven transaction volume rose 36% over the previous record and weekly spending nearly doubled. Some shoppers let agents spend more than $10,000.</p><p>Sources: <a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/">The Decoder</a> (primary), <a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/">The Decoder</a></p>]]></description>
+</item>
 <item>
 <title>UK parliamentary committee gives Anthropic until December 4 to hand over unredacted METR safety report</title>
 <link>https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/</link>
