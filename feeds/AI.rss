@@ -5,8 +5,15 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 13:06:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 19:05:57 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>EU deadline nears for machine-readable marking of AI-generated content under AI Act Article 50</title>
+<link>https://artificialintelligenceact.eu/article/50/</link>
+<guid isPermaLink="false">b016c806ed2f8518</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[<p>Generative AI systems that were already on the EU market before August 2, 2026 have until December 2, 2026 to meet the Article 50(2) duty to mark synthetic output in a machine-readable way. Open-source systems get no exemption from the requirement.</p><p>Sources: <a href="https://artificialintelligenceact.eu/article/50/">EU AI Act</a> (primary), <a href="https://artificialintelligenceact.eu/transparency-rules-article-50/">EU AI Act Transparency Rules Guide</a></p>]]></description>
+</item>
 <item>
 <title>Nvidia&#x27;s Jensen Huang faces closed-door House hearing on China chip exports, with Senate Banking session set for Thursday</title>
 <link>https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings</link>
@@ -48,6 +55,13 @@
 <guid isPermaLink="false">c8cabeee555b2f5a</guid>
 <pubDate>Mon, 30 Nov 2026 20:09:00 +0000</pubDate>
 <description><![CDATA[<p>A Wilfrid Laurier historian with early access to OpenAI&#x27;s latest model found the likely artist, a French nobleman, in about 20 minutes by following a lead from a 2014 thesis footnote. He confirmed it from a diary entry and cautions AI is not ready for high-level historical interpretation.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>SpaceX&#x27;s AI unit folds Cursor into Grok Build, with @cursor mentions switching to @build on December 7</title>
+<link>https://grok.com/news/cursor-is-now-grok-build</link>
+<guid isPermaLink="false">96c7242c5c7383d4</guid>
+<pubDate>Mon, 30 Nov 2026 20:00:00 +0000</pubDate>
+<description><![CDATA[<p>SpaceX&#x27;s AI group merged Cursor&#x27;s coding products with its own under the Grok Build name, renaming the desktop app and rewriting its Agents Window. Integrations in tools such as Slack, GitHub, Linear and Jira must move from @cursor to @build from December 7.</p><p>Sources: <a href="https://grok.com/news/cursor-is-now-grok-build">Grok</a> (primary), <a href="https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/">The Mac Observer</a></p>]]></description>
 </item>
 <item>
 <title>Anthropic reportedly used Claude to find a potential flaw in post-quantum encryption schemes</title>

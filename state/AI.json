@@ -2143,6 +2143,63 @@
     "since",
     "time"
    ]
+  },
+  {
+   "id": "96c7242c5c7383d4",
+   "title": "SpaceX's AI unit folds Cursor into Grok Build, with @cursor mentions switching to @build on December 7",
+   "description": "SpaceX's AI group merged Cursor's coding products with its own under the Grok Build name, renaming the desktop app and rewriting its Agents Window. Integrations in tools such as Slack, GitHub, Linear and Jira must move from @cursor to @build from December 7.",
+   "link": "https://grok.com/news/cursor-is-now-grok-build",
+   "source_name": "Grok",
+   "sources": [
+    {
+     "name": "The Mac Observer",
+     "url": "https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/"
+    }
+   ],
+   "published": "2026-11-30T20:00:00+00:00",
+   "added": "2026-12-01T19:05:57+00:00",
+   "tokens": [
+    "ai",
+    "build",
+    "cursor",
+    "december",
+    "folds",
+    "grok",
+    "mentions",
+    "spacex",
+    "switching",
+    "unit"
+   ]
+  },
+  {
+   "id": "b016c806ed2f8518",
+   "title": "EU deadline nears for machine-readable marking of AI-generated content under AI Act Article 50",
+   "description": "Generative AI systems that were already on the EU market before August 2, 2026 have until December 2, 2026 to meet the Article 50(2) duty to mark synthetic output in a machine-readable way. Open-source systems get no exemption from the requirement.",
+   "link": "https://artificialintelligenceact.eu/article/50/",
+   "source_name": "EU AI Act",
+   "sources": [
+    {
+     "name": "EU AI Act Transparency Rules Guide",
+     "url": "https://artificialintelligenceact.eu/transparency-rules-article-50/"
+    }
+   ],
+   "published": "2026-12-01T12:00:00+00:00",
+   "added": "2026-12-01T19:05:57+00:00",
+   "tokens": [
+    "50",
+    "act",
+    "ai",
+    "article",
+    "content",
+    "deadline",
+    "eu",
+    "generated",
+    "machine",
+    "marking",
+    "nears",
+    "readable",
+    "under"
+   ]
   }
  ]
 }
