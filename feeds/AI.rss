@@ -5,8 +5,22 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 01:06:04 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 11:06:37 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Google doubles Gemini 4 Carbon API prices to $4 input and $20 output per million tokens</title>
+<link>https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/</link>
+<guid isPermaLink="false">e667f619ecf84840</guid>
+<pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+<description><![CDATA[<p>Alongside opening Gemini 4 Carbon to businesses, Google raised API pricing for it and Gemini 4 Argon starting December 1. The new rates are $4 per million input tokens and $20 per million output tokens, double the earlier launch pricing.</p><p>Sources: <a href="https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/">eWeek</a> (primary), <a href="https://cloud.google.com/vertex-ai/generative-ai/pricing">Google Cloud pricing</a>, <a href="https://fourweekmba.com/ai-google-lists-gemini-4-carbon-at-4-20-in-its-cloud-catalog/">FourWeekMBA</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic publishes four papers on a theoretical quantum attack against post-quantum encryption standards</title>
+<link>https://x.com/AnthropicAI/status/2127538548119339339</link>
+<guid isPermaLink="false">715e57f832331d74</guid>
+<pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
+<description><![CDATA[<p>Anthropic released research, produced with an unreleased internal Claude model, describing a quantum algorithm aimed at the math behind the ML-KEM and ML-DSA standards. The company and outside cryptographers say it is theoretical with no practical threat to current systems, and it was reviewed by a 21-member cryptography review group before release.</p><p>Sources: <a href="https://x.com/AnthropicAI/status/2127538548119339339">Anthropic (X)</a> (primary), <a href="https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption">The Next Web</a>, <a href="https://ibm.com/think/news/anthropic-claude-math-behind-quantum-safe-security">IBM Think</a></p>]]></description>
+</item>
 <item>
 <title>OpenAI&#x27;s Altman and Brockman answer Anthropic with their own proposal for evolving limits on superintelligence</title>
 <link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>

@@ -2015,6 +2015,71 @@
     "robots",
     "use"
    ]
+  },
+  {
+   "id": "715e57f832331d74",
+   "title": "Anthropic publishes four papers on a theoretical quantum attack against post-quantum encryption standards",
+   "description": "Anthropic released research, produced with an unreleased internal Claude model, describing a quantum algorithm aimed at the math behind the ML-KEM and ML-DSA standards. The company and outside cryptographers say it is theoretical with no practical threat to current systems, and it was reviewed by a 21-member cryptography review group before release.",
+   "link": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "source_name": "Anthropic (X)",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
+    },
+    {
+     "name": "IBM Think",
+     "url": "https://ibm.com/think/news/anthropic-claude-math-behind-quantum-safe-security"
+    }
+   ],
+   "published": "2026-12-01T03:00:00+00:00",
+   "added": "2026-12-01T11:06:37+00:00",
+   "tokens": [
+    "against",
+    "anthropic",
+    "attack",
+    "encryption",
+    "four",
+    "papers",
+    "post",
+    "publishes",
+    "quantum",
+    "standards",
+    "theoretical"
+   ]
+  },
+  {
+   "id": "e667f619ecf84840",
+   "title": "Google doubles Gemini 4 Carbon API prices to $4 input and $20 output per million tokens",
+   "description": "Alongside opening Gemini 4 Carbon to businesses, Google raised API pricing for it and Gemini 4 Argon starting December 1. The new rates are $4 per million input tokens and $20 per million output tokens, double the earlier launch pricing.",
+   "link": "https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/",
+   "source_name": "eWeek",
+   "sources": [
+    {
+     "name": "Google Cloud pricing",
+     "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+    },
+    {
+     "name": "FourWeekMBA",
+     "url": "https://fourweekmba.com/ai-google-lists-gemini-4-carbon-at-4-20-in-its-cloud-catalog/"
+    }
+   ],
+   "published": "2026-12-01T06:00:00+00:00",
+   "added": "2026-12-01T11:06:37+00:00",
+   "tokens": [
+    "20",
+    "api",
+    "carbon",
+    "doubles",
+    "gemini",
+    "google",
+    "input",
+    "million",
+    "output",
+    "per",
+    "prices",
+    "tokens"
+   ]
   }
  ]
 }
