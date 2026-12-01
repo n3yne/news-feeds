@@ -5,8 +5,29 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 20:44:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 23:07:17 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Amazon releases Ergo, its first open-weight model, a 1.1-trillion-parameter mixture-of-experts</title>
+<link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
+<guid isPermaLink="false">bb5e70027525f6c4</guid>
+<pubDate>Tue, 01 Dec 2026 23:07:17 +0000</pubDate>
+<description><![CDATA[<p>Amazon is reported to have released Ergo, a 1.1T-parameter MoE model with open weights, with Amazon claiming top-tier open coding performance. It is offered through Bedrock on Trainium3 hardware.</p><p>Sources: <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>UK AI Security Institute says GPT-6.2 Astra solved its hardest cyber range in all 12 runs</title>
+<link>https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date</link>
+<guid isPermaLink="false">da249101deced6f0</guid>
+<pubDate>Tue, 01 Dec 2026 23:07:17 +0000</pubDate>
+<description><![CDATA[<p>The UK AISI reports that OpenAI&#x27;s GPT-6.2 Astra completed its &#x27;Zero Energy&#x27; cyber range in 12 of 12 attempts, while GPT-6 Astra did so in 11 of 12. The range is described as the institute&#x27;s hardest to date.</p><p>Sources: <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">UK AI Security Institute</a> (primary), <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">UK AI Security Institute</a></p>]]></description>
+</item>
+<item>
+<title>Bitcoin miner Hut 8 signs $7.2 billion, 18-year data-center lease with a frontier AI lab</title>
+<link>https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243</link>
+<guid isPermaLink="false">e1d4ad8a1b2ae659</guid>
+<pubDate>Tue, 01 Dec 2026 23:07:17 +0000</pubDate>
+<description><![CDATA[<p>Hut 8 announced an 18-year lease worth about $7.2 billion with an unnamed frontier AI developer for data-center capacity. The deal is another large long-term compute commitment tied to AI demand.</p><p>Sources: <a href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243">The Block</a> (primary), <a href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243">The Block</a></p>]]></description>
+</item>
 <item>
 <title>SpaceX&#x27;s AI unit folds Cursor into Grok Build, with @cursor mentions switching to @build on December 7</title>
 <link>https://grok.com/news/cursor-is-now-grok-build</link>

@@ -2200,6 +2200,94 @@
     "readable",
     "under"
    ]
+  },
+  {
+   "id": "bb5e70027525f6c4",
+   "title": "Amazon releases Ergo, its first open-weight model, a 1.1-trillion-parameter mixture-of-experts",
+   "description": "Amazon is reported to have released Ergo, a 1.1T-parameter MoE model with open weights, with Amazon claiming top-tier open coding performance. It is offered through Bedrock on Trainium3 hardware.",
+   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ],
+   "published": "2026-12-01T23:07:17+00:00",
+   "added": "2026-12-01T23:07:17+00:00",
+   "tokens": [
+    "amazon",
+    "ergo",
+    "experts",
+    "first",
+    "mixture",
+    "model",
+    "open",
+    "parameter",
+    "releases",
+    "trillion",
+    "weight"
+   ]
+  },
+  {
+   "id": "da249101deced6f0",
+   "title": "UK AI Security Institute says GPT-6.2 Astra solved its hardest cyber range in all 12 runs",
+   "description": "The UK AISI reports that OpenAI's GPT-6.2 Astra completed its 'Zero Energy' cyber range in 12 of 12 attempts, while GPT-6 Astra did so in 11 of 12. The range is described as the institute's hardest to date.",
+   "link": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "source_name": "UK AI Security Institute",
+   "sources": [
+    {
+     "name": "UK AI Security Institute",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    }
+   ],
+   "published": "2026-12-01T23:07:17+00:00",
+   "added": "2026-12-01T23:07:17+00:00",
+   "tokens": [
+    "12",
+    "ai",
+    "all",
+    "astra",
+    "cyber",
+    "gpt",
+    "hardest",
+    "institute",
+    "range",
+    "runs",
+    "security",
+    "solved",
+    "uk"
+   ]
+  },
+  {
+   "id": "e1d4ad8a1b2ae659",
+   "title": "Bitcoin miner Hut 8 signs $7.2 billion, 18-year data-center lease with a frontier AI lab",
+   "description": "Hut 8 announced an 18-year lease worth about $7.2 billion with an unnamed frontier AI developer for data-center capacity. The deal is another large long-term compute commitment tied to AI demand.",
+   "link": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+   "source_name": "The Block",
+   "sources": [
+    {
+     "name": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243"
+    }
+   ],
+   "published": "2026-12-01T23:07:17+00:00",
+   "added": "2026-12-01T23:07:17+00:00",
+   "tokens": [
+    "18",
+    "ai",
+    "billion",
+    "bitcoin",
+    "center",
+    "data",
+    "frontier",
+    "hut",
+    "lab",
+    "lease",
+    "miner",
+    "signs",
+    "year"
+   ]
   }
  ]
 }
