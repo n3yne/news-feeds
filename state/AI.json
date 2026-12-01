@@ -2080,6 +2080,69 @@
     "prices",
     "tokens"
    ]
+  },
+  {
+   "id": "240114e1b07a0158",
+   "title": "Nvidia's Jensen Huang faces closed-door House hearing on China chip exports, with Senate Banking session set for Thursday",
+   "description": "Huang sat for a transcribed, closed-door session with the House Foreign Affairs and China Select committees, with the House Intelligence Committee left out. Nvidia's general counsel testifies Wednesday and Huang appears before the Senate Banking Committee on Thursday.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "source_name": "NPR",
+   "sources": [
+    {
+     "name": "KPBS (NPR)",
+     "url": "https://www.kpbs.org/news/science-technology/2026/12/01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing"
+    }
+   ],
+   "published": "2026-12-01T10:00:00+00:00",
+   "added": "2026-12-01T13:06:57+00:00",
+   "tokens": [
+    "banking",
+    "china",
+    "chip",
+    "closed",
+    "door",
+    "exports",
+    "faces",
+    "hearing",
+    "house",
+    "huang",
+    "jensen",
+    "nvidia",
+    "senate",
+    "session",
+    "set",
+    "thursday"
+   ]
+  },
+  {
+   "id": "bef9fb626dc4b963",
+   "title": "Anthropic shares climb above $100 for the first time since debut as Amodei calls for AI curbs",
+   "description": "Anthropic's stock rose past $100, up from its $83 IPO price, after CEO Dario Amodei announced a delay to the next frontier model's pretraining and urged legislation to slow development.",
+   "link": "https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+   "source_name": "CNBC",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html"
+    }
+   ],
+   "published": "2026-11-30T21:00:00+00:00",
+   "added": "2026-12-01T13:06:57+00:00",
+   "tokens": [
+    "100",
+    "above",
+    "ai",
+    "amodei",
+    "anthropic",
+    "calls",
+    "climb",
+    "curbs",
+    "debut",
+    "first",
+    "shares",
+    "since",
+    "time"
+   ]
   }
  ]
 }

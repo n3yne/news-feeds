@@ -5,8 +5,15 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 11:06:37 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 13:06:57 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nvidia&#x27;s Jensen Huang faces closed-door House hearing on China chip exports, with Senate Banking session set for Thursday</title>
+<link>https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings</link>
+<guid isPermaLink="false">240114e1b07a0158</guid>
+<pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate>
+<description><![CDATA[<p>Huang sat for a transcribed, closed-door session with the House Foreign Affairs and China Select committees, with the House Intelligence Committee left out. Nvidia&#x27;s general counsel testifies Wednesday and Huang appears before the Senate Banking Committee on Thursday.</p><p>Sources: <a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">NPR</a> (primary), <a href="https://www.kpbs.org/news/science-technology/2026/12/01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing">KPBS (NPR)</a></p>]]></description>
+</item>
 <item>
 <title>Google doubles Gemini 4 Carbon API prices to $4 input and $20 output per million tokens</title>
 <link>https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/</link>
@@ -27,6 +34,13 @@
 <guid isPermaLink="false">5e96a7c737304ab8</guid>
 <pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
 <description><![CDATA[<p>A few hours after Dario Amodei&#x27;s essay calling for laws to pace the AI frontier, OpenAI leaders published a blog post proposing evolving limits on how smart superintelligence becomes relative to people, with no government enforcement role. OpenAI also says it paused training and evaluation of its most capable models in September at a real competitive cost.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic shares climb above $100 for the first time since debut as Amodei calls for AI curbs</title>
+<link>https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html</link>
+<guid isPermaLink="false">bef9fb626dc4b963</guid>
+<pubDate>Mon, 30 Nov 2026 21:00:00 +0000</pubDate>
+<description><![CDATA[<p>Anthropic&#x27;s stock rose past $100, up from its $83 IPO price, after CEO Dario Amodei announced a delay to the next frontier model&#x27;s pretraining and urged legislation to slow development.</p><p>Sources: <a href="https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC</a> (primary), <a href="https://cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html">CNBC</a></p>]]></description>
 </item>
 <item>
 <title>Historian uses pre-release OpenAI model to identify artist of anonymous 1808 sketchbook</title>
