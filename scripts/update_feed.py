@@ -16,7 +16,8 @@ Input for `add` is a JSON array of objects, ranked most significant first:
   link         URL of the most authoritative source (required)
   source_name  outlet name for the primary link (optional)
   sources      other outlets covering the same story: [{"name": "...", "url": "..."}]
-  published    ISO 8601 time of the original report (optional, defaults to now)
+  published    ISO 8601 time of the original report (optional, stored for reference only;
+               the feed's pubDate is always the time the item was added)
 """
 import argparse
 import hashlib
@@ -174,7 +175,7 @@ class Feed:
     def feed_items(self, now):
         cutoff = now - timedelta(days=FEED_RETENTION_DAYS)
         items = [i for i in self.state["items"] if parse_time(i["added"], now) >= cutoff]
-        return sorted(items, key=lambda i: i["published"], reverse=True)
+        return sorted(items, key=lambda i: i["added"], reverse=True)
 
     def render(self, now):
         def cdata(text):
@@ -201,7 +202,7 @@ class Feed:
                 f"<title>{escape(item['title'])}</title>",
                 f"<link>{escape(item['link'])}</link>",
                 f'<guid isPermaLink="false">{item["id"]}</guid>',
-                f"<pubDate>{format_datetime(parse_time(item['published'], now))}</pubDate>",
+                f"<pubDate>{format_datetime(parse_time(item['added'], now))}</pubDate>",
                 f"<description>{cdata(body)}</description>",
                 "</item>",
             ]

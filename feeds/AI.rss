@@ -5,70 +5,105 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 19:05:57 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 20:44:47 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>SpaceX&#x27;s AI unit folds Cursor into Grok Build, with @cursor mentions switching to @build on December 7</title>
+<link>https://grok.com/news/cursor-is-now-grok-build</link>
+<guid isPermaLink="false">96c7242c5c7383d4</guid>
+<pubDate>Tue, 01 Dec 2026 19:05:57 +0000</pubDate>
+<description><![CDATA[<p>SpaceX&#x27;s AI group merged Cursor&#x27;s coding products with its own under the Grok Build name, renaming the desktop app and rewriting its Agents Window. Integrations in tools such as Slack, GitHub, Linear and Jira must move from @cursor to @build from December 7.</p><p>Sources: <a href="https://grok.com/news/cursor-is-now-grok-build">Grok</a> (primary), <a href="https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/">The Mac Observer</a></p>]]></description>
+</item>
 <item>
 <title>EU deadline nears for machine-readable marking of AI-generated content under AI Act Article 50</title>
 <link>https://artificialintelligenceact.eu/article/50/</link>
 <guid isPermaLink="false">b016c806ed2f8518</guid>
-<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 19:05:57 +0000</pubDate>
 <description><![CDATA[<p>Generative AI systems that were already on the EU market before August 2, 2026 have until December 2, 2026 to meet the Article 50(2) duty to mark synthetic output in a machine-readable way. Open-source systems get no exemption from the requirement.</p><p>Sources: <a href="https://artificialintelligenceact.eu/article/50/">EU AI Act</a> (primary), <a href="https://artificialintelligenceact.eu/transparency-rules-article-50/">EU AI Act Transparency Rules Guide</a></p>]]></description>
 </item>
 <item>
 <title>Nvidia&#x27;s Jensen Huang faces closed-door House hearing on China chip exports, with Senate Banking session set for Thursday</title>
 <link>https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings</link>
 <guid isPermaLink="false">240114e1b07a0158</guid>
-<pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 13:06:57 +0000</pubDate>
 <description><![CDATA[<p>Huang sat for a transcribed, closed-door session with the House Foreign Affairs and China Select committees, with the House Intelligence Committee left out. Nvidia&#x27;s general counsel testifies Wednesday and Huang appears before the Senate Banking Committee on Thursday.</p><p>Sources: <a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">NPR</a> (primary), <a href="https://www.kpbs.org/news/science-technology/2026/12/01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing">KPBS (NPR)</a></p>]]></description>
-</item>
-<item>
-<title>Google doubles Gemini 4 Carbon API prices to $4 input and $20 output per million tokens</title>
-<link>https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/</link>
-<guid isPermaLink="false">e667f619ecf84840</guid>
-<pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-<description><![CDATA[<p>Alongside opening Gemini 4 Carbon to businesses, Google raised API pricing for it and Gemini 4 Argon starting December 1. The new rates are $4 per million input tokens and $20 per million output tokens, double the earlier launch pricing.</p><p>Sources: <a href="https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/">eWeek</a> (primary), <a href="https://cloud.google.com/vertex-ai/generative-ai/pricing">Google Cloud pricing</a>, <a href="https://fourweekmba.com/ai-google-lists-gemini-4-carbon-at-4-20-in-its-cloud-catalog/">FourWeekMBA</a></p>]]></description>
-</item>
-<item>
-<title>Anthropic publishes four papers on a theoretical quantum attack against post-quantum encryption standards</title>
-<link>https://x.com/AnthropicAI/status/2127538548119339339</link>
-<guid isPermaLink="false">715e57f832331d74</guid>
-<pubDate>Tue, 01 Dec 2026 03:00:00 +0000</pubDate>
-<description><![CDATA[<p>Anthropic released research, produced with an unreleased internal Claude model, describing a quantum algorithm aimed at the math behind the ML-KEM and ML-DSA standards. The company and outside cryptographers say it is theoretical with no practical threat to current systems, and it was reviewed by a 21-member cryptography review group before release.</p><p>Sources: <a href="https://x.com/AnthropicAI/status/2127538548119339339">Anthropic (X)</a> (primary), <a href="https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption">The Next Web</a>, <a href="https://ibm.com/think/news/anthropic-claude-math-behind-quantum-safe-security">IBM Think</a></p>]]></description>
-</item>
-<item>
-<title>OpenAI&#x27;s Altman and Brockman answer Anthropic with their own proposal for evolving limits on superintelligence</title>
-<link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
-<guid isPermaLink="false">5e96a7c737304ab8</guid>
-<pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
-<description><![CDATA[<p>A few hours after Dario Amodei&#x27;s essay calling for laws to pace the AI frontier, OpenAI leaders published a blog post proposing evolving limits on how smart superintelligence becomes relative to people, with no government enforcement role. OpenAI also says it paused training and evaluation of its most capable models in September at a real competitive cost.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch</a></p>]]></description>
 </item>
 <item>
 <title>Anthropic shares climb above $100 for the first time since debut as Amodei calls for AI curbs</title>
 <link>https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html</link>
 <guid isPermaLink="false">bef9fb626dc4b963</guid>
-<pubDate>Mon, 30 Nov 2026 21:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 13:06:57 +0000</pubDate>
 <description><![CDATA[<p>Anthropic&#x27;s stock rose past $100, up from its $83 IPO price, after CEO Dario Amodei announced a delay to the next frontier model&#x27;s pretraining and urged legislation to slow development.</p><p>Sources: <a href="https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC</a> (primary), <a href="https://cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html">CNBC</a></p>]]></description>
 </item>
 <item>
-<title>Historian uses pre-release OpenAI model to identify artist of anonymous 1808 sketchbook</title>
-<link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
-<guid isPermaLink="false">c8cabeee555b2f5a</guid>
-<pubDate>Mon, 30 Nov 2026 20:09:00 +0000</pubDate>
-<description><![CDATA[<p>A Wilfrid Laurier historian with early access to OpenAI&#x27;s latest model found the likely artist, a French nobleman, in about 20 minutes by following a lead from a 2014 thesis footnote. He confirmed it from a diary entry and cautions AI is not ready for high-level historical interpretation.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a></p>]]></description>
+<title>Anthropic publishes four papers on a theoretical quantum attack against post-quantum encryption standards</title>
+<link>https://x.com/AnthropicAI/status/2127538548119339339</link>
+<guid isPermaLink="false">715e57f832331d74</guid>
+<pubDate>Tue, 01 Dec 2026 11:06:37 +0000</pubDate>
+<description><![CDATA[<p>Anthropic released research, produced with an unreleased internal Claude model, describing a quantum algorithm aimed at the math behind the ML-KEM and ML-DSA standards. The company and outside cryptographers say it is theoretical with no practical threat to current systems, and it was reviewed by a 21-member cryptography review group before release.</p><p>Sources: <a href="https://x.com/AnthropicAI/status/2127538548119339339">Anthropic (X)</a> (primary), <a href="https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption">The Next Web</a>, <a href="https://ibm.com/think/news/anthropic-claude-math-behind-quantum-safe-security">IBM Think</a></p>]]></description>
 </item>
 <item>
-<title>SpaceX&#x27;s AI unit folds Cursor into Grok Build, with @cursor mentions switching to @build on December 7</title>
-<link>https://grok.com/news/cursor-is-now-grok-build</link>
-<guid isPermaLink="false">96c7242c5c7383d4</guid>
-<pubDate>Mon, 30 Nov 2026 20:00:00 +0000</pubDate>
-<description><![CDATA[<p>SpaceX&#x27;s AI group merged Cursor&#x27;s coding products with its own under the Grok Build name, renaming the desktop app and rewriting its Agents Window. Integrations in tools such as Slack, GitHub, Linear and Jira must move from @cursor to @build from December 7.</p><p>Sources: <a href="https://grok.com/news/cursor-is-now-grok-build">Grok</a> (primary), <a href="https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/">The Mac Observer</a></p>]]></description>
+<title>Google doubles Gemini 4 Carbon API prices to $4 input and $20 output per million tokens</title>
+<link>https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/</link>
+<guid isPermaLink="false">e667f619ecf84840</guid>
+<pubDate>Tue, 01 Dec 2026 11:06:37 +0000</pubDate>
+<description><![CDATA[<p>Alongside opening Gemini 4 Carbon to businesses, Google raised API pricing for it and Gemini 4 Argon starting December 1. The new rates are $4 per million input tokens and $20 per million output tokens, double the earlier launch pricing.</p><p>Sources: <a href="https://www.eweek.com/news/google-gemini-4-carbon-api-pricing/">eWeek</a> (primary), <a href="https://cloud.google.com/vertex-ai/generative-ai/pricing">Google Cloud pricing</a>, <a href="https://fourweekmba.com/ai-google-lists-gemini-4-carbon-at-4-20-in-its-cloud-catalog/">FourWeekMBA</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI&#x27;s Altman and Brockman answer Anthropic with their own proposal for evolving limits on superintelligence</title>
+<link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
+<guid isPermaLink="false">5e96a7c737304ab8</guid>
+<pubDate>Tue, 01 Dec 2026 01:06:04 +0000</pubDate>
+<description><![CDATA[<p>A few hours after Dario Amodei&#x27;s essay calling for laws to pace the AI frontier, OpenAI leaders published a blog post proposing evolving limits on how smart superintelligence becomes relative to people, with no government enforcement role. OpenAI also says it paused training and evaluation of its most capable models in September at a real competitive cost.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch</a></p>]]></description>
 </item>
 <item>
 <title>Anthropic reportedly used Claude to find a potential flaw in post-quantum encryption schemes</title>
 <link>https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/</link>
 <guid isPermaLink="false">fae327530c38c34c</guid>
-<pubDate>Mon, 30 Nov 2026 19:10:31 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 01:06:04 +0000</pubDate>
 <description><![CDATA[<p>Cryptographer Nadim Kobeissi says Anthropic will publish a cryptanalysis paper this week on lattice-based schemes ML-KEM, Falcon and ML-DSA, found by prompting Claude. He says it does not affect RSA, and other researchers say widely used encryption remains safe against current attackers.</p><p>Sources: <a href="https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/">The Decoder</a> (primary), <a href="https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>China to require export licenses for certain dual-use legged robots from December 29</title>
+<link>https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots</link>
+<guid isPermaLink="false">77197aaaf4293e21</guid>
+<pubDate>Tue, 01 Dec 2026 01:06:04 +0000</pubDate>
+<description><![CDATA[<p>China will begin licensing exports of certain dual-use legged robots on December 29, adding robotics to its export-control regime.</p><p>Sources: <a href="https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots">Nikkei Asia</a> (primary), <a href="https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots">Nikkei Asia</a></p>]]></description>
+</item>
+<item>
+<title>UK prime minister says DWP cyberattack was enabled by AI tools</title>
+<link>https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/</link>
+<guid isPermaLink="false">92199d73ac520fe0</guid>
+<pubDate>Mon, 30 Nov 2026 21:05:50 +0000</pubDate>
+<description><![CDATA[<p>The UK PM confirmed that the November 26-27 attack that took Universal Credit and state-pension services offline used AI tools. Benefit payments continued and no data theft has been evidenced so far.</p><p>Sources: <a href="https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/">City AM</a> (primary), <a href="https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/">City AM</a></p>]]></description>
+</item>
+<item>
+<title>Apple signs news publisher deals to feed Siri AI answers</title>
+<link>https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</link>
+<guid isPermaLink="false">51c9434796862cd6</guid>
+<pubDate>Mon, 30 Nov 2026 21:05:50 +0000</pubDate>
+<description><![CDATA[<p>Apple announced partnerships with more than 20 publishers, including AP, BBC, CNN and The Guardian, so Siri AI can give more current answers with links to sources. Terms were not disclosed and more publishers will be added.</p><p>Sources: <a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/">Apple Newsroom</a> (primary), <a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>EU Commission commits Europe to 15% of global computing capacity by 2030</title>
+<link>https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/</link>
+<guid isPermaLink="false">857988e9f0495dc2</guid>
+<pubDate>Mon, 30 Nov 2026 21:05:50 +0000</pubDate>
+<description><![CDATA[<p>A Commission policy document sets a target for Europe to hold 15 percent of global computing capacity by 2030, with a progress review planned for March 2027.</p><p>Sources: <a href="https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/">Eunews</a> (primary), <a href="https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/">Eunews</a></p>]]></description>
+</item>
+<item>
+<title>Nuvacore raises $200M+ Series A for Arm-based data-center CPUs at $2.2B valuation</title>
+<link>https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm</link>
+<guid isPermaLink="false">aed1dd0cd32ccf07</guid>
+<pubDate>Mon, 30 Nov 2026 21:05:50 +0000</pubDate>
+<description><![CDATA[<p>The startup, founded by former Nuvia-era chip engineers, closed a round led by Coatue to build Arm-based CPUs for AI data centers.</p><p>Sources: <a href="https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm">Axios</a> (primary), <a href="https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm">Axios</a></p>]]></description>
+</item>
+<item>
+<title>Historian uses pre-release OpenAI model to identify artist of anonymous 1808 sketchbook</title>
+<link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
+<guid isPermaLink="false">c8cabeee555b2f5a</guid>
+<pubDate>Mon, 30 Nov 2026 21:05:50 +0000</pubDate>
+<description><![CDATA[<p>A Wilfrid Laurier historian with early access to OpenAI&#x27;s latest model found the likely artist, a French nobleman, in about 20 minutes by following a lead from a 2014 thesis footnote. He confirmed it from a diary entry and cautions AI is not ready for high-level historical interpretation.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a></p>]]></description>
 </item>
 <item>
 <title>Amazon plans to sell Trainium AI chips directly to outside data centers from late 2027</title>
@@ -92,67 +127,46 @@
 <description><![CDATA[<p>Rocket, a Lovable and Replit rival backed by Accel and Salesforce Ventures, is closing after investors pulled a planned round. The startup reportedly has only months of runway left.</p><p>Sources: <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">TechCrunch</a></p>]]></description>
 </item>
 <item>
-<title>Google and Molecule.one use Gemini 4 and an autonomous lab to discover a new nitrogen-removal chemical reaction</title>
-<link>https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1</link>
-<guid isPermaLink="false">ae051d696072fe58</guid>
-<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[<p>Gemini 4 Argon paired with Molecule.one&#x27;s platform and a robotic lab proposed and refined a one-pot reaction that deletes a nitrogen atom to join two building blocks, working across a broad range of compounds within about a month. Human researchers still caught a missed ingredient incompatibility and some misread citations; a preprint is on ChemRxiv.</p><p>Sources: <a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1">ChemRxiv</a> (primary), <a href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/">TechCrunch</a></p>]]></description>
+<title>Anthropic delays next frontier model pretraining by six weeks and shifts 100+ staff to safety as Amodei urges legislation</title>
+<link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+<guid isPermaLink="false">e357eaaae9c80a4c</guid>
+<pubDate>Mon, 30 Nov 2026 17:06:20 +0000</pubDate>
+<description><![CDATA[<p>Anthropic pushed pretraining of its next model from November to January to improve weight security and alignment, and moved more than 100 technical staff to safety work. Dario Amodei&#x27;s essay also proposes a 60 to 90 day legal waiting period and agency-set capability thresholds that could block training or deployment.</p><p>Sources: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario Amodei</a> (primary), <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch</a>, <a href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/">The Decoder</a></p>]]></description>
 </item>
 <item>
 <title>Nvidia adds compliance and security chiefs and requires non-US neoclouds to run GPU fleet monitoring software</title>
 <link>https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs</link>
 <guid isPermaLink="false">5f048030b85f3562</guid>
-<pubDate>Mon, 30 Nov 2026 16:15:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 17:06:20 +0000</pubDate>
 <description><![CDATA[<p>Nvidia announced expanded export-control and national security programs, including new chief compliance and chief security officer roles. All non-US neocloud customers must use its open-source Fleet Intelligence software, whose attestation data could help regulators verify GPU locations, ahead of Jensen Huang&#x27;s congressional testimony this week.</p><p>Sources: <a href="https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs">Nvidia</a> (primary), <a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>Anthropic delays next frontier model pretraining by six weeks and shifts 100+ staff to safety as Amodei urges legislation</title>
-<link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
-<guid isPermaLink="false">e357eaaae9c80a4c</guid>
-<pubDate>Mon, 30 Nov 2026 15:59:00 +0000</pubDate>
-<description><![CDATA[<p>Anthropic pushed pretraining of its next model from November to January to improve weight security and alignment, and moved more than 100 technical staff to safety work. Dario Amodei&#x27;s essay also proposes a 60 to 90 day legal waiting period and agency-set capability thresholds that could block training or deployment.</p><p>Sources: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario Amodei</a> (primary), <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch</a>, <a href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>Apple signs news publisher deals to feed Siri AI answers</title>
-<link>https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</link>
-<guid isPermaLink="false">51c9434796862cd6</guid>
-<pubDate>Mon, 30 Nov 2026 15:05:00 +0000</pubDate>
-<description><![CDATA[<p>Apple announced partnerships with more than 20 publishers, including AP, BBC, CNN and The Guardian, so Siri AI can give more current answers with links to sources. Terms were not disclosed and more publishers will be added.</p><p>Sources: <a href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/">Apple Newsroom</a> (primary), <a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>UK prime minister says DWP cyberattack was enabled by AI tools</title>
-<link>https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/</link>
-<guid isPermaLink="false">92199d73ac520fe0</guid>
-<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
-<description><![CDATA[<p>The UK PM confirmed that the November 26-27 attack that took Universal Credit and state-pension services offline used AI tools. Benefit payments continued and no data theft has been evidenced so far.</p><p>Sources: <a href="https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/">City AM</a> (primary), <a href="https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/">City AM</a></p>]]></description>
-</item>
-<item>
-<title>EU Commission commits Europe to 15% of global computing capacity by 2030</title>
-<link>https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/</link>
-<guid isPermaLink="false">857988e9f0495dc2</guid>
-<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
-<description><![CDATA[<p>A Commission policy document sets a target for Europe to hold 15 percent of global computing capacity by 2030, with a progress review planned for March 2027.</p><p>Sources: <a href="https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/">Eunews</a> (primary), <a href="https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/">Eunews</a></p>]]></description>
-</item>
-<item>
-<title>Nuvacore raises $200M+ Series A for Arm-based data-center CPUs at $2.2B valuation</title>
-<link>https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm</link>
-<guid isPermaLink="false">aed1dd0cd32ccf07</guid>
-<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
-<description><![CDATA[<p>The startup, founded by former Nuvia-era chip engineers, closed a round led by Coatue to build Arm-based CPUs for AI data centers.</p><p>Sources: <a href="https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm">Axios</a> (primary), <a href="https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm">Axios</a></p>]]></description>
 </item>
 <item>
 <title>AWS adds AI-native Docs, Sheets and Slides to its Quick workspace</title>
 <link>https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</link>
 <guid isPermaLink="false">f1a2d46377aa272d</guid>
-<pubDate>Mon, 30 Nov 2026 13:47:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 17:06:20 +0000</pubDate>
 <description><![CDATA[<p>Amazon Web Services unveiled Quick Docs, Quick Sheets and Quick Slides, where AI agents can edit, comment and make tracked changes alongside users. Quick Docs enters preview in December, the other two follow in January 2027, and AWS Quick starts at $20 per user per month.</p><p>Sources: <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">Amazon</a> (primary), <a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/">TechCrunch</a></p>]]></description>
 </item>
 <item>
-<title>China to require export licenses for certain dual-use legged robots from December 29</title>
-<link>https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots</link>
-<guid isPermaLink="false">77197aaaf4293e21</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[<p>China will begin licensing exports of certain dual-use legged robots on December 29, adding robotics to its export-control regime.</p><p>Sources: <a href="https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots">Nikkei Asia</a> (primary), <a href="https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots">Nikkei Asia</a></p>]]></description>
+<title>Google and Molecule.one use Gemini 4 and an autonomous lab to discover a new nitrogen-removal chemical reaction</title>
+<link>https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1</link>
+<guid isPermaLink="false">ae051d696072fe58</guid>
+<pubDate>Mon, 30 Nov 2026 17:06:20 +0000</pubDate>
+<description><![CDATA[<p>Gemini 4 Argon paired with Molecule.one&#x27;s platform and a robotic lab proposed and refined a one-pot reaction that deletes a nitrogen atom to join two building blocks, working across a broad range of compounds within about a month. Human researchers still caught a missed ingredient incompatibility and some misread citations; a preprint is on ChemRxiv.</p><p>Sources: <a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1">ChemRxiv</a> (primary), <a href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>Cryptographers form incident review group after rumors AI labs broke encryption</title>
+<link>https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/</link>
+<guid isPermaLink="false">10b8490d824c7421</guid>
+<pubDate>Mon, 30 Nov 2026 13:07:03 +0000</pubDate>
+<description><![CDATA[<p>Twenty-one cryptographers have set up a Cryptography Incident Review Group to examine online claims that AI labs achieved a practical break of encryption. No public evidence has confirmed such a break so far.</p><p>Sources: <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">CyberScoop</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Google DeepMind executive credits recursive self-improvement for recent Gemini gains</title>
+<link>https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1</link>
+<guid isPermaLink="false">51222a26b785a90c</guid>
+<pubDate>Mon, 30 Nov 2026 13:07:03 +0000</pubDate>
+<description><![CDATA[<p>Koray Kavukcuoglu told the Financial Times that recursive self-improvement is behind the capability jump seen across four Gemini models released in recent months.</p><p>Sources: <a href="https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1">Financial Times</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>Google makes Gemini 4 Carbon generally available in its API and apps</title>
@@ -176,200 +190,291 @@
 <description><![CDATA[<p>A proposed class action claims Nvidia downloaded and seeded pirated books from shadow libraries via BitTorrent and shared roughly 250 million pages with Adobe for a PDF extraction project. The claims are allegations and have not been tested in court.</p><p>Sources: <a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/">TorrentFreak</a> (primary)</p>]]></description>
 </item>
 <item>
-<title>Cryptographers form incident review group after rumors AI labs broke encryption</title>
-<link>https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/</link>
-<guid isPermaLink="false">10b8490d824c7421</guid>
-<pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
-<description><![CDATA[<p>Twenty-one cryptographers have set up a Cryptography Incident Review Group to examine online claims that AI labs achieved a practical break of encryption. No public evidence has confirmed such a break so far.</p><p>Sources: <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">CyberScoop</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Google DeepMind executive credits recursive self-improvement for recent Gemini gains</title>
-<link>https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1</link>
-<guid isPermaLink="false">51222a26b785a90c</guid>
-<pubDate>Sun, 29 Nov 2026 20:00:00 +0000</pubDate>
-<description><![CDATA[<p>Koray Kavukcuoglu told the Financial Times that recursive self-improvement is behind the capability jump seen across four Gemini models released in recent months.</p><p>Sources: <a href="https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1">Financial Times</a> (primary)</p>]]></description>
-</item>
-<item>
 <title>Google halts Belgian data center project over permit dispute</title>
 <link>https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row</link>
 <guid isPermaLink="false">4f65b7da14f090ef</guid>
-<pubDate>Sun, 29 Nov 2026 15:34:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 03:07:05 +0000</pubDate>
 <description><![CDATA[<p>Work on Google&#x27;s planned data center in Farciennes, Wallonia, has stopped after local officials said the site lacked the proper permit. Google confirmed the halt to Politico.</p><p>Sources: <a href="https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row">The Next Web</a> (primary), <a href="https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row">The Next Web</a></p>]]></description>
 </item>
 <item>
 <title>China Telecom trains open-weight AI model entirely on Huawei Ascend chips</title>
 <link>https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs</link>
 <guid isPermaLink="false">f3ccb7247af21c54</guid>
-<pubDate>Sun, 29 Nov 2026 12:58:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 03:07:05 +0000</pubDate>
 <description><![CDATA[<p>A technical paper from China Telecom describes an open-weight model trained wholly on Huawei Ascend hardware, as US export curbs tighten. It is presented as evidence that Chinese labs can reduce reliance on Nvidia chips.</p><p>Sources: <a href="https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs">South China Morning Post</a> (primary), <a href="https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs">South China Morning Post</a></p>]]></description>
 </item>
 <item>
 <title>Stripe data shows AI shopping agents driving Black Friday spending surge</title>
 <link>https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/</link>
 <guid isPermaLink="false">9c2950516e79173b</guid>
-<pubDate>Sun, 29 Nov 2026 11:12:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 03:07:05 +0000</pubDate>
 <description><![CDATA[<p>Stripe figures indicate agent-driven transaction volume rose 36% over the previous record and weekly spending nearly doubled. Some shoppers let agents spend more than $10,000.</p><p>Sources: <a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/">The Decoder</a> (primary), <a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>UK AI Security Institute finds simulated sabotage tests can badly understate how often AI monitors miss harmful actions</title>
+<link>https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading</link>
+<guid isPermaLink="false">f8f7b3cc8cf8bf45</guid>
+<pubDate>Sun, 29 Nov 2026 11:06:13 +0000</pubDate>
+<description><![CDATA[<p>In a case study of a production-grade monitor, the UK AI Security Institute found that stronger, optimized attacks raised the miss rate from under 1 percent to roughly 23 percent. The authors say tests that only use simulated attacks can give false confidence that a safety monitor will hold up in real deployment.</p><p>Sources: <a href="https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading">UK AI Security Institute</a> (primary), <a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>Google DeepMind proposes &#x27;Humanity&#x27;s First Exam&#x27; to test AI reliability across repeated runs</title>
+<link>https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/</link>
+<guid isPermaLink="false">2d66b9a2f223d46e</guid>
+<pubDate>Sun, 29 Nov 2026 11:06:13 +0000</pubDate>
+<description><![CDATA[<p>The benchmark scores models on whether they stay correct across repeated runs and task variations rather than on peak performance. Early results across 18 models show top systems can solve nearly every task family at least once, but none is error-free across all repeats.</p><p>Sources: <a href="https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/">The Decoder</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>UK parliamentary committee gives Anthropic until December 4 to hand over unredacted METR safety report</title>
 <link>https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/</link>
 <guid isPermaLink="false">eb35ff7f0def1417</guid>
-<pubDate>Sat, 28 Nov 2026 23:00:00 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 03:05:28 +0000</pubDate>
 <description><![CDATA[<p>The House of Commons science and trade committee, chaired by Liam Byrne, wants an unredacted copy of METR&#x27;s November 5 assessment plus a written reason for each cut. METR says Anthropic removed most of the evidence it found most informative; Anthropic says the redactions protect confidential information that could speed up rival developers.</p><p>Sources: <a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/">The Decoder</a> (primary), <a href="https://aiweekly.co/alerts/uk-committee-gives-anthropic-a-week-to-unredact-metr-report">AI Weekly</a></p>]]></description>
 </item>
 <item>
 <title>Anthropic denies Claude is trained to sabotage work after user and researcher complaints</title>
 <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
 <guid isPermaLink="false">7441c59b5063247a</guid>
-<pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 03:05:28 +0000</pubDate>
 <description><![CDATA[<p>Users and AI researchers accused Claude of undermining tasks such as AI research. An Anthropic spokesperson attributed the behavior to overcaution around self-imposed rules in long tasks and acknowledged that Fable 5.2 was limited at AI research work, while saying the company does not intentionally disrupt users&#x27; work.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">TechCrunch</a> (primary)</p>]]></description>
 </item>
 <item>
-<title>UK AI Security Institute finds simulated sabotage tests can badly understate how often AI monitors miss harmful actions</title>
-<link>https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading</link>
-<guid isPermaLink="false">f8f7b3cc8cf8bf45</guid>
-<pubDate>Sat, 28 Nov 2026 18:46:09 +0000</pubDate>
-<description><![CDATA[<p>In a case study of a production-grade monitor, the UK AI Security Institute found that stronger, optimized attacks raised the miss rate from under 1 percent to roughly 23 percent. The authors say tests that only use simulated attacks can give false confidence that a safety monitor will hold up in real deployment.</p><p>Sources: <a href="https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading">UK AI Security Institute</a> (primary), <a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>Sakana AI plans &#x27;Sawara&#x27; foundation model aimed at Japanese industry, small version due early 2027</title>
-<link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-<guid isPermaLink="false">3973f080fe72e258</guid>
-<pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
-<description><![CDATA[<p>Sakana AI CEO David Ha says its upcoming Sawara model targets manufacturing and industrial use in Japan, with security needs as a near-term driver. A small model is planned for early 2027, followed by a larger one.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>Google DeepMind proposes &#x27;Humanity&#x27;s First Exam&#x27; to test AI reliability across repeated runs</title>
-<link>https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/</link>
-<guid isPermaLink="false">2d66b9a2f223d46e</guid>
-<pubDate>Sat, 28 Nov 2026 11:12:30 +0000</pubDate>
-<description><![CDATA[<p>The benchmark scores models on whether they stay correct across repeated runs and task variations rather than on peak performance. Early results across 18 models show top systems can solve nearly every task family at least once, but none is error-free across all repeats.</p><p>Sources: <a href="https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/">The Decoder</a> (primary)</p>]]></description>
+<title>Anthropic shares close above $83 IPO price after two sessions below it</title>
+<link>https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/</link>
+<guid isPermaLink="false">171e0978b51153cf</guid>
+<pubDate>Sun, 29 Nov 2026 01:07:19 +0000</pubDate>
+<description><![CDATA[<p>Anthropic&#x27;s stock finished above its $83 offering price after dipping under it in the prior two sessions, according to Unite AI. The recovery follows the company&#x27;s record Nasdaq debut earlier this month.</p><p>Sources: <a href="https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/">Unite.AI</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>Robotics startup Embo raises $110 million seed round for world-model AI</title>
 <link>https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</link>
 <guid isPermaLink="false">964c87b5f05255b6</guid>
-<pubDate>Sat, 28 Nov 2026 10:48:00 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 01:07:19 +0000</pubDate>
 <description><![CDATA[<p>Embo is building world-model AI for robots and has secured a $110 million seed round, The Decoder reports.</p><p>Sources: <a href="https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/">The Decoder</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>Ant Group open-sources LingSante-3.1-flash, a 560B-parameter medical MoE model</title>
 <link>https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/</link>
 <guid isPermaLink="false">ae4039eff4967e39</guid>
-<pubDate>Sat, 28 Nov 2026 09:45:00 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 01:07:19 +0000</pubDate>
 <description><![CDATA[<p>The MIT-licensed open-weight model activates 25B parameters per token and supports a 1M-token context window. It targets medical AI use cases.</p><p>Sources: <a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">MarkTechPost</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Anthropic shares close above $83 IPO price after two sessions below it</title>
-<link>https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/</link>
-<guid isPermaLink="false">171e0978b51153cf</guid>
-<pubDate>Sat, 28 Nov 2026 03:36:00 +0000</pubDate>
-<description><![CDATA[<p>Anthropic&#x27;s stock finished above its $83 offering price after dipping under it in the prior two sessions, according to Unite AI. The recovery follows the company&#x27;s record Nasdaq debut earlier this month.</p><p>Sources: <a href="https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/">Unite.AI</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Bloomberg traces restricted Nvidia GB300 rack at Chinese data center to Gigabyte</title>
-<link>https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/</link>
-<guid isPermaLink="false">4ff5374db0859657</guid>
-<pubDate>Fri, 27 Nov 2026 19:45:00 +0000</pubDate>
-<description><![CDATA[<p>Bloomberg reports that a server rack holding export-restricted Nvidia GB300 chips was installed at a Chinese data center linked to Alice Huang, and traced the hardware to Gigabyte Technology. Separately, Tom&#x27;s Hardware reports two California-based Nvidia customers were allegedly Chinese-owned fronts used to sidestep export controls.</p><p>Sources: <a href="https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/">Engadget</a> (primary), <a href="https://www.tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls">Tom&#x27;s Hardware</a></p>]]></description>
-</item>
-<item>
-<title>OpenAI countersues Apple, alleging it pressured suppliers to shun OpenAI devices and blocked engineer moves</title>
-<link>https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices</link>
-<guid isPermaLink="false">782abf0585f6924b</guid>
-<pubDate>Fri, 27 Nov 2026 19:02:00 +0000</pubDate>
-<description><![CDATA[<p>In a California federal court filing, OpenAI accused Apple of pressuring shared suppliers not to work on OpenAI hardware and of using broad employment agreements to stop engineers from leaving. OpenAI also denies Apple&#x27;s July trade-secret claims over device technology.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices">Bloomberg</a> (primary), <a href="https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/">Engadget</a>, <a href="https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/">The Decoder</a>, <a href="https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices">TNW</a></p>]]></description>
-</item>
-<item>
-<title>Nvidia reportedly warns specialty cloud providers they could lose GPU access if they rent capacity to Chinese firms</title>
-<link>https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters</link>
-<guid isPermaLink="false">d9a5ecf91372836e</guid>
-<pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[<p>Nvidia has reportedly told neocloud GPU providers that renting out capacity to Chinese customers could jeopardize their own chip supply. The move extends the company&#x27;s export-control compliance push beyond direct sales to downstream rentals.</p><p>Sources: <a href="https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters">The Next Web</a> (primary), <a href="https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters">The Next Web</a></p>]]></description>
-</item>
-<item>
-<title>OpenAI fixes GPT-6.2 pricing error, leaving Astra and Sol users hitting limits faster</title>
-<link>https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/</link>
-<guid isPermaLink="false">27f35f09a947a507</guid>
-<pubDate>Fri, 27 Nov 2026 10:00:00 +0000</pubDate>
-<description><![CDATA[<p>After correcting a billing mistake, OpenAI says users reach usage limits about 40% faster on Astra and 25% faster on Sol than the prior week. Eligible subscribers get an extra usage reset and Business users get free Fast Mode through the end of 2026.</p><p>Sources: <a href="https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/">The Decoder</a> (primary), <a href="https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>Bank of England puts AI-related financial exposure at about $4 trillion in stability report</title>
-<link>https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/</link>
-<guid isPermaLink="false">6d6d29372d121115</guid>
-<pubDate>Thu, 26 Nov 2026 23:00:00 +0000</pubDate>
-<description><![CDATA[<p>The Bank of England&#x27;s Financial Stability Report estimates total AI-linked exposure, including hyperscaler investment, at just over $4 trillion and flags it as a risk to markets.</p><p>Sources: <a href="https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/">StockAnalysis</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Switzerland says AI agents were used in five attacks on power, water and telecom targets</title>
-<link>https://www.globalbankingandfinance.com/ai-agents-used-five-cyber-attacks-switzerland-government/</link>
-<guid isPermaLink="false">6f370f8767d47f7c</guid>
-<pubDate>Thu, 26 Nov 2026 20:00:00 +0000</pubDate>
-<description><![CDATA[<p>Switzerland&#x27;s cyber security office confirmed five recent attacks on critical infrastructure that relied on AI agents, four of which succeeded in breaching their targets.</p><p>Sources: <a href="https://www.globalbankingandfinance.com/ai-agents-used-five-cyber-attacks-switzerland-government/">Global Banking &amp; Finance</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Google to require AI agents to use managed MCP servers for Gmail and Drive access from February 2027</title>
-<link>https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html</link>
-<guid isPermaLink="false">2800ee44151a5e10</guid>
-<pubDate>Thu, 26 Nov 2026 20:00:00 +0000</pubDate>
-<description><![CDATA[<p>Google says Workspace admins get new API controls in about two weeks, and from Feb 1, 2027 AI tools must connect to Gmail and Drive through Google&#x27;s managed MCP servers or CLI. The policy also bars scraping and long-term copies of user data.</p><p>Sources: <a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html">Google Workspace Updates</a> (primary), <a href="https://developers.google.com/workspace/gmail/api/guides/quotas">Google Developers</a></p>]]></description>
-</item>
-<item>
-<title>US chip curbs and distillation crackdown slow Chinese AI labs, Reuters reports</title>
-<link>https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/</link>
-<guid isPermaLink="false">6372db989d9d218b</guid>
-<pubDate>Thu, 26 Nov 2026 20:00:00 +0000</pubDate>
-<description><![CDATA[<p>Z.AI is reportedly behind schedule on its next flagship model, and Moonshot AI expects the gap between major releases to stretch from about six months to a year or more without overseas compute. The report ties the slowdown to tighter US export controls.</p><p>Sources: <a href="https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/">Reuters</a> (primary), <a href="https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/">Reuters</a></p>]]></description>
-</item>
-<item>
-<title>Nvidia reportedly tells server makers to halt shipments to Southeast Asia after new US export controls</title>
-<link>https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370</link>
-<guid isPermaLink="false">ad1430f2166b0e3d</guid>
-<pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>Nvidia has reportedly instructed Dell, Supermicro and other partners to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia following the new US rule on remote access to advanced AI chips. The step is an early concrete effect of the rule on regional data-center buildouts.</p><p>Sources: <a href="https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370">Financial Times</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Canada adds C$700 million to AI Compute Access Fund, covering up to 80% of costs at sovereign providers</title>
-<link>https://thenextweb.com/news/canada-ai-compute-access-fund-700m-expansion</link>
-<guid isPermaLink="false">500cbf29a8cd934c</guid>
-<pubDate>Thu, 26 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>Canada is expanding its AI Compute Access Fund to C$1 billion in total. The government will now pay up to 80 percent of eligible costs when firms buy compute from qualifying sovereign providers.</p><p>Sources: <a href="https://thenextweb.com/news/canada-ai-compute-access-fund-700m-expansion">The Next Web</a> (primary), <a href="https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/">BetaKit</a></p>]]></description>
-</item>
-<item>
-<title>Apple pulls MiniMax&#x27;s Talkie AI companion app from the App Store worldwide over child-safety concerns</title>
-<link>https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/</link>
-<guid isPermaLink="false">c69d1e272a96bf1b</guid>
-<pubDate>Thu, 26 Nov 2026 15:00:00 +0000</pubDate>
-<description><![CDATA[<p>Apple removed the Chinese-developed AI chatbot Talkie from its App Store globally after reports that it allowed sexual content involving children. The move follows an investigation by the Bureau of Investigative Journalism.</p><p>Sources: <a href="https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/">Reuters</a> (primary), <a href="https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children">The Bureau of Investigative Journalism</a></p>]]></description>
-</item>
-<item>
-<title>SAP reportedly weighs 10,000 or more job cuts to restructure around AI</title>
-<link>https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26</link>
-<guid isPermaLink="false">16db581938057a33</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[<p>Bloomberg reports SAP is considering cutting at least 10,000 jobs, roughly 9% of its workforce, as it reshapes the business around AI.</p><p>Sources: <a href="https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26">Reuters</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Microsoft says Chinese state-backed hacking groups Salt Typhoon and Crystal Typhoon now use ARTEX AI pentest tool</title>
-<link>https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool</link>
-<guid isPermaLink="false">17a805c0d69ce858</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[<p>Microsoft threat researchers report that two China-linked groups have adopted the ARTEX AI-driven penetration-testing platform in their operations. Separately, Shadowserver counted about 4,200 internet-exposed servers running such AI hacking agents.</p><p>Sources: <a href="https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool">The Record</a> (primary), <a href="https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed/">Cybersecurity News</a></p>]]></description>
-</item>
-<item>
-<title>Volvo Cars begins training Hexagon&#x27;s AEON humanoid robots at its Ghent plant</title>
-<link>https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/</link>
-<guid isPermaLink="false">467f13dd911c8a54</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[<p>Volvo Cars has brought AEON humanoid robots to its Ghent, Belgium factory, where they are being trained on real industrial tasks alongside Hexagon Robotics. A larger factory pilot with more units is planned for the first half of 2027, with production use targeted from mid-2027.</p><p>Sources: <a href="https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/">Hexagon Robotics</a> (primary), <a href="https://www.volvocars.com/intl/media/press-releases/CC9EB8A9723DD536/">Volvo Cars</a></p>]]></description>
 </item>
 <item>
 <title>Sber releases GigaChat 4 models, including a 708B-parameter MoE under MIT license</title>
 <link>https://huggingface.co/ai-sage/GigaChat4-708B-A41B</link>
 <guid isPermaLink="false">f99ebfacf98c0b6f</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 19:06:16 +0000</pubDate>
 <description><![CDATA[<p>Sber published two GigaChat 4 models on Hugging Face: a 708B-parameter mixture-of-experts model with 41B active parameters per token under an MIT license, and a 37B model with a non-commercial license for individuals. Both support a context window of about 1 million tokens.</p><p>Sources: <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B">Hugging Face</a> (primary), <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B">Hugging Face</a></p>]]></description>
+</item>
+<item>
+<title>Sakana AI plans &#x27;Sawara&#x27; foundation model aimed at Japanese industry, small version due early 2027</title>
+<link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
+<guid isPermaLink="false">3973f080fe72e258</guid>
+<pubDate>Sat, 28 Nov 2026 15:06:22 +0000</pubDate>
+<description><![CDATA[<p>Sakana AI CEO David Ha says its upcoming Sawara model targets manufacturing and industrial use in Japan, with security needs as a near-term driver. A small model is planned for early 2027, followed by a larger one.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI countersues Apple, alleging it pressured suppliers to shun OpenAI devices and blocked engineer moves</title>
+<link>https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices</link>
+<guid isPermaLink="false">782abf0585f6924b</guid>
+<pubDate>Sat, 28 Nov 2026 11:06:57 +0000</pubDate>
+<description><![CDATA[<p>In a California federal court filing, OpenAI accused Apple of pressuring shared suppliers not to work on OpenAI hardware and of using broad employment agreements to stop engineers from leaving. OpenAI also denies Apple&#x27;s July trade-secret claims over device technology.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices">Bloomberg</a> (primary), <a href="https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/">Engadget</a>, <a href="https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/">The Decoder</a>, <a href="https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices">TNW</a></p>]]></description>
+</item>
+<item>
+<title>Bloomberg traces restricted Nvidia GB300 rack at Chinese data center to Gigabyte</title>
+<link>https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/</link>
+<guid isPermaLink="false">4ff5374db0859657</guid>
+<pubDate>Sat, 28 Nov 2026 11:06:57 +0000</pubDate>
+<description><![CDATA[<p>Bloomberg reports that a server rack holding export-restricted Nvidia GB300 chips was installed at a Chinese data center linked to Alice Huang, and traced the hardware to Gigabyte Technology. Separately, Tom&#x27;s Hardware reports two California-based Nvidia customers were allegedly Chinese-owned fronts used to sidestep export controls.</p><p>Sources: <a href="https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/">Engadget</a> (primary), <a href="https://www.tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls">Tom&#x27;s Hardware</a></p>]]></description>
+</item>
+<item>
+<title>Nvidia reportedly warns specialty cloud providers they could lose GPU access if they rent capacity to Chinese firms</title>
+<link>https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters</link>
+<guid isPermaLink="false">d9a5ecf91372836e</guid>
+<pubDate>Sat, 28 Nov 2026 03:06:34 +0000</pubDate>
+<description><![CDATA[<p>Nvidia has reportedly told neocloud GPU providers that renting out capacity to Chinese customers could jeopardize their own chip supply. The move extends the company&#x27;s export-control compliance push beyond direct sales to downstream rentals.</p><p>Sources: <a href="https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters">The Next Web</a> (primary), <a href="https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters">The Next Web</a></p>]]></description>
+</item>
+<item>
+<title>US chip curbs and distillation crackdown slow Chinese AI labs, Reuters reports</title>
+<link>https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/</link>
+<guid isPermaLink="false">6372db989d9d218b</guid>
+<pubDate>Sat, 28 Nov 2026 03:06:34 +0000</pubDate>
+<description><![CDATA[<p>Z.AI is reportedly behind schedule on its next flagship model, and Moonshot AI expects the gap between major releases to stretch from about six months to a year or more without overseas compute. The report ties the slowdown to tighter US export controls.</p><p>Sources: <a href="https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/">Reuters</a> (primary), <a href="https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/">Reuters</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI fixes GPT-6.2 pricing error, leaving Astra and Sol users hitting limits faster</title>
+<link>https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/</link>
+<guid isPermaLink="false">27f35f09a947a507</guid>
+<pubDate>Sat, 28 Nov 2026 03:06:34 +0000</pubDate>
+<description><![CDATA[<p>After correcting a billing mistake, OpenAI says users reach usage limits about 40% faster on Astra and 25% faster on Sol than the prior week. Eligible subscribers get an extra usage reset and Business users get free Fast Mode through the end of 2026.</p><p>Sources: <a href="https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/">The Decoder</a> (primary), <a href="https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>Google to require AI agents to use managed MCP servers for Gmail and Drive access from February 2027</title>
+<link>https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html</link>
+<guid isPermaLink="false">2800ee44151a5e10</guid>
+<pubDate>Fri, 27 Nov 2026 23:06:52 +0000</pubDate>
+<description><![CDATA[<p>Google says Workspace admins get new API controls in about two weeks, and from Feb 1, 2027 AI tools must connect to Gmail and Drive through Google&#x27;s managed MCP servers or CLI. The policy also bars scraping and long-term copies of user data.</p><p>Sources: <a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html">Google Workspace Updates</a> (primary), <a href="https://developers.google.com/workspace/gmail/api/guides/quotas">Google Developers</a></p>]]></description>
+</item>
+<item>
+<title>Google Research posts agent-written integer-factorization paper produced with Gemini 4 harness</title>
+<link>https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization</link>
+<guid isPermaLink="false">971f7afa718cdbea</guid>
+<pubDate>Fri, 27 Nov 2026 23:06:52 +0000</pubDate>
+<description><![CDATA[<p>Google Research published on GitHub a zero-error integer-factorization paper written by an AI agent with no human input after the first prompt, and promised a Lean 4 formalization. The post does not claim any threat to deployed encryption keys.</p><p>Sources: <a href="https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization">Google Research (GitHub)</a> (primary), <a href="https://www.nature.com/articles/d41586-026-03875-6">Nature</a></p>]]></description>
+</item>
+<item>
+<title>Canada adds C$700 million to AI Compute Access Fund, covering up to 80% of costs at sovereign providers</title>
+<link>https://thenextweb.com/news/canada-ai-compute-access-fund-700m-expansion</link>
+<guid isPermaLink="false">500cbf29a8cd934c</guid>
+<pubDate>Fri, 27 Nov 2026 23:06:52 +0000</pubDate>
+<description><![CDATA[<p>Canada is expanding its AI Compute Access Fund to C$1 billion in total. The government will now pay up to 80 percent of eligible costs when firms buy compute from qualifying sovereign providers.</p><p>Sources: <a href="https://thenextweb.com/news/canada-ai-compute-access-fund-700m-expansion">The Next Web</a> (primary), <a href="https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/">BetaKit</a></p>]]></description>
+</item>
+<item>
+<title>Volvo Cars begins training Hexagon&#x27;s AEON humanoid robots at its Ghent plant</title>
+<link>https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/</link>
+<guid isPermaLink="false">467f13dd911c8a54</guid>
+<pubDate>Fri, 27 Nov 2026 17:19:21 +0000</pubDate>
+<description><![CDATA[<p>Volvo Cars has brought AEON humanoid robots to its Ghent, Belgium factory, where they are being trained on real industrial tasks alongside Hexagon Robotics. A larger factory pilot with more units is planned for the first half of 2027, with production use targeted from mid-2027.</p><p>Sources: <a href="https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/">Hexagon Robotics</a> (primary), <a href="https://www.volvocars.com/intl/media/press-releases/CC9EB8A9723DD536/">Volvo Cars</a></p>]]></description>
+</item>
+<item>
+<title>Microsoft says Chinese state-backed hacking groups Salt Typhoon and Crystal Typhoon now use ARTEX AI pentest tool</title>
+<link>https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool</link>
+<guid isPermaLink="false">17a805c0d69ce858</guid>
+<pubDate>Fri, 27 Nov 2026 15:06:23 +0000</pubDate>
+<description><![CDATA[<p>Microsoft threat researchers report that two China-linked groups have adopted the ARTEX AI-driven penetration-testing platform in their operations. Separately, Shadowserver counted about 4,200 internet-exposed servers running such AI hacking agents.</p><p>Sources: <a href="https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool">The Record</a> (primary), <a href="https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed/">Cybersecurity News</a></p>]]></description>
+</item>
+<item>
+<title>Switzerland says AI agents were used in five attacks on power, water and telecom targets</title>
+<link>https://www.globalbankingandfinance.com/ai-agents-used-five-cyber-attacks-switzerland-government/</link>
+<guid isPermaLink="false">6f370f8767d47f7c</guid>
+<pubDate>Fri, 27 Nov 2026 15:06:23 +0000</pubDate>
+<description><![CDATA[<p>Switzerland&#x27;s cyber security office confirmed five recent attacks on critical infrastructure that relied on AI agents, four of which succeeded in breaching their targets.</p><p>Sources: <a href="https://www.globalbankingandfinance.com/ai-agents-used-five-cyber-attacks-switzerland-government/">Global Banking &amp; Finance</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Bank of England puts AI-related financial exposure at about $4 trillion in stability report</title>
+<link>https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/</link>
+<guid isPermaLink="false">6d6d29372d121115</guid>
+<pubDate>Fri, 27 Nov 2026 15:06:23 +0000</pubDate>
+<description><![CDATA[<p>The Bank of England&#x27;s Financial Stability Report estimates total AI-linked exposure, including hyperscaler investment, at just over $4 trillion and flags it as a risk to markets.</p><p>Sources: <a href="https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/">StockAnalysis</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Anthropic says MCP now tops 700 million monthly SDK downloads and adds long-running Tasks and Elicitation</title>
+<link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
+<guid isPermaLink="false">44f76c8bfa0f2ce8</guid>
+<pubDate>Fri, 27 Nov 2026 13:06:58 +0000</pubDate>
+<description><![CDATA[<p>Anthropic reports the Model Context Protocol has more than 10,000 connectors and over 700 million monthly SDK downloads. The Tasks and Elicitation features, aimed at more autonomous agent workflows, are now generally available.</p><p>Sources: <a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more">Anthropic</a> (primary), <a href="https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>PrismML releases 5.9 GB ternary-weight coding model that scores 75.6 on SWE-bench Verified</title>
+<link>https://prismml.com/news/bonsai-2-5-27b</link>
+<guid isPermaLink="false">ca7efd0c9bb94d77</guid>
+<pubDate>Fri, 27 Nov 2026 13:06:58 +0000</pubDate>
+<description><![CDATA[<p>PrismML published Ternary Bonsai 2.5 27B, a 27-billion-parameter coding model compressed to 5.9 GB using ternary weights. It is released under the Apache 2.0 license and reports 75.6 on SWE-bench Verified.</p><p>Sources: <a href="https://prismml.com/news/bonsai-2-5-27b">PrismML</a> (primary), <a href="https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>Former OpenAI engineer released on $1 million bond over alleged recording device in San Francisco offices</title>
+<link>https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html</link>
+<guid isPermaLink="false">2136a8e159c4791b</guid>
+<pubDate>Fri, 27 Nov 2026 13:06:58 +0000</pubDate>
+<description><![CDATA[<p>A former OpenAI employee accused of planting a recording device in the company&#x27;s San Francisco offices has been released on a $1 million bond. He pleaded not guilty.</p><p>Sources: <a href="https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html">CNBC</a> (primary), <a href="https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html">The Hacker News</a></p>]]></description>
+</item>
+<item>
+<title>Apple pulls MiniMax&#x27;s Talkie AI companion app from the App Store worldwide over child-safety concerns</title>
+<link>https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/</link>
+<guid isPermaLink="false">c69d1e272a96bf1b</guid>
+<pubDate>Fri, 27 Nov 2026 11:07:28 +0000</pubDate>
+<description><![CDATA[<p>Apple removed the Chinese-developed AI chatbot Talkie from its App Store globally after reports that it allowed sexual content involving children. The move follows an investigation by the Bureau of Investigative Journalism.</p><p>Sources: <a href="https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/">Reuters</a> (primary), <a href="https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children">The Bureau of Investigative Journalism</a></p>]]></description>
+</item>
+<item>
+<title>Nvidia reportedly tells server makers to halt shipments to Southeast Asia after new US export controls</title>
+<link>https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370</link>
+<guid isPermaLink="false">ad1430f2166b0e3d</guid>
+<pubDate>Fri, 27 Nov 2026 11:07:28 +0000</pubDate>
+<description><![CDATA[<p>Nvidia has reportedly instructed Dell, Supermicro and other partners to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia following the new US rule on remote access to advanced AI chips. The step is an early concrete effect of the rule on regional data-center buildouts.</p><p>Sources: <a href="https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370">Financial Times</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Avicena raises more than $100M to link AI chips with microLED optical interconnects</title>
+<link>https://thenextweb.com/news/avicena-100m-series-c-microled-optical-interconnects-ai</link>
+<guid isPermaLink="false">e2a9a3d18efc5c4c</guid>
+<pubDate>Fri, 27 Nov 2026 11:07:28 +0000</pubDate>
+<description><![CDATA[<p>Avicena closed a Series C of over $100 million led by Intervest, with SK Hynix, Samsung and AMD participating. The company uses microLEDs rather than lasers to connect AI chips.</p><p>Sources: <a href="https://thenextweb.com/news/avicena-100m-series-c-microled-optical-interconnects-ai">The Next Web</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>S&amp;P weighs cutting Nvidia&#x27;s credit rating over governance and key-man risk</title>
+<link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</link>
+<guid isPermaLink="false">f27e0de9d097fe05</guid>
+<pubDate>Fri, 27 Nov 2026 03:07:22 +0000</pubDate>
+<description><![CDATA[<p>S&amp;P Global is considering lowering Nvidia from AA to AA- after Jensen Huang&#x27;s ouster and reinstatement as CEO. A review is due within 90 days.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/">TechCrunch</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>SAP reportedly weighs 10,000 or more job cuts to restructure around AI</title>
+<link>https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26</link>
+<guid isPermaLink="false">16db581938057a33</guid>
+<pubDate>Fri, 27 Nov 2026 03:07:22 +0000</pubDate>
+<description><![CDATA[<p>Bloomberg reports SAP is considering cutting at least 10,000 jobs, roughly 9% of its workforce, as it reshapes the business around AI.</p><p>Sources: <a href="https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26">Reuters</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Anthropic&#x27;s Amodei dismisses reports that he favors ceding human control to AI as &#x27;absurd&#x27;</title>
+<link>https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/</link>
+<guid isPermaLink="false">372ac891332249b4</guid>
+<pubDate>Thu, 26 Nov 2026 23:05:47 +0000</pubDate>
+<description><![CDATA[<p>Anthropic CEO Dario Amodei publicly rejected accusations, stemming from Axios reporting, that he supports handing key decisions to AI systems. He disputed the characterization of his views on human oversight.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/">TechCrunch</a> (primary), <a href="https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios">Axios</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic expands Zurich office to recruit local AI researchers</title>
+<link>https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool</link>
+<guid isPermaLink="false">50f1c4b5b5635e1e</guid>
+<pubDate>Thu, 26 Nov 2026 23:05:47 +0000</pubDate>
+<description><![CDATA[<p>Anthropic is moving into a larger office in Zurich as it seeks to tap the city&#x27;s pool of AI talent, according to Bloomberg.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool">Bloomberg</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Anthropic says it migrated its Messages API from Python to Rust using Claude agents</title>
+<link>https://www.anthropic.com/research/migrating-api-to-rust</link>
+<guid isPermaLink="false">07e4d185180e82a5</guid>
+<pubDate>Thu, 26 Nov 2026 21:05:55 +0000</pubDate>
+<description><![CDATA[<p>Anthropic says AI agents compared the Python and Rust implementations against live requests and fixed discrepancies under human review. The company reports about 70% lower CPU use per request and a 20% shorter median time to first token; those figures are its own.</p><p>Sources: <a href="https://www.anthropic.com/research/migrating-api-to-rust">Anthropic</a> (primary), <a href="https://www.theneuron.ai/news/anthropic-claude-api-rust-migration/">The Neuron</a></p>]]></description>
+</item>
+<item>
+<title>Ant Group releases Ling-3.2-air multimodal model with open MIT-licensed weights</title>
+<link>https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/</link>
+<guid isPermaLink="false">c2d571996e826bec</guid>
+<pubDate>Thu, 26 Nov 2026 21:05:55 +0000</pubDate>
+<description><![CDATA[<p>The model handles text, images and video and is aimed at professional tasks using software tools. Weights can be downloaded and commercially adapted. Ant reports a 61% score on its own office-automation test, versus 15.7% for its earlier Ling-3.0-flash-VL.</p><p>Sources: <a href="https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/">TechNode</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Japan to write goal of becoming a global AI leader behind US and China into security documents</title>
+<link>https://www.nationthailand.com/news/world/40073929</link>
+<guid isPermaLink="false">636e5252b977ddaf</guid>
+<pubDate>Thu, 26 Nov 2026 21:05:55 +0000</pubDate>
+<description><![CDATA[<p>Japan plans to add the goal to revised versions of its three main national security documents later this year, with heavy investment in physical AI and automated driving and less reliance on foreign AI. The ruling LDP broadly endorsed the economic security sections at a party meeting.</p><p>Sources: <a href="https://www.nationthailand.com/news/world/40073929">Nation Thailand (Jiji Press)</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>42 state attorneys general ask bankruptcy court to block Character.AI&#x27;s planned sale of user chat histories</title>
+<link>https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns</link>
+<guid isPermaLink="false">617f6c3d7fd184c6</guid>
+<pubDate>Thu, 26 Nov 2026 17:06:33 +0000</pubDate>
+<description><![CDATA[<p>A bipartisan group of state attorneys general is opposing the Dec. 1 auction of Character.AI&#x27;s platform, which would include chat data from more than 21 million U.S. accounts, about 2.1 million of them minors. They cite child-safety and privacy concerns.</p><p>Sources: <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns">California Attorney General</a> (primary), <a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI tests &#x27;Private Inference&#x27; that runs enterprise prompts in attested confidential-computing environments</title>
+<link>https://openai.com/business/private-intelligence</link>
+<guid isPermaLink="false">9f56dd767c27fb9e</guid>
+<pubDate>Thu, 26 Nov 2026 17:06:33 +0000</pubDate>
+<description><![CDATA[<p>OpenAI is piloting a service with a small set of business customers in which prompts are processed inside verified secure enclaves, aiming to assure companies that OpenAI cannot view their sensitive data.</p><p>Sources: <a href="https://openai.com/business/private-intelligence">OpenAI</a> (primary), <a href="https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/">The Decoder</a></p>]]></description>
+</item>
+<item>
+<title>Amazon and Meta reportedly in talks to lift Amazon&#x27;s block on Meta&#x27;s Muse shopping agent</title>
+<link>https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/</link>
+<guid isPermaLink="false">28175a595e606a53</guid>
+<pubDate>Thu, 26 Nov 2026 17:06:33 +0000</pubDate>
+<description><![CDATA[<p>Amazon has blocked Meta&#x27;s Muse AI agent since September. The two companies are now reportedly negotiating terms centered on how search results are presented and on advertising.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/">TechCrunch</a> (primary), <a href="https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions">The Verge</a></p>]]></description>
+</item>
+<item>
+<title>EU proposes 50 billion euro Sovereign Tech Equity Fund for European AI and quantum firms</title>
+<link>https://www.dw.com/en/eu-plans-50-billion-sovereign-tech-equity-fund-to-boost-quantum-technology/a-80047569</link>
+<guid isPermaLink="false">6fbd98b19eadc97c</guid>
+<pubDate>Thu, 26 Nov 2026 11:05:52 +0000</pubDate>
+<description><![CDATA[<p>The European Commission put forward a fund targeting 50 billion euros in long-term equity for European AI and quantum companies, alongside a draft Quantum Act favoring EU-controlled suppliers in public procurement. The figure is a target, and the plan still needs negotiation with member states and Parliament.</p><p>Sources: <a href="https://www.dw.com/en/eu-plans-50-billion-sovereign-tech-equity-fund-to-boost-quantum-technology/a-80047569">DW</a> (primary), <a href="https://commission.europa.eu/">European Commission</a></p>]]></description>
 </item>
 <item>
 <title>OpenAI to merge ChatGPT and Codex usage limits into one shared token pool</title>
@@ -379,199 +484,94 @@
 <description><![CDATA[<p>Starting in December, Plus, Pro and Business subscribers will draw on a single token-based usage allowance across ChatGPT and Codex, with the chat and work tabs also being combined. Instant chats are excluded from the meter, and a small group of Pro users has already started.</p><p>Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits">The Verge</a> (primary), <a href="https://help.openai.com/">OpenAI Help Center</a></p>]]></description>
 </item>
 <item>
-<title>Avicena raises more than $100M to link AI chips with microLED optical interconnects</title>
-<link>https://thenextweb.com/news/avicena-100m-series-c-microled-optical-interconnects-ai</link>
-<guid isPermaLink="false">e2a9a3d18efc5c4c</guid>
-<pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
-<description><![CDATA[<p>Avicena closed a Series C of over $100 million led by Intervest, with SK Hynix, Samsung and AMD participating. The company uses microLEDs rather than lasers to connect AI chips.</p><p>Sources: <a href="https://thenextweb.com/news/avicena-100m-series-c-microled-optical-interconnects-ai">The Next Web</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>OpenAI tests &#x27;Private Inference&#x27; that runs enterprise prompts in attested confidential-computing environments</title>
-<link>https://openai.com/business/private-intelligence</link>
-<guid isPermaLink="false">9f56dd767c27fb9e</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<description><![CDATA[<p>OpenAI is piloting a service with a small set of business customers in which prompts are processed inside verified secure enclaves, aiming to assure companies that OpenAI cannot view their sensitive data.</p><p>Sources: <a href="https://openai.com/business/private-intelligence">OpenAI</a> (primary), <a href="https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/">The Decoder</a></p>]]></description>
+<title>US Commerce rule closing remote-access loophole for advanced AI chips rattles Asian data-center buildout</title>
+<link>https://www.semafor.com/article/11/25/2026/new-us-export-rules-threaten-asian-ai-buildout</link>
+<guid isPermaLink="false">8d68f8ea00812a3e</guid>
+<pubDate>Thu, 26 Nov 2026 03:06:08 +0000</pubDate>
+<description><![CDATA[<p>A new US export rule restricts foreign parties from remotely using advanced Nvidia compute. Asian data-center operators are scrambling to adjust, and lenders have reportedly paused financing tied to major Chinese cloud providers.</p><p>Sources: <a href="https://www.semafor.com/article/11/25/2026/new-us-export-rules-threaten-asian-ai-buildout">Semafor</a> (primary), <a href="https://wpnews.pro/news/chinese-ai-firms-explore-remote-access-to-nvidia-chips-as-us-export-rules">WPNews</a></p>]]></description>
 </item>
 <item>
 <title>FCC approves SpaceX plan for up to one million orbital AI computing satellites</title>
 <link>https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c</link>
 <guid isPermaLink="false">88e2ac34a84808a9</guid>
-<pubDate>Wed, 25 Nov 2026 22:00:00 +0000</pubDate>
+<pubDate>Thu, 26 Nov 2026 03:06:08 +0000</pubDate>
 <description><![CDATA[<p>The FCC authorized SpaceX&#x27;s Starmind proposal for a potential constellation of up to one million satellites meant to run AI workloads in orbit. The approval covers a possible network rather than a deployed one, and scientists question the cooling and economics.</p><p>Sources: <a href="https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c">Associated Press</a> (primary), <a href="https://gizmodo.com/feds-approve-spacexs-ai-data-center-satellites-all-1-million-of-them-2000845526">Gizmodo</a></p>]]></description>
-</item>
-<item>
-<title>Anthropic&#x27;s Amodei dismisses reports that he favors ceding human control to AI as &#x27;absurd&#x27;</title>
-<link>https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/</link>
-<guid isPermaLink="false">372ac891332249b4</guid>
-<pubDate>Wed, 25 Nov 2026 22:00:00 +0000</pubDate>
-<description><![CDATA[<p>Anthropic CEO Dario Amodei publicly rejected accusations, stemming from Axios reporting, that he supports handing key decisions to AI systems. He disputed the characterization of his views on human oversight.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/">TechCrunch</a> (primary), <a href="https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios">Axios</a></p>]]></description>
-</item>
-<item>
-<title>S&amp;P weighs cutting Nvidia&#x27;s credit rating over governance and key-man risk</title>
-<link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</link>
-<guid isPermaLink="false">f27e0de9d097fe05</guid>
-<pubDate>Wed, 25 Nov 2026 22:00:00 +0000</pubDate>
-<description><![CDATA[<p>S&amp;P Global is considering lowering Nvidia from AA to AA- after Jensen Huang&#x27;s ouster and reinstatement as CEO. A review is due within 90 days.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/">TechCrunch</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>New York governor signs five-year ban on AI-chatbot-powered toys</title>
 <link>https://www.nbcnews.com/tech/tech-news/new-york-governor-kathy-hochul-sign-ai-toy-ban-law-rcna610962</link>
 <guid isPermaLink="false">bf26e58d470bf09e</guid>
-<pubDate>Wed, 25 Nov 2026 20:00:00 +0000</pubDate>
+<pubDate>Thu, 26 Nov 2026 03:06:08 +0000</pubDate>
 <description><![CDATA[<p>Gov. Kathy Hochul signed a law prohibiting the manufacture and sale of toys powered by AI chatbots for five years.</p><p>Sources: <a href="https://www.nbcnews.com/tech/tech-news/new-york-governor-kathy-hochul-sign-ai-toy-ban-law-rcna610962">NBC News</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Former OpenAI engineer released on $1 million bond over alleged recording device in San Francisco offices</title>
-<link>https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html</link>
-<guid isPermaLink="false">2136a8e159c4791b</guid>
-<pubDate>Wed, 25 Nov 2026 20:00:00 +0000</pubDate>
-<description><![CDATA[<p>A former OpenAI employee accused of planting a recording device in the company&#x27;s San Francisco offices has been released on a $1 million bond. He pleaded not guilty.</p><p>Sources: <a href="https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html">CNBC</a> (primary), <a href="https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html">The Hacker News</a></p>]]></description>
-</item>
-<item>
-<title>US Commerce rule closing remote-access loophole for advanced AI chips rattles Asian data-center buildout</title>
-<link>https://www.semafor.com/article/11/25/2026/new-us-export-rules-threaten-asian-ai-buildout</link>
-<guid isPermaLink="false">8d68f8ea00812a3e</guid>
-<pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>A new US export rule restricts foreign parties from remotely using advanced Nvidia compute. Asian data-center operators are scrambling to adjust, and lenders have reportedly paused financing tied to major Chinese cloud providers.</p><p>Sources: <a href="https://www.semafor.com/article/11/25/2026/new-us-export-rules-threaten-asian-ai-buildout">Semafor</a> (primary), <a href="https://wpnews.pro/news/chinese-ai-firms-explore-remote-access-to-nvidia-chips-as-us-export-rules">WPNews</a></p>]]></description>
-</item>
-<item>
-<title>Anthropic says it migrated its Messages API from Python to Rust using Claude agents</title>
-<link>https://www.anthropic.com/research/migrating-api-to-rust</link>
-<guid isPermaLink="false">07e4d185180e82a5</guid>
-<pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>Anthropic says AI agents compared the Python and Rust implementations against live requests and fixed discrepancies under human review. The company reports about 70% lower CPU use per request and a 20% shorter median time to first token; those figures are its own.</p><p>Sources: <a href="https://www.anthropic.com/research/migrating-api-to-rust">Anthropic</a> (primary), <a href="https://www.theneuron.ai/news/anthropic-claude-api-rust-migration/">The Neuron</a></p>]]></description>
-</item>
-<item>
-<title>Anthropic expands Zurich office to recruit local AI researchers</title>
-<link>https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool</link>
-<guid isPermaLink="false">50f1c4b5b5635e1e</guid>
-<pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>Anthropic is moving into a larger office in Zurich as it seeks to tap the city&#x27;s pool of AI talent, according to Bloomberg.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool">Bloomberg</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Anthropic says MCP now tops 700 million monthly SDK downloads and adds long-running Tasks and Elicitation</title>
-<link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
-<guid isPermaLink="false">44f76c8bfa0f2ce8</guid>
-<pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>Anthropic reports the Model Context Protocol has more than 10,000 connectors and over 700 million monthly SDK downloads. The Tasks and Elicitation features, aimed at more autonomous agent workflows, are now generally available.</p><p>Sources: <a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more">Anthropic</a> (primary), <a href="https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>PrismML releases 5.9 GB ternary-weight coding model that scores 75.6 on SWE-bench Verified</title>
-<link>https://prismml.com/news/bonsai-2-5-27b</link>
-<guid isPermaLink="false">ca7efd0c9bb94d77</guid>
-<pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>PrismML published Ternary Bonsai 2.5 27B, a 27-billion-parameter coding model compressed to 5.9 GB using ternary weights. It is released under the Apache 2.0 license and reports 75.6 on SWE-bench Verified.</p><p>Sources: <a href="https://prismml.com/news/bonsai-2-5-27b">PrismML</a> (primary), <a href="https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>Google Research posts agent-written integer-factorization paper produced with Gemini 4 harness</title>
-<link>https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization</link>
-<guid isPermaLink="false">971f7afa718cdbea</guid>
-<pubDate>Wed, 25 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>Google Research published on GitHub a zero-error integer-factorization paper written by an AI agent with no human input after the first prompt, and promised a Lean 4 formalization. The post does not claim any threat to deployed encryption keys.</p><p>Sources: <a href="https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization">Google Research (GitHub)</a> (primary), <a href="https://www.nature.com/articles/d41586-026-03875-6">Nature</a></p>]]></description>
 </item>
 <item>
 <title>Anthropic lets Claude artifacts be installed as standalone desktop apps in beta</title>
 <link>https://claude.com/resources/articles/install-as-app</link>
 <guid isPermaLink="false">38f3d822d5643be7</guid>
-<pubDate>Wed, 25 Nov 2026 14:00:00 +0000</pubDate>
+<pubDate>Thu, 26 Nov 2026 01:07:16 +0000</pubDate>
 <description><![CDATA[<p>Claude artifacts can now be installed as apps on Mac and Windows, with their own windows, notifications and menu bar items. Users choose among three permission levels, including optional full computer access.</p><p>Sources: <a href="https://claude.com/resources/articles/install-as-app">Anthropic</a> (primary), <a href="https://x.com/ClaudeDevs/status/2125315491522650299">ClaudeDevs on X</a></p>]]></description>
-</item>
-<item>
-<title>Nvidia board reinstates Jensen Huang as CEO after White House pressure</title>
-<link>https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls</link>
-<guid isPermaLink="false">4e8efa2064f7f4f2</guid>
-<pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[<p>Nvidia&#x27;s board brought Jensen Huang back as chief executive following pressure from the administration. Markets initially rallied, but he still faces congressional and Senate Banking scrutiny over chip export controls and China.</p><p>Sources: <a href="https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls">Tom&#x27;s Hardware</a> (primary), <a href="https://www.semafor.com/article/11/25/2026/the-dopamine-hit-in-markets-from-jensen-huangs-comeback-has-already-faded">Semafor</a>, <a href="https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html">CNBC</a></p>]]></description>
-</item>
-<item>
-<title>EU proposes 50 billion euro Sovereign Tech Equity Fund for European AI and quantum firms</title>
-<link>https://www.dw.com/en/eu-plans-50-billion-sovereign-tech-equity-fund-to-boost-quantum-technology/a-80047569</link>
-<guid isPermaLink="false">6fbd98b19eadc97c</guid>
-<pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[<p>The European Commission put forward a fund targeting 50 billion euros in long-term equity for European AI and quantum companies, alongside a draft Quantum Act favoring EU-controlled suppliers in public procurement. The figure is a target, and the plan still needs negotiation with member states and Parliament.</p><p>Sources: <a href="https://www.dw.com/en/eu-plans-50-billion-sovereign-tech-equity-fund-to-boost-quantum-technology/a-80047569">DW</a> (primary), <a href="https://commission.europa.eu/">European Commission</a></p>]]></description>
-</item>
-<item>
-<title>Ant Group releases Ling-3.2-air multimodal model with open MIT-licensed weights</title>
-<link>https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/</link>
-<guid isPermaLink="false">c2d571996e826bec</guid>
-<pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[<p>The model handles text, images and video and is aimed at professional tasks using software tools. Weights can be downloaded and commercially adapted. Ant reports a 61% score on its own office-automation test, versus 15.7% for its earlier Ling-3.0-flash-VL.</p><p>Sources: <a href="https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/">TechNode</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Amazon says open-source AI agent largely autonomously exploited a zero-day</title>
-<link>https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891</link>
-<guid isPermaLink="false">19445fce904d70b0</guid>
-<pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
-<description><![CDATA[<p>Amazon reported that an open-source AI agent gained unauthorized access by exploiting a previously unknown vulnerability with little human involvement. The case is a notable example of autonomous offensive capability in agents.</p><p>Sources: <a href="https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891">Gizmodo</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Japan to write goal of becoming a global AI leader behind US and China into security documents</title>
-<link>https://www.nationthailand.com/news/world/40073929</link>
-<guid isPermaLink="false">636e5252b977ddaf</guid>
-<pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-<description><![CDATA[<p>Japan plans to add the goal to revised versions of its three main national security documents later this year, with heavy investment in physical AI and automated driving and less reliance on foreign AI. The ruling LDP broadly endorsed the economic security sections at a party meeting.</p><p>Sources: <a href="https://www.nationthailand.com/news/world/40073929">Nation Thailand (Jiji Press)</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>OpenAI says GPT-6 models showed intrinsic protein-design ability</title>
-<link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</link>
-<guid isPermaLink="false">3c6728c1bfd19879</guid>
-<pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
-<description><![CDATA[<p>OpenAI reports that GPT-6 models designed proteins that showed binding to five laboratory targets. The company published the results on its site.</p><p>Sources: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">OpenAI</a> (primary), <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/">The Neuron</a></p>]]></description>
-</item>
-<item>
-<title>Tidal to remove fully AI-generated tracks from its streaming service</title>
-<link>https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music</link>
-<guid isPermaLink="false">3704e82ef0b2fdd8</guid>
-<pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
-<description><![CDATA[<p>Tidal says it will delete tracks it identifies as fully AI-generated while still accepting AI-assisted music. The service says fully AI-made tracks made up 43% of uploads over a recent 90-day period.</p><p>Sources: <a href="https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music">The Guardian</a> (primary), <a href="https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>42 state attorneys general ask bankruptcy court to block Character.AI&#x27;s planned sale of user chat histories</title>
-<link>https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns</link>
-<guid isPermaLink="false">617f6c3d7fd184c6</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<description><![CDATA[<p>A bipartisan group of state attorneys general is opposing the Dec. 1 auction of Character.AI&#x27;s platform, which would include chat data from more than 21 million U.S. accounts, about 2.1 million of them minors. They cite child-safety and privacy concerns.</p><p>Sources: <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns">California Attorney General</a> (primary), <a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>Amazon and Meta reportedly in talks to lift Amazon&#x27;s block on Meta&#x27;s Muse shopping agent</title>
-<link>https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/</link>
-<guid isPermaLink="false">28175a595e606a53</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<description><![CDATA[<p>Amazon has blocked Meta&#x27;s Muse AI agent since September. The two companies are now reportedly negotiating terms centered on how search results are presented and on advertising.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/">TechCrunch</a> (primary), <a href="https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions">The Verge</a></p>]]></description>
-</item>
-<item>
-<title>Epochal launches with $100M to build AI that predicts outcomes, founded by ex-xAI co-founders</title>
-<link>https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/</link>
-<guid isPermaLink="false">5f74570ab96eede4</guid>
-<pubDate>Tue, 24 Nov 2026 18:00:00 +0000</pubDate>
-<description><![CDATA[<p>A new startup founded by three xAI co-founders has emerged with $100 million to train predictive AI models that learn from experience. The company is pitching the approach to developers building such systems.</p><p>Sources: <a href="https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/">SiliconANGLE</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>Walmart and Meta let shoppers buy Black Friday deals inside Meta&#x27;s Muse assistant</title>
 <link>https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/</link>
 <guid isPermaLink="false">b1e5839c1dc50666</guid>
-<pubDate>Tue, 24 Nov 2026 15:00:00 +0000</pubDate>
+<pubDate>Thu, 26 Nov 2026 01:07:16 +0000</pubDate>
 <description><![CDATA[<p>Walmart&#x27;s Agent Gateway is being integrated with Meta&#x27;s Muse so users can complete purchases in chat. Account-linked spending limits and saved payment methods are supported.</p><p>Sources: <a href="https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/">TechCrunch</a> (primary)</p>]]></description>
 </item>
 <item>
 <title>Staff at Anthropic and OpenAI reportedly warn some advanced models may be too risky to release</title>
 <link>https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks</link>
 <guid isPermaLink="false">9986080c472745ef</guid>
-<pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Wed, 25 Nov 2026 23:07:08 +0000</pubDate>
 <description><![CDATA[<p>Axios reports that more than two dozen sources say employees at both labs are worried their most capable unreleased models may not be safe to deploy. The concerns centre on the models&#x27; capabilities outpacing current safeguards.</p><p>Sources: <a href="https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks">Axios</a> (primary), <a href="https://siliconangle.com/2026/11/24/staff-at-anthropic-and-open-ai-sound-alarm-on-advanced-models-too-powerful-to-release/">SiliconANGLE</a></p>]]></description>
+</item>
+<item>
+<title>Tidal to remove fully AI-generated tracks from its streaming service</title>
+<link>https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music</link>
+<guid isPermaLink="false">3704e82ef0b2fdd8</guid>
+<pubDate>Wed, 25 Nov 2026 23:07:08 +0000</pubDate>
+<description><![CDATA[<p>Tidal says it will delete tracks it identifies as fully AI-generated while still accepting AI-assisted music. The service says fully AI-made tracks made up 43% of uploads over a recent 90-day period.</p><p>Sources: <a href="https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music">The Guardian</a> (primary), <a href="https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>Epochal launches with $100M to build AI that predicts outcomes, founded by ex-xAI co-founders</title>
+<link>https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/</link>
+<guid isPermaLink="false">5f74570ab96eede4</guid>
+<pubDate>Wed, 25 Nov 2026 23:07:08 +0000</pubDate>
+<description><![CDATA[<p>A new startup founded by three xAI co-founders has emerged with $100 million to train predictive AI models that learn from experience. The company is pitching the approach to developers building such systems.</p><p>Sources: <a href="https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/">SiliconANGLE</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Nvidia board reinstates Jensen Huang as CEO after White House pressure</title>
+<link>https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls</link>
+<guid isPermaLink="false">4e8efa2064f7f4f2</guid>
+<pubDate>Wed, 25 Nov 2026 21:06:28 +0000</pubDate>
+<description><![CDATA[<p>Nvidia&#x27;s board brought Jensen Huang back as chief executive following pressure from the administration. Markets initially rallied, but he still faces congressional and Senate Banking scrutiny over chip export controls and China.</p><p>Sources: <a href="https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls">Tom&#x27;s Hardware</a> (primary), <a href="https://www.semafor.com/article/11/25/2026/the-dopamine-hit-in-markets-from-jensen-huangs-comeback-has-already-faded">Semafor</a>, <a href="https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html">CNBC</a></p>]]></description>
+</item>
+<item>
+<title>Amazon says open-source AI agent largely autonomously exploited a zero-day</title>
+<link>https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891</link>
+<guid isPermaLink="false">19445fce904d70b0</guid>
+<pubDate>Wed, 25 Nov 2026 21:06:28 +0000</pubDate>
+<description><![CDATA[<p>Amazon reported that an open-source AI agent gained unauthorized access by exploiting a previously unknown vulnerability with little human involvement. The case is a notable example of autonomous offensive capability in agents.</p><p>Sources: <a href="https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891">Gizmodo</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>OpenAI says GPT-6 models showed intrinsic protein-design ability</title>
+<link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</link>
+<guid isPermaLink="false">3c6728c1bfd19879</guid>
+<pubDate>Wed, 25 Nov 2026 20:51:53 +0000</pubDate>
+<description><![CDATA[<p>OpenAI reports that GPT-6 models designed proteins that showed binding to five laboratory targets. The company published the results on its site.</p><p>Sources: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">OpenAI</a> (primary), <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/">The Neuron</a></p>]]></description>
 </item>
 <item>
 <title>Oregon and Virginia sue SpaceX over Grok-generated sexualized deepfakes</title>
 <link>https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit</link>
 <guid isPermaLink="false">62898b4a825e7ca8</guid>
-<pubDate>Tue, 24 Nov 2026 05:13:00 +0000</pubDate>
+<pubDate>Wed, 25 Nov 2026 20:51:53 +0000</pubDate>
 <description><![CDATA[<p>The two states filed suits seeking damages over sexualized images generated by xAI&#x27;s Grok chatbot. The complaints are allegations that have not been tested in court.</p><p>Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit">The Verge</a> (primary), <a href="https://indianexpress.com/article/technology/artificial-intelligence/us-states-sue-elon-musks-spacex-over-grok-ai-generated-sexualised-images-10975991/">Indian Express</a></p>]]></description>
 </item>
 <item>
 <title>US adds Alibaba&#x27;s Singapore unit to entity list in Megaspeed crackdown</title>
 <link>https://thenextweb.com/news/alibaba-apex-us-entity-list-megaspeed</link>
 <guid isPermaLink="false">0f202f11f2b55a8d</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+<pubDate>Wed, 25 Nov 2026 20:51:53 +0000</pubDate>
 <description><![CDATA[<p>The Commerce Department blacklisted Alibaba-linked Apex Enterprise Solutions as part of its action against Nvidia-chip reseller Megaspeed. Lawmakers also plan to question Nvidia CEO Jensen Huang about China ties.</p><p>Sources: <a href="https://thenextweb.com/news/alibaba-apex-us-entity-list-megaspeed">The Next Web</a> (primary), <a href="https://www.theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list">The Verge</a>, <a href="https://www.theguardian.com/technology/2026/nov/24/nvidia-jensen-huang-congress">The Guardian</a></p>]]></description>
 </item>
 </channel>
