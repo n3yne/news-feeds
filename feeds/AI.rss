@@ -5,14 +5,28 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 21:05:50 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:06:04 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI&#x27;s Altman and Brockman answer Anthropic with their own proposal for evolving limits on superintelligence</title>
+<link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
+<guid isPermaLink="false">5e96a7c737304ab8</guid>
+<pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
+<description><![CDATA[<p>A few hours after Dario Amodei&#x27;s essay calling for laws to pace the AI frontier, OpenAI leaders published a blog post proposing evolving limits on how smart superintelligence becomes relative to people, with no government enforcement role. OpenAI also says it paused training and evaluation of its most capable models in September at a real competitive cost.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch</a></p>]]></description>
+</item>
 <item>
 <title>Historian uses pre-release OpenAI model to identify artist of anonymous 1808 sketchbook</title>
 <link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
 <guid isPermaLink="false">c8cabeee555b2f5a</guid>
 <pubDate>Mon, 30 Nov 2026 20:09:00 +0000</pubDate>
 <description><![CDATA[<p>A Wilfrid Laurier historian with early access to OpenAI&#x27;s latest model found the likely artist, a French nobleman, in about 20 minutes by following a lead from a 2014 thesis footnote. He confirmed it from a diary entry and cautions AI is not ready for high-level historical interpretation.</p><p>Sources: <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic reportedly used Claude to find a potential flaw in post-quantum encryption schemes</title>
+<link>https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/</link>
+<guid isPermaLink="false">fae327530c38c34c</guid>
+<pubDate>Mon, 30 Nov 2026 19:10:31 +0000</pubDate>
+<description><![CDATA[<p>Cryptographer Nadim Kobeissi says Anthropic will publish a cryptanalysis paper this week on lattice-based schemes ML-KEM, Falcon and ML-DSA, found by prompting Claude. He says it does not affect RSA, and other researchers say widely used encryption remains safe against current attackers.</p><p>Sources: <a href="https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/">The Decoder</a> (primary), <a href="https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/">The Decoder</a></p>]]></description>
 </item>
 <item>
 <title>Amazon plans to sell Trainium AI chips directly to outside data centers from late 2027</title>
@@ -90,6 +104,13 @@
 <guid isPermaLink="false">f1a2d46377aa272d</guid>
 <pubDate>Mon, 30 Nov 2026 13:47:00 +0000</pubDate>
 <description><![CDATA[<p>Amazon Web Services unveiled Quick Docs, Quick Sheets and Quick Slides, where AI agents can edit, comment and make tracked changes alongside users. Quick Docs enters preview in December, the other two follow in January 2027, and AWS Quick starts at $20 per user per month.</p><p>Sources: <a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work">Amazon</a> (primary), <a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>China to require export licenses for certain dual-use legged robots from December 29</title>
+<link>https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots</link>
+<guid isPermaLink="false">77197aaaf4293e21</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[<p>China will begin licensing exports of certain dual-use legged robots on December 29, adding robotics to its export-control regime.</p><p>Sources: <a href="https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots">Nikkei Asia</a> (primary), <a href="https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots">Nikkei Asia</a></p>]]></description>
 </item>
 <item>
 <title>Google makes Gemini 4 Carbon generally available in its API and apps</title>

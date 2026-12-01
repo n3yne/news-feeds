@@ -1931,6 +1931,90 @@
     "sketchbook",
     "uses"
    ]
+  },
+  {
+   "id": "5e96a7c737304ab8",
+   "title": "OpenAI's Altman and Brockman answer Anthropic with their own proposal for evolving limits on superintelligence",
+   "description": "A few hours after Dario Amodei's essay calling for laws to pace the AI frontier, OpenAI leaders published a blog post proposing evolving limits on how smart superintelligence becomes relative to people, with no government enforcement role. OpenAI also says it paused training and evaluation of its most capable models in September at a real competitive cost.",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    }
+   ],
+   "published": "2026-11-30T21:17:40+00:00",
+   "added": "2026-12-01T01:06:04+00:00",
+   "tokens": [
+    "altman",
+    "answer",
+    "anthropic",
+    "brockman",
+    "evolving",
+    "limits",
+    "openai",
+    "own",
+    "proposal",
+    "superintelligence",
+    "their"
+   ]
+  },
+  {
+   "id": "fae327530c38c34c",
+   "title": "Anthropic reportedly used Claude to find a potential flaw in post-quantum encryption schemes",
+   "description": "Cryptographer Nadim Kobeissi says Anthropic will publish a cryptanalysis paper this week on lattice-based schemes ML-KEM, Falcon and ML-DSA, found by prompting Claude. He says it does not affect RSA, and other researchers say widely used encryption remains safe against current attackers.",
+   "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+   "source_name": "The Decoder",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+    }
+   ],
+   "published": "2026-11-30T19:10:31+00:00",
+   "added": "2026-12-01T01:06:04+00:00",
+   "tokens": [
+    "anthropic",
+    "claude",
+    "encryption",
+    "find",
+    "flaw",
+    "post",
+    "potential",
+    "quantum",
+    "reportedly",
+    "schemes",
+    "used"
+   ]
+  },
+  {
+   "id": "77197aaaf4293e21",
+   "title": "China to require export licenses for certain dual-use legged robots from December 29",
+   "description": "China will begin licensing exports of certain dual-use legged robots on December 29, adding robotics to its export-control regime.",
+   "link": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots",
+   "source_name": "Nikkei Asia",
+   "sources": [
+    {
+     "name": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots"
+    }
+   ],
+   "published": "2026-11-30T12:00:00+00:00",
+   "added": "2026-12-01T01:06:04+00:00",
+   "tokens": [
+    "29",
+    "certain",
+    "china",
+    "december",
+    "dual",
+    "export",
+    "legged",
+    "licenses",
+    "require",
+    "robots",
+    "use"
+   ]
   }
  ]
 }
