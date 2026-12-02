@@ -5,8 +5,15 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 23:07:17 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 03:11:24 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>UK prime minister Burnham warns of &#x27;huge risks&#x27; from frontier AI and seeks international agreement by 2027 G20</title>
+<link>https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/</link>
+<guid isPermaLink="false">d558c4950219b4d5</guid>
+<pubDate>Wed, 02 Dec 2026 03:11:24 +0000</pubDate>
+<description><![CDATA[<p>Andy Burnham called for international cooperation on frontier AI risks and said he hopes to secure an agreement at the 2027 G20 summit, which the UK hosts.</p><p>Sources: <a href="https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/">Reuters</a> (primary), <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/">The Neuron</a>, <a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html">The Hacker News</a></p>]]></description>
+</item>
 <item>
 <title>Amazon releases Ergo, its first open-weight model, a 1.1-trillion-parameter mixture-of-experts</title>
 <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>

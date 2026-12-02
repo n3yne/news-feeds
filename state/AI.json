@@ -2288,6 +2288,41 @@
     "signs",
     "year"
    ]
+  },
+  {
+   "id": "d558c4950219b4d5",
+   "title": "UK prime minister Burnham warns of 'huge risks' from frontier AI and seeks international agreement by 2027 G20",
+   "description": "Andy Burnham called for international cooperation on frontier AI risks and said he hopes to secure an agreement at the 2027 G20 summit, which the UK hosts.",
+   "link": "https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/",
+   "source_name": "Reuters",
+   "sources": [
+    {
+     "name": "The Neuron",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    }
+   ],
+   "published": "2026-12-02T03:11:24+00:00",
+   "added": "2026-12-02T03:11:24+00:00",
+   "tokens": [
+    "2027",
+    "agreement",
+    "ai",
+    "burnham",
+    "frontier",
+    "g20",
+    "huge",
+    "international",
+    "minister",
+    "prime",
+    "risks",
+    "seeks",
+    "uk",
+    "warns"
+   ]
   }
  ]
 }
