@@ -2461,6 +2461,34 @@
     "unveils",
     "weight"
    ]
+  },
+  {
+   "id": "3a51881186ac34b4",
+   "title": "Microsoft details AI-assisted intrusion at an ISP that compromised three servers in 13 minutes",
+   "description": "Microsoft's threat intelligence team says an attacker used the CyberStrikeAI testing platform to steal database credentials and plant web shells on three peer servers at an internet service provider. Microsoft found no evidence the attack was fully autonomous and noted seven other intrusions with similar AI-assisted patterns.",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "source_name": "The Hacker News",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+    }
+   ],
+   "published": "2026-12-02T13:08:25+00:00",
+   "added": "2026-12-02T13:08:25+00:00",
+   "tokens": [
+    "13",
+    "ai",
+    "assisted",
+    "compromised",
+    "details",
+    "intrusion",
+    "isp",
+    "microsoft",
+    "minutes",
+    "servers",
+    "three"
+   ]
   }
  ]
 }

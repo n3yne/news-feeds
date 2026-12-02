@@ -5,8 +5,15 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 02 Dec 2026 11:06:20 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 13:08:25 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Microsoft details AI-assisted intrusion at an ISP that compromised three servers in 13 minutes</title>
+<link>https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html</link>
+<guid isPermaLink="false">3a51881186ac34b4</guid>
+<pubDate>Wed, 02 Dec 2026 13:08:25 +0000</pubDate>
+<description><![CDATA[<p>Microsoft&#x27;s threat intelligence team says an attacker used the CyberStrikeAI testing platform to steal database credentials and plant web shells on three peer servers at an internet service provider. Microsoft found no evidence the attack was fully autonomous and noted seven other intrusions with similar AI-assisted patterns.</p><p>Sources: <a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">The Hacker News</a> (primary), <a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">The Hacker News</a></p>]]></description>
+</item>
 <item>
 <title>Nvidia&#x27;s Huang tells House committees he saw no sign Megaspeed diverted chips to China; Lutnick to testify before Senate Banking</title>
 <link>https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html</link>
