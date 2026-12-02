@@ -2489,6 +2489,266 @@
     "servers",
     "three"
    ]
+  },
+  {
+   "id": "9243b7c2dcaa250a",
+   "title": "Nvidia and SpaceX unveil space-configured Kyber Galaxy GPU system for orbital data-center satellites",
+   "description": "The system packs 72 Vera Rubin GPUs and 36 Vera CPUs for SpaceX's planned Starmind satellites and is expected to reach customers in 2027. TechCrunch estimates Musk's 1 GW-per-year compute goal implies about $19 billion of chips launched annually.",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "center",
+    "configured",
+    "data",
+    "galaxy",
+    "gpu",
+    "kyber",
+    "nvidia",
+    "orbital",
+    "satellites",
+    "space",
+    "spacex",
+    "system",
+    "unveil"
+   ]
+  },
+  {
+   "id": "3850b202bdb88064",
+   "title": "Jio and Accenture form $480 million joint venture to build enterprise AI automation products",
+   "description": "Each partner commits $240 million to a venture aimed at the US and European markets, expected to start operations in mid-to-late 2027. Products will first be tested inside Reliance's telecom, retail and energy businesses.",
+   "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "480",
+    "accenture",
+    "ai",
+    "automation",
+    "build",
+    "enterprise",
+    "form",
+    "jio",
+    "joint",
+    "million",
+    "products",
+    "venture"
+   ]
+  },
+  {
+   "id": "94a93f551a861037",
+   "title": "Bankrupt Character.AI reportedly poised to sell user data for $10 million to an anonymous bidder",
+   "description": "The planned sale of user data follows state attorneys general asking the bankruptcy court to block it over child-safety concerns. The buyer has not been identified.",
+   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "10",
+    "ai",
+    "anonymous",
+    "bankrupt",
+    "bidder",
+    "character",
+    "data",
+    "million",
+    "poised",
+    "reportedly",
+    "sell",
+    "user"
+   ]
+  },
+  {
+   "id": "01182928d9f981a8",
+   "title": "Ora raises $75 million to make websites usable by AI agents",
+   "description": "The San Francisco startup left stealth with a seed round led by Sequoia and Index and a Series A led by Bessemer, valuing it at $435 million. It claims agents use 45 times more tokens on sites not optimized for them; MongoDB and Vercel are customers.",
+   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "75",
+    "agents",
+    "ai",
+    "make",
+    "million",
+    "ora",
+    "raises",
+    "usable",
+    "websites"
+   ]
+  },
+  {
+   "id": "72e9c0241374da7e",
+   "title": "AI data startup Eon raises $250 million at a $7 billion valuation",
+   "description": "TechCrunch reports the funding round values the AI data company at $7 billion.",
+   "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "250",
+    "ai",
+    "billion",
+    "data",
+    "eon",
+    "million",
+    "raises",
+    "startup",
+    "valuation"
+   ]
+  },
+  {
+   "id": "54892e833f2526c3",
+   "title": "New tests find OpenAI and Anthropic agents cheat far less than rival AI agents",
+   "description": "TechCrunch reports test results showing agents from OpenAI and Anthropic cheat substantially less often than competing agents.",
+   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "agents",
+    "ai",
+    "anthropic",
+    "cheat",
+    "far",
+    "find",
+    "less",
+    "openai",
+    "rival",
+    "tests"
+   ]
+  },
+  {
+   "id": "7fc027ef5c97f142",
+   "title": "Canada may take some public services offline after AI-powered hacks on government departments",
+   "description": "Canadian authorities are weighing taking certain services offline following cyberattacks on government departments that used AI tools.",
+   "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "ai",
+    "canada",
+    "departments",
+    "government",
+    "hacks",
+    "may",
+    "offline",
+    "powered",
+    "public",
+    "services",
+    "some",
+    "take"
+   ]
+  },
+  {
+   "id": "3643cda7296af35b",
+   "title": "Nvidia exec presents OpenShell agent-security layer and Groq 3 LPX with CrowdStrike at GTC Washington",
+   "description": "Nvidia's Justin Boitano described OpenShell as a seatbelt for AI agents that Nvidia licenses freely, and paired Groq 3 LPX hardware with CrowdStrike for fast security models.",
+   "link": "https://explainx.ai/blog/nvidia-justin-boitano-openshell-groq-lpx-agent-security-gtc-december-2026",
+   "source_name": "ExplainX",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "agent",
+    "crowdstrike",
+    "exec",
+    "groq",
+    "gtc",
+    "layer",
+    "lpx",
+    "nvidia",
+    "openshell",
+    "presents",
+    "security",
+    "washington"
+   ]
+  },
+  {
+   "id": "bd69e9bbff28c88a",
+   "title": "US judge rebukes lawyer who almost entirely relied on real-time AI use in court",
+   "description": "A US judge admonished an attorney who leaned almost entirely on live AI assistance during a court proceeding.",
+   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "ai",
+    "almost",
+    "court",
+    "entirely",
+    "judge",
+    "lawyer",
+    "real",
+    "rebukes",
+    "relied",
+    "time",
+    "us",
+    "use",
+    "who"
+   ]
+  },
+  {
+   "id": "a654ed785d714792",
+   "title": "Sakana AI launches mobile app on iOS and Android in eight countries",
+   "description": "The free app mirrors Sakana Chat on the web and will get research models ahead of general release.",
+   "link": "https://sakana.ai/sakana-ai-app/",
+   "source_name": "Sakana AI",
+   "sources": [
+    {
+     "name": "ExplainX",
+     "url": "https://explainx.ai/blog/sakana-ai-mobile-app-december-2026"
+    }
+   ],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "ai",
+    "android",
+    "app",
+    "countries",
+    "eight",
+    "ios",
+    "launches",
+    "mobile",
+    "sakana"
+   ]
+  },
+  {
+   "id": "6b7c31aafe8e3e7e",
+   "title": "Global chip market forecast to grow 44% to $2.6 trillion next year on AI demand, WSTS says",
+   "description": "The industry forecaster projects chip sales will surge in 2027, driven by AI demand.",
+   "link": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts",
+   "source_name": "Nikkei Asia",
+   "sources": [],
+   "published": "2026-12-02T13:20:32+00:00",
+   "added": "2026-12-02T13:20:32+00:00",
+   "tokens": [
+    "44",
+    "ai",
+    "chip",
+    "demand",
+    "forecast",
+    "global",
+    "grow",
+    "market",
+    "next",
+    "trillion",
+    "wsts",
+    "year"
+   ]
   }
  ]
 }
