@@ -28,10 +28,10 @@ Never use these as a primary link, and do not add a story whose only coverage is
 
 ## Significance and caps
 
-- Window: stories published in the last 24 hours.
-- Soft target: about 2 stories per run. Add fewer if little happened.
-- Hard cap: 8 stories per run, reserved for days with big news. The script enforces this.
-- Runs happen every 2 hours from 6 AM to 10 PM Eastern, so the daily ceiling is 72 stories. There is no daily cap beyond that.
+- Window: stories published in roughly the last 26 hours. The feed updates once a day, and the extra hours avoid gaps if a run is delayed. Duplicates are skipped automatically.
+- Soft target: about 10 to 20 stories per daily run. Add fewer on a slow news day. Do not pad.
+- Hard cap: 30 stories per run, enforced by the script, as a ceiling for exceptional news days.
+- The task runs once a day at 6:30 AM Eastern.
 - Rank by importance: a major release, a large deal, a ruling, or a safety incident beats a minor update.
 
 ## Duplicates

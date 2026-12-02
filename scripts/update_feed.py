@@ -35,7 +35,7 @@ import xml.etree.ElementTree as ET
 ZONE = ZoneInfo("America/New_York")
 FEED_RETENTION_DAYS = 30    # items older than this leave the feed
 STATE_RETENTION_DAYS = 90   # duplicate memory outlives the feed on purpose
-HARD_CAP_PER_RUN = 8
+HARD_CAP_PER_RUN = 30
 TITLE_SIMILARITY = 0.8      # token overlap that counts as the same headline
 
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref", "ref_src", "cmp", "ocid", "taid", "igshid"}
