@@ -2323,6 +2323,144 @@
     "uk",
     "warns"
    ]
+  },
+  {
+   "id": "7ba74b1ae71eb6ec",
+   "title": "Nvidia's Huang tells House committees he saw no sign Megaspeed diverted chips to China; Lutnick to testify before Senate Banking",
+   "description": "In a closed-door House interview, Jensen Huang said he did not believe Alice Huang was a Chinese intelligence asset and that, to his knowledge, Megaspeed did not divert chips to China. House Foreign Affairs chair Mast cited 'willful blindness', and the White House said Commerce Secretary Lutnick will testify on Nvidia after the Senate Banking chair threatened a subpoena.",
+   "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "source_name": "CNBC",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+    },
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/01/congress/white-house-says-lutnick-will-testify-on-nvidia-after-gop-outrage-01188114"
+    }
+   ],
+   "published": "2026-12-02T11:06:20+00:00",
+   "added": "2026-12-02T11:06:20+00:00",
+   "tokens": [
+    "banking",
+    "before",
+    "china",
+    "chips",
+    "committees",
+    "diverted",
+    "he",
+    "house",
+    "huang",
+    "lutnick",
+    "megaspeed",
+    "no",
+    "nvidia",
+    "saw",
+    "senate",
+    "sign",
+    "tells",
+    "testify"
+   ]
+  },
+  {
+   "id": "62ad41a383d184e7",
+   "title": "OpenAI reportedly struggles to close funding round, cutting target to up to $20 billion at a $1.25 trillion valuation",
+   "description": "The Financial Times reports OpenAI lowered its raise from $30 billion at $1.4 trillion after weak investor demand, and that it posted an operating loss of about $13.5 billion last quarter including stock-based compensation. The company has reportedly pushed its IPO to the first half of 2027.",
+   "link": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+   "source_name": "The Decoder",
+   "sources": [
+    {
+     "name": "Tech Funding News",
+     "url": "https://techfundingnews.com/openai-struggles-to-close-20b-round-at-1-25t-valuation-after-anthropic-ipo"
+    }
+   ],
+   "published": "2026-12-02T11:06:20+00:00",
+   "added": "2026-12-02T11:06:20+00:00",
+   "tokens": [
+    "20",
+    "25",
+    "billion",
+    "close",
+    "cutting",
+    "funding",
+    "openai",
+    "reportedly",
+    "round",
+    "struggles",
+    "target",
+    "trillion",
+    "up",
+    "valuation"
+   ]
+  },
+  {
+   "id": "c91957f1152d9adb",
+   "title": "AI models from Anthropic and Google independently find an 18-year-old critical flaw in UEFI network-boot code",
+   "description": "CVE-2026-97631, rated CVSS 9.5, is a pre-boot remote code execution bug in the PXE driver of the EDK II firmware stack, present since 2008. An unreleased Anthropic research model and Google's AI found it independently; the upstream fix was merged in October but many device firmware updates are still pending.",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "source_name": "The Hacker News",
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/anthropic-model-finds-18-year-old-pre-boot-firmware-flaw/"
+    }
+   ],
+   "published": "2026-12-02T11:06:20+00:00",
+   "added": "2026-12-02T11:06:20+00:00",
+   "tokens": [
+    "18",
+    "ai",
+    "anthropic",
+    "boot",
+    "code",
+    "critical",
+    "find",
+    "flaw",
+    "google",
+    "independently",
+    "models",
+    "network",
+    "old",
+    "uefi",
+    "year"
+   ]
+  },
+  {
+   "id": "ce6342e306103c00",
+   "title": "Nvidia unveils Nemotron 4 open-weight model family, with Super due in early 2027",
+   "description": "Nvidia announced Nemotron 4 open models for enterprise and industry use, with a Super variant for agents and coding due early 2027 followed by Ultra and Lightning versions. It also announced a Nemotron Decision routing model and claims up to 5x throughput without giving a baseline.",
+   "link": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "source_name": "Nvidia Newsroom",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/"
+    }
+   ],
+   "published": "2026-12-02T11:06:20+00:00",
+   "added": "2026-12-02T11:06:20+00:00",
+   "tokens": [
+    "2027",
+    "due",
+    "early",
+    "family",
+    "model",
+    "nemotron",
+    "nvidia",
+    "open",
+    "super",
+    "unveils",
+    "weight"
+   ]
   }
  ]
 }
