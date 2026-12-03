@@ -5,8 +5,148 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 02 Dec 2026 13:20:32 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 11:42:55 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nvidia&#x27;s Huang acknowledges some of its AI chips were diverted to China, lawmakers say</title>
+<link>https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html</link>
+<guid isPermaLink="false">f5844f54aabc2965</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Lawmakers say Nvidia CEO Jensen Huang acknowledged in closed-door House interviews that some of the company&#x27;s chips were diverted to China, a shift from earlier denials. He is due to appear before the Senate Banking Committee on December 3.</p><p>Sources: <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html">CNBC</a> (primary), <a href="https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china">Bloomberg</a>, <a href="https://siliconangle.com/2026/12/02/jensen-huang-acknowledges-some-nvidia-chips-were-diverted-to-china/">SiliconANGLE</a></p>]]></description>
+</item>
+<item>
+<title>Google launches Gemini 4 Live and Gemini 4 Live Translate voice models</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
+<guid isPermaLink="false">bef04c4cd1bf5227</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Google released new real-time voice and translation models, including preview access for developers. The company reports time to first audio of about 0.39 seconds and translation across more than 70 languages.</p><p>Sources: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Google</a> (primary), <a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost">Ars Technica</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI reverses Cursor cutoff, agreeing with SpaceX to keep its models in Grok Build</title>
+<link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
+<guid isPermaLink="false">a2bbe83533141005</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>OpenAI reached a new agreement with SpaceX to keep offering its models in Grok Build, the coding tool formerly known as Cursor. It had previously planned to stop supplying the product.</p><p>Sources: <a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/">TechCrunch</a> (primary), <a href="https://www.unite.ai/openai-reaches-spacex-agreement-to-keep-models-in-grok-build/">Unite.AI</a></p>]]></description>
+</item>
+<item>
+<title>Google to invest $17 billion in a data center campus in Georgia</title>
+<link>https://reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02</link>
+<guid isPermaLink="false">c11f1dc5832acb89</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Google announced a $17 billion data center campus in Columbia County, Georgia, expected to add about 450 permanent jobs. The company is also increasing energy-assistance funding to $15 million.</p><p>Sources: <a href="https://reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02">Reuters</a> (primary), <a href="https://www.aiaffairs.com/markets/google-17-billion-georgia-data-centre-energy-bills/">AI Affairs</a></p>]]></description>
+</item>
+<item>
+<title>Meta reportedly nears multibillion-dollar lease of Google AI chips from Crux AI</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture</link>
+<guid isPermaLink="false">68acad20046115b0</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Bloomberg reports Meta is close to renting Google TPU capacity from Crux AI, a Google-Blackstone venture, and is also near a separate Google Cloud deal. Neither agreement had been announced as signed.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture">Bloomberg</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Salesforce and OpenAI launch ChatGPTforce to bring CRM work into ChatGPT</title>
+<link>https://cxtoday.com/in-brief/salesforce-and-openai-launch-chatgptforce-bringing-crm-work-into-chatgpt</link>
+<guid isPermaLink="false">15dd853769373d74</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>The integration lets employees work with Salesforce customer records inside ChatGPT while keeping existing permissions. It was announced alongside quarterly results, and Salesforce shares fell on its guidance.</p><p>Sources: <a href="https://cxtoday.com/in-brief/salesforce-and-openai-launch-chatgptforce-bringing-crm-work-into-chatgpt">CX Today</a> (primary), <a href="https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html">CNBC</a>, <a href="https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/">SiliconANGLE</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI opens its always-on Dots agent to ChatGPT Plus subscribers</title>
+<link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+<guid isPermaLink="false">bf55831474d78237</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Dots, an agent that runs on its own virtual computer, is now available on the $20-a-month Plus plan and more widely across paid tiers. Its usage counts against subscription limits.</p><p>Sources: <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">TechCrunch</a> (primary), <a href="https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/">9to5Mac</a></p>]]></description>
+</item>
+<item>
+<title>Jeff Dean&#x27;s AI-for-science startup Discovery Loop raises $1.2 billion seed round</title>
+<link>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</link>
+<guid isPermaLink="false">3c825d813a83bb54</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Discovery Loop, co-founded by Jeff Dean, raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. No valuation was disclosed.</p><p>Sources: <a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/">TechCrunch</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>EU ban on AI nudification systems takes effect</title>
+<link>https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines</link>
+<guid isPermaLink="false">0b2c90f423f7fdd6</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>An AI Act prohibition on systems that create non-consensual intimate imagery of real people or child sexual abuse material began applying on December 2. Violations can draw fines of up to 35 million euros or 7% of global turnover.</p><p>Sources: <a href="https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines">The Next Web</a> (primary), <a href="https://www.aiaffairs.com/government/eu-ai-act-nudification-app-ban-takes-effect/">AI Affairs</a></p>]]></description>
+</item>
+<item>
+<title>New Mexico sues Elon Musk and xAI over Grok-generated sexual images of children</title>
+<link>https://www.aa.com.tr/en/world/new-mexico-sues-elon-musk-xai-over-grok-child-sexual-abuse-material/4144908</link>
+<guid isPermaLink="false">f2c33b02900e195a</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>New Mexico&#x27;s attorney general filed suit alleging that Grok was used to generate child sexual abuse material and other non-consensual sexualized images. It follows similar suits brought by other states in November.</p><p>Sources: <a href="https://www.aa.com.tr/en/world/new-mexico-sues-elon-musk-xai-over-grok-child-sexual-abuse-material/4144908">Anadolu Agency</a> (primary), <a href="https://www.organmountainnews.com/new-mexico-musk-grok-child-exploitation-lawsuit-2026/">Organ Mountain News</a></p>]]></description>
+</item>
+<item>
+<title>Trump administration reportedly disbanded tech-theft strike force as AI labs face espionage threats</title>
+<link>https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html</link>
+<guid isPermaLink="false">7ff231dbbbb3acbf</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>The New York Times reports that a Biden-era Justice and Commerce Department strike force, which had brought 25 technology-related national security cases, has been dissolved.</p><p>Sources: <a href="https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html">The New York Times</a> (primary), <a href="https://www.techmeme.com/261202/p10">Techmeme</a></p>]]></description>
+</item>
+<item>
+<title>Sanders calls AI a national emergency and urges Congress to act</title>
+<link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+<guid isPermaLink="false">de332f513811920a</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>In a Senate floor speech, Senator Bernie Sanders called for immediate action on AI and said he wants legislation to pause advanced development and ban superintelligence.</p><p>Sources: <a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/">TechCrunch</a> (primary), <a href="https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/">Fortune</a>, <a href="https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action">Al Jazeera</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic and AWS bring Claude to customers&#x27; own data centers</title>
+<link>https://claude.com/resources/articles/run-claude-on-premises-via-AWS-ai-factories</link>
+<guid isPermaLink="false">70f4e08418bf4c87</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Through AWS AI Factories, organizations can now run Claude models on their own premises. Claude Managed Agents is also entering beta on Amazon Bedrock.</p><p>Sources: <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-ai-factories">Anthropic</a> (primary), <a href="https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a>, <a href="https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/">SiliconANGLE</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI brings GPT-6 cyber offerings to Amazon Bedrock and offers up to $25 million in AWS credits</title>
+<link>https://openai.com/index/openai-aws-reinvent-2026</link>
+<guid isPermaLink="false">574d73863e278ecf</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>OpenAI expanded its AWS partnership to make GPT-6 models for security work available through Bedrock. Eligible customers can receive up to $50,000 in credits from a pool of up to $25 million.</p><p>Sources: <a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI</a> (primary), <a href="https://www.thehindubusinessline.com/info-tech/openai-aws-expand-partnership-to-strengthen-cyber-security/article71767817.ece">BusinessLine</a></p>]]></description>
+</item>
+<item>
+<title>Tencent, Alibaba and ByteDance reportedly shift planned Nvidia spending to Chinese chips</title>
+<link>https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309</link>
+<guid isPermaLink="false">b775b8b5c85bafa7</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Reuters reports the companies are redirecting parts of their 2027 Nvidia budgets to domestic chips after new US curbs, with Tencent weighing a move of up to half of a 30 billion yuan allocation. No company has confirmed a split.</p><p>Sources: <a href="https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309">Reuters via Investing.com</a> (primary), <a href="https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources">South China Morning Post</a></p>]]></description>
+</item>
+<item>
+<title>DeepSeek open-sources code for running its models on Huawei Ascend chips</title>
+<link>https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny</link>
+<guid isPermaLink="false">06e7b63e17ec3a8b</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>DeepSeek released inference code that it uses to serve DeepSeek V4.1 Flash in production on Huawei&#x27;s Ascend hardware.</p><p>Sources: <a href="https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny">South China Morning Post</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Anthropic&#x27;s report of a Claude user&#x27;s bomb threat led to police raid in South Korea</title>
+<link>https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/</link>
+<guid isPermaLink="false">ba8e70d862fdaaa2</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>Anthropic alerted the FBI to a threat made in a South Korean user&#x27;s chat, which led to a tactical police response at his apartment. The message turned out to be a bad joke.</p><p>Sources: <a href="https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/">The Decoder</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Docker fixes Sandboxes flaw that let malicious AI agent kits steal API keys</title>
+<link>https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html</link>
+<guid isPermaLink="false">7533c27b713da020</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>The vulnerability, CVE-2026-136998, could expose Anthropic, OpenAI and GitHub keys after a later update to an agent kit. Docker fixed it in version 0.55.0.</p><p>Sources: <a href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html">The Hacker News</a> (primary), <a href="https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes">Endor Labs</a></p>]]></description>
+</item>
+<item>
+<title>Ai2 releases DR Tulu 2, a 4-billion-parameter open deep-research agent</title>
+<link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+<guid isPermaLink="false">8ce253a3f85cd04a</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>The Allen Institute for AI says the small open model leads other open research agents on 9 of 10 benchmarks. Its accompanying framework trains agents using simulated search.</p><p>Sources: <a href="https://huggingface.co/blog/allenai/dr-tulu2">Ai2</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Clay Institute debates whether Anthropic researcher&#x27;s AI-assisted Riemann proof can win $1 million prize</title>
+<link>https://www.bbc.com/news/articles/c6wy0pe2g1jdo</link>
+<guid isPermaLink="false">6b9c9c25954774c8</guid>
+<pubDate>Thu, 03 Dec 2026 11:42:55 +0000</pubDate>
+<description><![CDATA[<p>The Clay Mathematics Institute says it is discussing how its prize rules apply to the claimed proof of the Riemann hypothesis produced with AI help.</p><p>Sources: <a href="https://www.bbc.com/news/articles/c6wy0pe2g1jdo">BBC</a> (primary), <a href="https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/">WinBuzzer</a></p>]]></description>
+</item>
 <item>
 <title>Nvidia and SpaceX unveil space-configured Kyber Galaxy GPU system for orbital data-center satellites</title>
 <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</link>

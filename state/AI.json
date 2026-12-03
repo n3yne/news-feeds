@@ -2749,6 +2749,533 @@
     "wsts",
     "year"
    ]
+  },
+  {
+   "id": "f5844f54aabc2965",
+   "title": "Nvidia's Huang acknowledges some of its AI chips were diverted to China, lawmakers say",
+   "description": "Lawmakers say Nvidia CEO Jensen Huang acknowledged in closed-door House interviews that some of the company's chips were diverted to China, a shift from earlier denials. He is due to appear before the Senate Banking Committee on December 3.",
+   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "source_name": "CNBC",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/02/jensen-huang-acknowledges-some-nvidia-chips-were-diverted-to-china/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "acknowledges",
+    "ai",
+    "china",
+    "chips",
+    "diverted",
+    "huang",
+    "lawmakers",
+    "nvidia",
+    "some"
+   ]
+  },
+  {
+   "id": "bef04c4cd1bf5227",
+   "title": "Google launches Gemini 4 Live and Gemini 4 Live Translate voice models",
+   "description": "Google released new real-time voice and translation models, including preview access for developers. The company reports time to first audio of about 0.39 seconds and translation across more than 70 languages.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source_name": "Google",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "gemini",
+    "google",
+    "launches",
+    "live",
+    "models",
+    "translate",
+    "voice"
+   ]
+  },
+  {
+   "id": "a2bbe83533141005",
+   "title": "OpenAI reverses Cursor cutoff, agreeing with SpaceX to keep its models in Grok Build",
+   "description": "OpenAI reached a new agreement with SpaceX to keep offering its models in Grok Build, the coding tool formerly known as Cursor. It had previously planned to stop supplying the product.",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/openai-reaches-spacex-agreement-to-keep-models-in-grok-build/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "agreeing",
+    "build",
+    "cursor",
+    "cutoff",
+    "grok",
+    "keep",
+    "models",
+    "openai",
+    "reverses",
+    "spacex"
+   ]
+  },
+  {
+   "id": "c11f1dc5832acb89",
+   "title": "Google to invest $17 billion in a data center campus in Georgia",
+   "description": "Google announced a $17 billion data center campus in Columbia County, Georgia, expected to add about 450 permanent jobs. The company is also increasing energy-assistance funding to $15 million.",
+   "link": "https://reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02",
+   "source_name": "Reuters",
+   "sources": [
+    {
+     "name": "AI Affairs",
+     "url": "https://www.aiaffairs.com/markets/google-17-billion-georgia-data-centre-energy-bills/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "17",
+    "billion",
+    "campus",
+    "center",
+    "data",
+    "georgia",
+    "google",
+    "invest"
+   ]
+  },
+  {
+   "id": "68acad20046115b0",
+   "title": "Meta reportedly nears multibillion-dollar lease of Google AI chips from Crux AI",
+   "description": "Bloomberg reports Meta is close to renting Google TPU capacity from Crux AI, a Google-Blackstone venture, and is also near a separate Google Cloud deal. Neither agreement had been announced as signed.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+   "source_name": "Bloomberg",
+   "sources": [],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "ai",
+    "chips",
+    "crux",
+    "dollar",
+    "google",
+    "lease",
+    "meta",
+    "multibillion",
+    "nears",
+    "reportedly"
+   ]
+  },
+  {
+   "id": "15dd853769373d74",
+   "title": "Salesforce and OpenAI launch ChatGPTforce to bring CRM work into ChatGPT",
+   "description": "The integration lets employees work with Salesforce customer records inside ChatGPT while keeping existing permissions. It was announced alongside quarterly results, and Salesforce shares fell on its guidance.",
+   "link": "https://cxtoday.com/in-brief/salesforce-and-openai-launch-chatgptforce-bringing-crm-work-into-chatgpt",
+   "source_name": "CX Today",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "bring",
+    "chatgpt",
+    "chatgptforce",
+    "crm",
+    "launch",
+    "openai",
+    "salesforce",
+    "work"
+   ]
+  },
+  {
+   "id": "bf55831474d78237",
+   "title": "OpenAI opens its always-on Dots agent to ChatGPT Plus subscribers",
+   "description": "Dots, an agent that runs on its own virtual computer, is now available on the $20-a-month Plus plan and more widely across paid tiers. Its usage counts against subscription limits.",
+   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "agent",
+    "always",
+    "chatgpt",
+    "dots",
+    "openai",
+    "opens",
+    "plus",
+    "subscribers"
+   ]
+  },
+  {
+   "id": "3c825d813a83bb54",
+   "title": "Jeff Dean's AI-for-science startup Discovery Loop raises $1.2 billion seed round",
+   "description": "Discovery Loop, co-founded by Jeff Dean, raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. No valuation was disclosed.",
+   "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "ai",
+    "billion",
+    "dean",
+    "discovery",
+    "jeff",
+    "loop",
+    "raises",
+    "round",
+    "science",
+    "seed",
+    "startup"
+   ]
+  },
+  {
+   "id": "0b2c90f423f7fdd6",
+   "title": "EU ban on AI nudification systems takes effect",
+   "description": "An AI Act prohibition on systems that create non-consensual intimate imagery of real people or child sexual abuse material began applying on December 2. Violations can draw fines of up to 35 million euros or 7% of global turnover.",
+   "link": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "AI Affairs",
+     "url": "https://www.aiaffairs.com/government/eu-ai-act-nudification-app-ban-takes-effect/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "ai",
+    "ban",
+    "effect",
+    "eu",
+    "nudification",
+    "systems",
+    "takes"
+   ]
+  },
+  {
+   "id": "f2c33b02900e195a",
+   "title": "New Mexico sues Elon Musk and xAI over Grok-generated sexual images of children",
+   "description": "New Mexico's attorney general filed suit alleging that Grok was used to generate child sexual abuse material and other non-consensual sexualized images. It follows similar suits brought by other states in November.",
+   "link": "https://www.aa.com.tr/en/world/new-mexico-sues-elon-musk-xai-over-grok-child-sexual-abuse-material/4144908",
+   "source_name": "Anadolu Agency",
+   "sources": [
+    {
+     "name": "Organ Mountain News",
+     "url": "https://www.organmountainnews.com/new-mexico-musk-grok-child-exploitation-lawsuit-2026/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "children",
+    "elon",
+    "generated",
+    "grok",
+    "images",
+    "mexico",
+    "musk",
+    "sexual",
+    "sues",
+    "xai"
+   ]
+  },
+  {
+   "id": "7ff231dbbbb3acbf",
+   "title": "Trump administration reportedly disbanded tech-theft strike force as AI labs face espionage threats",
+   "description": "The New York Times reports that a Biden-era Justice and Commerce Department strike force, which had brought 25 technology-related national security cases, has been dissolved.",
+   "link": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
+   "source_name": "The New York Times",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261202/p10"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "administration",
+    "ai",
+    "disbanded",
+    "espionage",
+    "face",
+    "force",
+    "labs",
+    "reportedly",
+    "strike",
+    "tech",
+    "theft",
+    "threats",
+    "trump"
+   ]
+  },
+  {
+   "id": "de332f513811920a",
+   "title": "Sanders calls AI a national emergency and urges Congress to act",
+   "description": "In a Senate floor speech, Senator Bernie Sanders called for immediate action on AI and said he wants legislation to pause advanced development and ban superintelligence.",
+   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "act",
+    "ai",
+    "calls",
+    "congress",
+    "emergency",
+    "national",
+    "sanders",
+    "urges"
+   ]
+  },
+  {
+   "id": "70f4e08418bf4c87",
+   "title": "Anthropic and AWS bring Claude to customers' own data centers",
+   "description": "Through AWS AI Factories, organizations can now run Claude models on their own premises. Claude Managed Agents is also entering beta on Amazon Bedrock.",
+   "link": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-ai-factories",
+   "source_name": "Anthropic",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "anthropic",
+    "aws",
+    "bring",
+    "centers",
+    "claude",
+    "customers",
+    "data",
+    "own"
+   ]
+  },
+  {
+   "id": "574d73863e278ecf",
+   "title": "OpenAI brings GPT-6 cyber offerings to Amazon Bedrock and offers up to $25 million in AWS credits",
+   "description": "OpenAI expanded its AWS partnership to make GPT-6 models for security work available through Bedrock. Eligible customers can receive up to $50,000 in credits from a pool of up to $25 million.",
+   "link": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source_name": "OpenAI",
+   "sources": [
+    {
+     "name": "BusinessLine",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-aws-expand-partnership-to-strengthen-cyber-security/article71767817.ece"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "25",
+    "amazon",
+    "aws",
+    "bedrock",
+    "brings",
+    "credits",
+    "cyber",
+    "gpt",
+    "million",
+    "offerings",
+    "offers",
+    "openai",
+    "up"
+   ]
+  },
+  {
+   "id": "b775b8b5c85bafa7",
+   "title": "Tencent, Alibaba and ByteDance reportedly shift planned Nvidia spending to Chinese chips",
+   "description": "Reuters reports the companies are redirecting parts of their 2027 Nvidia budgets to domestic chips after new US curbs, with Tencent weighing a move of up to half of a 30 billion yuan allocation. No company has confirmed a split.",
+   "link": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309",
+   "source_name": "Reuters via Investing.com",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "alibaba",
+    "bytedance",
+    "chinese",
+    "chips",
+    "nvidia",
+    "planned",
+    "reportedly",
+    "shift",
+    "spending",
+    "tencent"
+   ]
+  },
+  {
+   "id": "06e7b63e17ec3a8b",
+   "title": "DeepSeek open-sources code for running its models on Huawei Ascend chips",
+   "description": "DeepSeek released inference code that it uses to serve DeepSeek V4.1 Flash in production on Huawei's Ascend hardware.",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+   "source_name": "South China Morning Post",
+   "sources": [],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "ascend",
+    "chips",
+    "code",
+    "deepseek",
+    "huawei",
+    "models",
+    "open",
+    "running",
+    "sources"
+   ]
+  },
+  {
+   "id": "ba8e70d862fdaaa2",
+   "title": "Anthropic's report of a Claude user's bomb threat led to police raid in South Korea",
+   "description": "Anthropic alerted the FBI to a threat made in a South Korean user's chat, which led to a tactical police response at his apartment. The message turned out to be a bad joke.",
+   "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+   "source_name": "The Decoder",
+   "sources": [],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "anthropic",
+    "bomb",
+    "claude",
+    "korea",
+    "led",
+    "police",
+    "raid",
+    "report",
+    "south",
+    "threat",
+    "user"
+   ]
+  },
+  {
+   "id": "7533c27b713da020",
+   "title": "Docker fixes Sandboxes flaw that let malicious AI agent kits steal API keys",
+   "description": "The vulnerability, CVE-2026-136998, could expose Anthropic, OpenAI and GitHub keys after a later update to an agent kit. Docker fixed it in version 0.55.0.",
+   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "source_name": "The Hacker News",
+   "sources": [
+    {
+     "name": "Endor Labs",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "agent",
+    "ai",
+    "api",
+    "docker",
+    "fixes",
+    "flaw",
+    "keys",
+    "kits",
+    "let",
+    "malicious",
+    "sandboxes",
+    "steal"
+   ]
+  },
+  {
+   "id": "8ce253a3f85cd04a",
+   "title": "Ai2 releases DR Tulu 2, a 4-billion-parameter open deep-research agent",
+   "description": "The Allen Institute for AI says the small open model leads other open research agents on 9 of 10 benchmarks. Its accompanying framework trains agents using simulated search.",
+   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source_name": "Ai2",
+   "sources": [],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "agent",
+    "ai2",
+    "billion",
+    "deep",
+    "dr",
+    "open",
+    "parameter",
+    "releases",
+    "research",
+    "tulu"
+   ]
+  },
+  {
+   "id": "6b9c9c25954774c8",
+   "title": "Clay Institute debates whether Anthropic researcher's AI-assisted Riemann proof can win $1 million prize",
+   "description": "The Clay Mathematics Institute says it is discussing how its prize rules apply to the claimed proof of the Riemann hypothesis produced with AI help.",
+   "link": "https://www.bbc.com/news/articles/c6wy0pe2g1jdo",
+   "source_name": "BBC",
+   "sources": [
+    {
+     "name": "WinBuzzer",
+     "url": "https://winbuzzer.com/2026/12/02/ai-assisted-proof-of-riemann-hypothesis-leaves-1-million-prize-undecided-xcxwbn/"
+    }
+   ],
+   "published": "2026-12-03T11:42:55+00:00",
+   "added": "2026-12-03T11:42:55+00:00",
+   "tokens": [
+    "ai",
+    "anthropic",
+    "assisted",
+    "can",
+    "clay",
+    "debates",
+    "institute",
+    "million",
+    "prize",
+    "proof",
+    "researcher",
+    "riemann",
+    "whether",
+    "win"
+   ]
   }
  ]
 }
