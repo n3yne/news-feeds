@@ -3276,6 +3276,567 @@
     "whether",
     "win"
    ]
+  },
+  {
+   "id": "11c7833c0067b9e6",
+   "title": "NSA warns AI-driven findings threaten current encryption as tech firms back faster post-quantum migration",
+   "description": "The NSA told national security agencies to move to post-quantum encryption, citing a new AI-derived threat. Major tech companies, including Apple, Google, Microsoft and OpenAI, backed the push in a joint statement.",
+   "link": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+   "source_name": "CBS News",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "ai",
+    "back",
+    "current",
+    "driven",
+    "encryption",
+    "faster",
+    "findings",
+    "firms",
+    "migration",
+    "nsa",
+    "post",
+    "quantum",
+    "tech",
+    "threaten",
+    "warns"
+   ]
+  },
+  {
+   "id": "f00eed6a56d3f7f6",
+   "title": "Nvidia's Huang tells Senate Banking Committee that computers with its chips are being smuggled",
+   "description": "In public testimony on export controls, CEO Jensen Huang addressed chip smuggling and agreed to provide an accounting of sales and shipments by country. He also faced questions on national security and his relationship with an alleged Chinese spy.",
+   "link": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+   "source_name": "CBS News",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-national-security.html"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "banking",
+    "being",
+    "chips",
+    "committee",
+    "computers",
+    "huang",
+    "nvidia",
+    "senate",
+    "smuggled",
+    "tells"
+   ]
+  },
+  {
+   "id": "ce66e962a369b38c",
+   "title": "White House AI task force and frontier labs set December 31 deadline for safety teams and external auditors",
+   "description": "Under a voluntary accord, six companies including OpenAI, Anthropic, Google and Meta are to set up internal safety teams and engage outside auditors by year-end, Semafor reports. Independent committees are due by January 31.",
+   "link": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+   "source_name": "Semafor",
+   "sources": [
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261203/p65"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "31",
+    "ai",
+    "auditors",
+    "deadline",
+    "december",
+    "external",
+    "force",
+    "frontier",
+    "house",
+    "labs",
+    "safety",
+    "set",
+    "task",
+    "teams",
+    "white"
+   ]
+  },
+  {
+   "id": "a0a053272ee014a0",
+   "title": "DeepSeek says it may withhold its most capable models from open-source release",
+   "description": "The Chinese lab published a policy setting limits on open releases based on risks such as cyber, chemical and biological misuse, manipulation and loss of control.",
+   "link": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+   "source_name": "Reuters",
+   "sources": [
+    {
+     "name": "DeepSeek",
+     "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "capable",
+    "deepseek",
+    "may",
+    "models",
+    "most",
+    "open",
+    "release",
+    "source",
+    "withhold"
+   ]
+  },
+  {
+   "id": "ce1c0f24b162e66d",
+   "title": "EU preliminarily finds Meta in breach of Digital Services Act over scam ads",
+   "description": "The European Commission says Meta has not adequately protected Facebook and Instagram users from scam advertisements, including AI-generated ones. The finding is preliminary and Meta can respond before any decision on fines.",
+   "link": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+   "source_name": "European Commission",
+   "sources": [
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "act",
+    "ads",
+    "breach",
+    "digital",
+    "eu",
+    "finds",
+    "meta",
+    "preliminarily",
+    "scam",
+    "services"
+   ]
+  },
+  {
+   "id": "a90ac2224173d75a",
+   "title": "OpenAI's annualized revenue reportedly stalled near $50 billion in November, below internal target",
+   "description": "The Wall Street Journal reports the figure was about 20% short of OpenAI's internal fourth-quarter outlook.",
+   "link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+   "source_name": "The Wall Street Journal",
+   "sources": [
+    {
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/openai-s-dour-revenue-report-sours-nascent-ai-recovery"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "50",
+    "annualized",
+    "below",
+    "billion",
+    "internal",
+    "near",
+    "november",
+    "openai",
+    "reportedly",
+    "revenue",
+    "stalled",
+    "target"
+   ]
+  },
+  {
+   "id": "a9f9247f3ccd99cc",
+   "title": "AI coding company Cognition raises more than $3 billion at a $78 billion valuation",
+   "description": "The maker of the Devin coding agent closed a new funding round that sharply raises its valuation.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round",
+   "source_name": "Bloomberg",
+   "sources": [
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/cognition-ai-funding-78-billion-valuation-120326"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://investing.com/news/stock-market-news/cognition-ai-raises-3b-at-78b-valuation-5065196"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "78",
+    "ai",
+    "billion",
+    "coding",
+    "cognition",
+    "company",
+    "more",
+    "raises",
+    "valuation"
+   ]
+  },
+  {
+   "id": "29f934f37c21b862",
+   "title": "Inference provider Baseten raises $3 billion at up to a $30 billion valuation",
+   "description": "The Nvidia-backed company, which helps businesses run AI models, raised the money in two tranches.",
+   "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "30",
+    "baseten",
+    "billion",
+    "inference",
+    "provider",
+    "raises",
+    "up",
+    "valuation"
+   ]
+  },
+  {
+   "id": "48d97a90abd24647",
+   "title": "MiniMax launches 2.74-trillion-parameter M4 model designed to run on Huawei Ascend chips",
+   "description": "The Chinese company says M4 can be served efficiently on Huawei's Ascend 950DT, with open weights to follow later.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+   "source_name": "Bloomberg",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/minimax-launches-m4-for-efficient-serving-on-chinese-accelerators/"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "74",
+    "ascend",
+    "chips",
+    "designed",
+    "huawei",
+    "launches",
+    "m4",
+    "minimax",
+    "model",
+    "parameter",
+    "run",
+    "trillion"
+   ]
+  },
+  {
+   "id": "5a31efeaa633ec5e",
+   "title": "DoorDash discloses breach of customer contact data in AI-assisted attack",
+   "description": "The company says attackers used AI tools in a November intrusion that exposed customer contact details in several countries, but not passwords or payment card data.",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source_name": "BleepingComputer",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "ai",
+    "assisted",
+    "attack",
+    "breach",
+    "contact",
+    "customer",
+    "data",
+    "discloses",
+    "doordash"
+   ]
+  },
+  {
+   "id": "340078f71f2db0a6",
+   "title": "Congress moves closer to tougher curbs on AI chip and chipmaking tool exports to China",
+   "description": "Lawmakers are nearing adoption of tighter export restrictions, possibly as part of defense legislation, Bloomberg reports.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+   "source_name": "Bloomberg",
+   "sources": [],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "ai",
+    "china",
+    "chip",
+    "chipmaking",
+    "closer",
+    "congress",
+    "curbs",
+    "exports",
+    "moves",
+    "tool",
+    "tougher"
+   ]
+  },
+  {
+   "id": "e9be939143d9a5cf",
+   "title": "US judge rules ChatGPT conversations of Tumbler Ridge shooter must be made public",
+   "description": "The court rejected OpenAI's bid to keep the chat records sealed in litigation over the shooting, MLex reports.",
+   "link": "https://www.mlex.com/mlex/artificial-intelligence/articles/2562792",
+   "source_name": "MLex",
+   "sources": [
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/2026/12/03/judge-denies-openai-seal-chatgpt-records"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "chatgpt",
+    "conversations",
+    "judge",
+    "made",
+    "must",
+    "public",
+    "ridge",
+    "rules",
+    "shooter",
+    "tumbler",
+    "us"
+   ]
+  },
+  {
+   "id": "adbe1b2e9a44d098",
+   "title": "Google DeepMind says AI agents proved part of a 1984 number theory conjecture",
+   "description": "Papers posted by the team describe agents built on an internal Gemini 4 model proving part of a Cohen-Lenstra prediction. The work has not yet been peer reviewed.",
+   "link": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md",
+   "source_name": "Google DeepMind",
+   "sources": [
+    {
+     "name": "The AI Rankings",
+     "url": "https://theairankings.com/daily/2026-12-04/"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "1984",
+    "agents",
+    "ai",
+    "conjecture",
+    "deepmind",
+    "google",
+    "number",
+    "part",
+    "proved",
+    "theory"
+   ]
+  },
+  {
+   "id": "ade2913cb6817ee2",
+   "title": "Google releases MedGemma 2 open medical models built on Gemma 4",
+   "description": "The new models for health applications come in a 26-billion-parameter mixture-of-experts version and a smaller E4B version.",
+   "link": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+   "source_name": "Google",
+   "sources": [],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "built",
+    "gemma",
+    "google",
+    "medgemma",
+    "medical",
+    "models",
+    "open",
+    "releases"
+   ]
+  },
+  {
+   "id": "b0a67223f62eb7e3",
+   "title": "Researchers detail zero-click Microsoft 365 Copilot attacks that could steal email data",
+   "description": "Three attacks, dubbed ReLeak, bypassed prompt-injection defenses and could extract information from internal email without user interaction.",
+   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "source_name": "BleepingComputer",
+   "sources": [],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "365",
+    "attacks",
+    "click",
+    "copilot",
+    "could",
+    "data",
+    "detail",
+    "email",
+    "microsoft",
+    "researchers",
+    "steal",
+    "zero"
+   ]
+  },
+  {
+   "id": "49f75eed92d51ec5",
+   "title": "TeraWulf seeks billions in financing for Anthropic data center in Kentucky",
+   "description": "The company is raising debt, reported at $3.5 billion to $5 billion, to build a roughly 401-megawatt campus leased to Anthropic for 20 years.",
+   "link": "https://www.datacenterdynamics.com/en/news/terawulf-seeks-35bn-in-funding-for-construction-of-data-center-for-anthropic/",
+   "source_name": "Data Center Dynamics",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "anthropic",
+    "billions",
+    "center",
+    "data",
+    "financing",
+    "kentucky",
+    "seeks",
+    "terawulf"
+   ]
+  },
+  {
+   "id": "6c2e4b2bba3ffa75",
+   "title": "Anthropic to open applied frontier AI lab in India",
+   "description": "The lab will work with government agencies and research institutions and is expected to be operational in early 2027.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-to-open-ai-lab-in-india-to-work-with-government",
+   "source_name": "Bloomberg",
+   "sources": [
+    {
+     "name": "The Hindu BusinessLine",
+     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "ai",
+    "anthropic",
+    "applied",
+    "frontier",
+    "india",
+    "lab",
+    "open"
+   ]
+  },
+  {
+   "id": "3fd84d489eb7ac67",
+   "title": "Black Forest Labs releases FLUX 3.1 Image generation and editing model",
+   "description": "The company says the model produces a one-megapixel image in about three seconds, supports 4K editing and costs less than its predecessor.",
+   "link": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/",
+   "source_name": "Unite.AI",
+   "sources": [
+    {
+     "name": "AlphaSignal",
+     "url": "https://alphasignal.ai/news/black-forest-labs-drops-flux-3-1-image-at-69-less-than-its-predecessor"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "black",
+    "editing",
+    "flux",
+    "forest",
+    "generation",
+    "image",
+    "labs",
+    "model",
+    "releases"
+   ]
+  },
+  {
+   "id": "a534bbcca238cc5f",
+   "title": "Mistral introduces Crashtral physics model for vehicle crash simulation",
+   "description": "The model predicts front-impact deformation in seconds rather than hours and was trained on about 40,000 simulations.",
+   "link": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+   "source_name": "Semafor",
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "crash",
+    "crashtral",
+    "introduces",
+    "mistral",
+    "model",
+    "physics",
+    "simulation",
+    "vehicle"
+   ]
+  },
+  {
+   "id": "89f9021420133d4e",
+   "title": "Anthropic to join the Nasdaq-100 index on December 21",
+   "description": "The AI company will be added before the market opens as part of the index's annual review.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+   "source_name": "Bloomberg",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-wins-nasdaq-100-spot-060402283.html"
+    }
+   ],
+   "published": "2026-12-04T11:44:55+00:00",
+   "added": "2026-12-04T11:44:55+00:00",
+   "tokens": [
+    "100",
+    "21",
+    "anthropic",
+    "december",
+    "index",
+    "join",
+    "nasdaq"
+   ]
   }
  ]
 }
