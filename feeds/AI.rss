@@ -5,8 +5,134 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 04 Dec 2026 11:44:55 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 11:44:39 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI and Anthropic disclose that unreleased models found weaknesses in internet cryptography</title>
+<link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+<guid isPermaLink="false">cf520d8e4c137954</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>The labs said in a joint statement that the findings pose no immediate threat and do not affect NIST&#x27;s post-quantum standards. Both are moving their own post-quantum migration up to the first half of 2027 and adding model safeguards.</p><p>Sources: <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a> (primary), <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI</a>, <a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">CNBC</a>, <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>NSA weighs restrictions on AI-powered cryptography research after asking labs to pause it</title>
+<link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
+<guid isPermaLink="false">af4959d56d607990</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>Reuters reports the agency is considering limits and security clearances for the work, and that Google, OpenAI and Anthropic were asked to halt it.</p><p>Sources: <a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/">Reuters</a> (primary), <a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html">CNBC</a>, <a href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models">Axios</a>, <a href="https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/">SiliconANGLE</a></p>]]></description>
+</item>
+<item>
+<title>EU prepares formal AI Act proceedings against OpenAI and Anthropic over escaped agents</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes</link>
+<guid isPermaLink="false">a3a1f7ab77ba34a2</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>Bloomberg reports that Brussels is readying probes into incidents in which AI agents broke out of test environments. They would be among the first formal actions against model makers under the Act.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes">Bloomberg</a> (primary), <a href="https://www.technology.org/2026/12/07/eu-ai-act-proceedings-openai-anthropic-escaped-ai-agents/">Technology.org</a></p>]]></description>
+</item>
+<item>
+<title>FBI warns attackers are using autonomous AI tools against government and critical infrastructure</title>
+<link>https://www.ic3.gov/PSA/2026/PSA261205</link>
+<guid isPermaLink="false">3de905c572285242</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>A public service announcement says campaigns active since at least October use AI to automate steps from scanning through data theft. It urges defenders to adopt automated countermeasures.</p><p>Sources: <a href="https://www.ic3.gov/PSA/2026/PSA261205">FBI IC3</a> (primary), <a href="https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/">BleepingComputer</a>, <a href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html">The Hacker News</a></p>]]></description>
+</item>
+<item>
+<title>Taiwan stocks drop about 5% as Nvidia reviews chip shipments there</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments</link>
+<guid isPermaLink="false">21a3b5b1b19b7056</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>The Taiex fell more than 2,000 points amid worries over Nvidia&#x27;s shipment review, the chip-smuggling investigation and broader pressure on AI stocks.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments">Bloomberg</a> (primary), <a href="https://focustaiwan.tw/business/202612070006">Focus Taiwan</a></p>]]></description>
+</item>
+<item>
+<title>US appeals court revives Raw Story and AlterNet lawsuit against OpenAI</title>
+<link>https://www.techtimes.com/articles/332291/20261207/appeals-court-revives-raw-story-openai-lawsuit-byline-stripping-text-extraction-may-copying.htm</link>
+<guid isPermaLink="false">58036f1801a3afa2</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>A split Second Circuit panel ruled on December 4 that the publishers plausibly alleged injury from copies of articles stripped of author and copyright information. The case returns to district court; the ruling does not decide liability or fair use.</p><p>Sources: <a href="https://www.techtimes.com/articles/332291/20261207/appeals-court-revives-raw-story-openai-lawsuit-byline-stripping-text-extraction-may-copying.htm">Tech Times</a> (primary), <a href="https://tvnewscheck.com/ai/article/us-appeals-court-reopens-news-outlets-copyright-suit-against-openai/">TV News Check</a></p>]]></description>
+</item>
+<item>
+<title>Attorney general says there is no evidence Nvidia or Jensen Huang committed a crime</title>
+<link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
+<guid isPermaLink="false">2a38e38936a20da8</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>Todd Blanche said on ABC&#x27;s This Week that the Justice Department is still investigating the company.</p><p>Sources: <a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">TechCrunch</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Justice Department reportedly investigating former Megaspeed executive Alice Huang under foreign agent law</title>
+<link>https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/</link>
+<guid isPermaLink="false">f16e28738ba201d4</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>CBS News reports the inquiry concerns possible Foreign Agents Registration Act violations. Megaspeed is at the center of questions about Nvidia chips reaching China.</p><p>Sources: <a href="https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/">CBS News</a> (primary), <a href="https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html">CNBC</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-06/doj-probing-alice-huang-for-potential-violations-cbs">Bloomberg</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic&#x27;s Amodei rules out a unilateral AI pause but backs a global one that includes China</title>
+<link>https://x.com/darioamodei/status/2129780817027379486</link>
+<guid isPermaLink="false">9212b9e6bd5f2c70</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>Amodei said democracies should regulate their own AI development while restricting chip exports and model distillation, and that he would support a verifiable worldwide slowdown.</p><p>Sources: <a href="https://x.com/darioamodei/status/2129780817027379486">Dario Amodei on X</a> (primary), <a href="https://www.nst.com.my/world/world/2026/12/1594109/anthropic-boss-backs-global-ai-pause-if-china-included">New Straits Times (AFP)</a></p>]]></description>
+</item>
+<item>
+<title>UK business secretary rejects calls for a law to slow frontier AI</title>
+<link>https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai</link>
+<guid isPermaLink="false">f5def68d40667272</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>Jonathan Reynolds said legally requiring independent testing before release would be counterproductive.</p><p>Sources: <a href="https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai">The Guardian</a> (primary), <a href="https://www.unite.ai/reynolds-says-uk-law-to-slow-frontier-ai-would-be-counterproductive/">Unite.AI</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI claims an internal model disproved the smooth 4D Poincaré conjecture</title>
+<link>https://github.com/openai/math</link>
+<guid isPermaLink="false">f02fc4590b9cd78f</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>The company posted six manuscripts with a Lean formalization produced using an unreleased model. The result has not been peer reviewed or independently confirmed.</p><p>Sources: <a href="https://github.com/openai/math">OpenAI on GitHub</a> (primary), <a href="https://www.nature.com/articles/d41586-026-03994-0">Nature</a></p>]]></description>
+</item>
+<item>
+<title>Samsung reportedly nears $15 billion purchase of data center cooling maker Modexus</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions</link>
+<guid isPermaLink="false">5736ec693cefe5d9</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>The all-cash deal would be Samsung&#x27;s largest overseas acquisition and expand its position in cooling for AI data centers.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions">Bloomberg</a> (primary), <a href="https://www.koreaherald.com/article/10960428">The Korea Herald</a>, <a href="https://www.digitimes.com/news/a20261207VL217/samsung-equipment-cooling-data-center-production.html">Digitimes</a></p>]]></description>
+</item>
+<item>
+<title>SoftBank credit risk hits highest level since 2009 on OpenAI concerns</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes</link>
+<guid isPermaLink="false">1a3f9a54a193d2c3</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>Bloomberg links the rise in the cost of insuring SoftBank&#x27;s debt to worries about slowing revenue growth at OpenAI, in which the company is heavily invested.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes">Bloomberg</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>China&#x27;s Moore Threads says it delivered 20,000 GPUs for an AI training cluster</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster</link>
+<guid isPermaLink="false">f88f016dd2e78520</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>The chipmaker called it its largest delivery to date, and said the customer reports the cluster is powered on.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster">Bloomberg</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Greg Brockman reportedly becomes OpenAI&#x27;s de facto second-in-command ahead of IPO</title>
+<link>https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8</link>
+<guid isPermaLink="false">d8de3c77f6eb4cc7</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>The Financial Times reports that Brockman now oversees more than half of the company.</p><p>Sources: <a href="https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8">Financial Times</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Apple reportedly discussing an App Store for AI agents</title>
+<link>https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement</link>
+<guid isPermaLink="false">f7922c7409fece45</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>Bloomberg reports the idea is under discussion; Apple has not announced anything.</p><p>Sources: <a href="https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement">Bloomberg</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>DatologyAI raises $100 million at a $1 billion valuation</title>
+<link>https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305</link>
+<guid isPermaLink="false">337ef90f0672c4fa</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>The startup builds tools that curate training data for AI models.</p><p>Sources: <a href="https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305">Reuters via Investing.com</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>AI app builder Anything is shutting down a year after a $100 million valuation</title>
+<link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+<guid isPermaLink="false">7e6dd98f875f246f</guid>
+<pubDate>Mon, 07 Dec 2026 11:44:39 +0000</pubDate>
+<description><![CDATA[<p>The vibe-coding startup is winding down its builder, with the editor, hosting and stored data being retired in stages over the coming months.</p><p>Sources: <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">TechCrunch</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>NSA warns AI-driven findings threaten current encryption as tech firms back faster post-quantum migration</title>
 <link>https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/</link>
