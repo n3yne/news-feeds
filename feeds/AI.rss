@@ -5,8 +5,50 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 11:44:39 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 11:44:58 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Confidential Nvidia commitments to China draw scrutiny over technology used by DeepSeek</title>
+<link>https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/</link>
+<guid isPermaLink="false">02e219312c58a5b4</guid>
+<pubDate>Tue, 08 Dec 2026 11:44:58 +0000</pubDate>
+<description><![CDATA[<p>CBS News reports that Nvidia&#x27;s agreement with China&#x27;s market regulator to win approval of its $6.9 billion Mellanox purchase included undisclosed terms, among them a pledge not to move critical Mellanox technology to the US. DeepSeek&#x27;s V3 technical report shows it used Mellanox-derived InfiniBand networking, though how much the terms helped Chinese labs is not established.</p><p>Sources: <a href="https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/">CBS News</a> (primary), <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">TechCrunch</a></p>]]></description>
+</item>
+<item>
+<title>California bill would place independent safety evaluators inside major AI developers</title>
+<link>https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act</link>
+<guid isPermaLink="false">b179aa9c9a170b54</guid>
+<pubDate>Tue, 08 Dec 2026 11:44:58 +0000</pubDate>
+<description><![CDATA[<p>Assemblymember Rebecca Bauer-Kahan introduced AB 1, the ASSURE Act, under which the state would assign evaluators with broad access to large AI developers&#x27; staff, systems and models. Evaluators could not veto launches, but state emergency officials could order containment during a critical incident.</p><p>Sources: <a href="https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act">Office of Assemblymember Rebecca Bauer-Kahan</a> (primary), <a href="https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/">Engadget</a>, <a href="https://superpowerdaily.com/posts/bauer-kahan-introduces-california-bill-to-embed-safety-evaluators-in-major-ai-labs">Superpower Daily</a></p>]]></description>
+</item>
+<item>
+<title>Microsoft, Nvidia, OpenAI and Notion form group to make AI agent context portable</title>
+<link>https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/</link>
+<guid isPermaLink="false">469558c96028e8e6</guid>
+<pubDate>Tue, 08 Dec 2026 11:44:58 +0000</pubDate>
+<description><![CDATA[<p>The Interoperable Context working group plans common formats and protocols so users can move files, instructions, skills and plugins between AI agents. Anthropic, which developed the Model Context Protocol, is not a member.</p><p>Sources: <a href="https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/">SiliconANGLE</a> (primary), <a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful">Bloomberg</a>, <a href="https://www.itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium">ITPro</a></p>]]></description>
+</item>
+<item>
+<title>Interac discloses data breach carried out with AI-assisted methods</title>
+<link>https://www.ctvnews.ca/business/article/interac-confirms-ai-assisted-data-security-incident/</link>
+<guid isPermaLink="false">705355a4debe7939</guid>
+<pubDate>Tue, 08 Dec 2026 11:44:58 +0000</pubDate>
+<description><![CDATA[<p>The Canadian payments network says an unauthorized party reached non-critical reporting tools, affecting fewer than 3,600 financial institution customers and fewer than 4,300 employees. Interac says its payment and verification services were not affected.</p><p>Sources: <a href="https://www.ctvnews.ca/business/article/interac-confirms-ai-assisted-data-security-incident/">CTV News</a> (primary), <a href="https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/">Interac</a>, <a href="https://mobilesyrup.com/2026/12/07/interac-data-breach-information-impacted">MobileSyrup</a></p>]]></description>
+</item>
+<item>
+<title>CoreWeave raises $3 billion from Jane Street in stock and warrant sale</title>
+<link>https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm</link>
+<guid isPermaLink="false">68dc31f195eb7037</guid>
+<pubDate>Tue, 08 Dec 2026 11:44:58 +0000</pubDate>
+<description><![CDATA[<p>The AI cloud provider is selling shares and warrants to the trading firm, which is already a customer and shareholder, to fund its backlog through the end of next year. Exercising all the warrants would bring in another $4.75 billion and dilute existing holders.</p><p>Sources: <a href="https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm">SEC filing</a> (primary), <a href="https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave">Bloomberg</a>, <a href="https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/">StockAnalysis</a></p>]]></description>
+</item>
+<item>
+<title>Senator Slotkin proposes pause on frontier AI development and a joint congressional AI committee</title>
+<link>https://slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability</link>
+<guid isPermaLink="false">d83ce47f94722e60</guid>
+<pubDate>Tue, 08 Dec 2026 11:44:58 +0000</pubDate>
+<description><![CDATA[<p>The Michigan Democrat&#x27;s plan calls for pausing frontier model development and recursive self-improvement, data center build-out until states set rules, and sales of top chips to China. It also proposes a bipartisan joint committee with legislative authority and an AI Bill of Rights.</p><p>Sources: <a href="https://slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability">Office of Senator Elissa Slotkin</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>OpenAI and Anthropic disclose that unreleased models found weaknesses in internet cryptography</title>
 <link>https://www.anthropic.com/news/joint-statement-cryptography</link>

@@ -4314,6 +4314,177 @@
     "valuation",
     "year"
    ]
+  },
+  {
+   "id": "02e219312c58a5b4",
+   "title": "Confidential Nvidia commitments to China draw scrutiny over technology used by DeepSeek",
+   "description": "CBS News reports that Nvidia's agreement with China's market regulator to win approval of its $6.9 billion Mellanox purchase included undisclosed terms, among them a pledge not to move critical Mellanox technology to the US. DeepSeek's V3 technical report shows it used Mellanox-derived InfiniBand networking, though how much the terms helped Chinese labs is not established.",
+   "link": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+   "source_name": "CBS News",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    }
+   ],
+   "published": "2026-12-08T11:44:58+00:00",
+   "added": "2026-12-08T11:44:58+00:00",
+   "tokens": [
+    "china",
+    "commitments",
+    "confidential",
+    "deepseek",
+    "draw",
+    "nvidia",
+    "scrutiny",
+    "technology",
+    "used"
+   ]
+  },
+  {
+   "id": "b179aa9c9a170b54",
+   "title": "California bill would place independent safety evaluators inside major AI developers",
+   "description": "Assemblymember Rebecca Bauer-Kahan introduced AB 1, the ASSURE Act, under which the state would assign evaluators with broad access to large AI developers' staff, systems and models. Evaluators could not veto launches, but state emergency officials could order containment during a critical incident.",
+   "link": "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act",
+   "source_name": "Office of Assemblymember Rebecca Bauer-Kahan",
+   "sources": [
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
+    },
+    {
+     "name": "Superpower Daily",
+     "url": "https://superpowerdaily.com/posts/bauer-kahan-introduces-california-bill-to-embed-safety-evaluators-in-major-ai-labs"
+    }
+   ],
+   "published": "2026-12-08T11:44:58+00:00",
+   "added": "2026-12-08T11:44:58+00:00",
+   "tokens": [
+    "ai",
+    "bill",
+    "california",
+    "developers",
+    "evaluators",
+    "independent",
+    "inside",
+    "major",
+    "place",
+    "safety",
+    "would"
+   ]
+  },
+  {
+   "id": "469558c96028e8e6",
+   "title": "Microsoft, Nvidia, OpenAI and Notion form group to make AI agent context portable",
+   "description": "The Interoperable Context working group plans common formats and protocols so users can move files, instructions, skills and plugins between AI agents. Anthropic, which developed the Model Context Protocol, is not a member.",
+   "link": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+   "source_name": "SiliconANGLE",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+    },
+    {
+     "name": "ITPro",
+     "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium"
+    }
+   ],
+   "published": "2026-12-08T11:44:58+00:00",
+   "added": "2026-12-08T11:44:58+00:00",
+   "tokens": [
+    "agent",
+    "ai",
+    "context",
+    "form",
+    "group",
+    "make",
+    "microsoft",
+    "notion",
+    "nvidia",
+    "openai",
+    "portable"
+   ]
+  },
+  {
+   "id": "705355a4debe7939",
+   "title": "Interac discloses data breach carried out with AI-assisted methods",
+   "description": "The Canadian payments network says an unauthorized party reached non-critical reporting tools, affecting fewer than 3,600 financial institution customers and fewer than 4,300 employees. Interac says its payment and verification services were not affected.",
+   "link": "https://www.ctvnews.ca/business/article/interac-confirms-ai-assisted-data-security-incident/",
+   "source_name": "CTV News",
+   "sources": [
+    {
+     "name": "Interac",
+     "url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/"
+    },
+    {
+     "name": "MobileSyrup",
+     "url": "https://mobilesyrup.com/2026/12/07/interac-data-breach-information-impacted"
+    }
+   ],
+   "published": "2026-12-08T11:44:58+00:00",
+   "added": "2026-12-08T11:44:58+00:00",
+   "tokens": [
+    "ai",
+    "assisted",
+    "breach",
+    "carried",
+    "data",
+    "discloses",
+    "interac",
+    "methods",
+    "out"
+   ]
+  },
+  {
+   "id": "68dc31f195eb7037",
+   "title": "CoreWeave raises $3 billion from Jane Street in stock and warrant sale",
+   "description": "The AI cloud provider is selling shares and warrants to the trading firm, which is already a customer and shareholder, to fund its backlog through the end of next year. Exercising all the warrants would bring in another $4.75 billion and dilute existing holders.",
+   "link": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm",
+   "source_name": "SEC filing",
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave"
+    },
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/coreweave-3b-stock-warrant-offering-jane-street/"
+    }
+   ],
+   "published": "2026-12-08T11:44:58+00:00",
+   "added": "2026-12-08T11:44:58+00:00",
+   "tokens": [
+    "billion",
+    "coreweave",
+    "jane",
+    "raises",
+    "sale",
+    "stock",
+    "street",
+    "warrant"
+   ]
+  },
+  {
+   "id": "d83ce47f94722e60",
+   "title": "Senator Slotkin proposes pause on frontier AI development and a joint congressional AI committee",
+   "description": "The Michigan Democrat's plan calls for pausing frontier model development and recursive self-improvement, data center build-out until states set rules, and sales of top chips to China. It also proposes a bipartisan joint committee with legislative authority and an AI Bill of Rights.",
+   "link": "https://slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability",
+   "source_name": "Office of Senator Elissa Slotkin",
+   "sources": [],
+   "published": "2026-12-08T11:44:58+00:00",
+   "added": "2026-12-08T11:44:58+00:00",
+   "tokens": [
+    "ai",
+    "committee",
+    "congressional",
+    "development",
+    "frontier",
+    "joint",
+    "pause",
+    "proposes",
+    "senator",
+    "slotkin"
+   ]
   }
  ]
 }
