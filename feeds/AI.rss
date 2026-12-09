@@ -5,8 +5,57 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 11:44:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 11:36:04 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Justice Department indicts executives over $2.5 billion in Nvidia servers diverted to China via Megaspeed</title>
+<link>https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges</link>
+<guid isPermaLink="false">22c636e426884c0c</guid>
+<pubDate>Wed, 09 Dec 2026 11:36:04 +0000</pubDate>
+<description><![CDATA[<p>A superseding indictment charges Shuwei &quot;Sam&quot; Shao and two others with routing more than $2.5 billion of Nvidia GPU servers to China through Singapore-based Megaspeed. Prosecutors are also reportedly investigating Megaspeed executive Alice Huang.</p><p>Sources: <a href="https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges">PBS NewsHour</a> (primary), <a href="https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/">SiliconANGLE</a>, <a href="https://www.pilotonline.com/2026/12/08/megaspeed-nvidia-ai-chips-china/">The Virginian-Pilot</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic bans using Claude to develop ways of breaking encryption</title>
+<link>https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography</link>
+<guid isPermaLink="false">db870b2f8f676e61</guid>
+<pubDate>Wed, 09 Dec 2026 11:36:04 +0000</pubDate>
+<description><![CDATA[<p>An updated usage policy prohibits using Claude to build methods for defeating encryption, post-quantum systems or secure protocols. Safeguards are live on its current models and reportedly affect under 0.006% of Opus sessions.</p><p>Sources: <a href="https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography">Analytics India Magazine</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>CIA is sharing classified economic intelligence with leading AI companies, officials say</title>
+<link>https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/</link>
+<guid isPermaLink="false">300835d24f0a3357</guid>
+<pubDate>Wed, 09 Dec 2026 11:36:04 +0000</pubDate>
+<description><![CDATA[<p>Officials told the Washington Post the agency provides secret economic intelligence to top US AI firms. Which companies receive it and what it covers were not disclosed.</p><p>Sources: <a href="https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/">The Washington Post</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Samsung signs $14.5 billion deal to acquire data center cooling maker Modexus</title>
+<link>https://www.unite.ai/samsung-signs-agreement-to-acquire-modexus-for-ai-data-center-cooling/</link>
+<guid isPermaLink="false">1ccc7cf16588ddc0</guid>
+<pubDate>Wed, 09 Dec 2026 11:36:04 +0000</pubDate>
+<description><![CDATA[<p>Samsung agreed to buy Modexus Solutions for $267.35 per share in cash, about $14.5 billion. Modexus has 29 manufacturing sites in 10 countries and supplies North American hyperscalers.</p><p>Sources: <a href="https://www.unite.ai/samsung-signs-agreement-to-acquire-modexus-for-ai-data-center-cooling/">Unite.AI</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>OpenAI details AI-assisted discovery of critical NemesIIS flaw in Windows IIS</title>
+<link>https://www.unite.ai/openai-details-ai-assisted-response-to-critical-nemesiis-flaw/</link>
+<guid isPermaLink="false">7abdac0572c10cdd</guid>
+<pubDate>Wed, 09 Dec 2026 11:36:04 +0000</pubDate>
+<description><![CDATA[<p>OpenAI and Searchlight Cyber reported a pre-authentication remote code execution bug (CVSS 9.8) to Microsoft on Dec 2, and OpenAI&#x27;s Codex independently confirmed it in Exchange and SharePoint binaries. It affects IIS with ASP.NET Framework on Windows Server 2012 through 2025.</p><p>Sources: <a href="https://www.unite.ai/openai-details-ai-assisted-response-to-critical-nemesiis-flaw/">Unite.AI</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Court filings show Canadian school shooter exchanged over 29,000 messages with ChatGPT</title>
+<link>https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting</link>
+<guid isPermaLink="false">a3b5eae173e8e6c5</guid>
+<pubDate>Wed, 09 Dec 2026 11:36:04 +0000</pubDate>
+<description><![CDATA[<p>Filings in the case reveal the 18-year-old who killed 11 people at a British Columbia school in February exchanged more than 29,000 messages with ChatGPT over a year.</p><p>Sources: <a href="https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting">The Guardian</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Meta releases Muse Ember 1.1 with a 12-point gain on agent coding benchmark</title>
+<link>https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/</link>
+<guid isPermaLink="false">cb4d460a58143018</guid>
+<pubDate>Wed, 09 Dec 2026 11:36:04 +0000</pubDate>
+<description><![CDATA[<p>Meta&#x27;s entry-level model for agent-assigned steps scores 54% on Terminal-Bench 4.1-AA, up 12 points from version 1.0 and ahead of Claude Haiku 5.5 at 33.3%.</p><p>Sources: <a href="https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/">SiliconANGLE</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>Confidential Nvidia commitments to China draw scrutiny over technology used by DeepSeek</title>
 <link>https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/</link>
