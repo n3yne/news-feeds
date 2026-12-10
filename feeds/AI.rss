@@ -5,8 +5,50 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 11:36:04 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 11:44:15 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Defense bill drafts in House and Senate add curbs on AI chip exports to China</title>
+<link>https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html</link>
+<guid isPermaLink="false">37790215098a3269</guid>
+<pubDate>Thu, 10 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>The House and Senate released defense authorization drafts carrying identical AI chip export-control language drawn from the Chip Security, AI Overwatch, MATCH and Remote Access Security acts. Neither version has passed yet.</p><p>Sources: <a href="https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html">CNBC</a> (primary), <a href="https://chipdispatch.com/articles/house-and-senate-add-ai-chip-export-controls-to-defense-drafts">Chip Dispatch</a>, <a href="https://qz.com/congress-fast-tracking-ai-chip-export-controls-ndaa-120926">Quartz</a></p>]]></description>
+</item>
+<item>
+<title>UK opens antitrust probe into Meta for keeping rival AI agents off WhatsApp</title>
+<link>https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp</link>
+<guid isPermaLink="false">05288ac018f146f6</guid>
+<pubDate>Thu, 10 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>The Competition and Markets Authority is investigating whether Meta abused a dominant position by shutting out third-party AI agents while promoting its own Muse agent. The regulator says it is minded to impose interim measures restoring rivals&#x27; access while the case proceeds.</p><p>Sources: <a href="https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp">Engadget</a> (primary), <a href="https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/">UPI</a>, <a href="https://malaymail.com/news/world/2026/12/10/uk-competition-regulator-probes-meta-over-exclusion-of-third-party-ai-agents-on-whatsapp/246647">Malay Mail (AFP)</a>, <a href="https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/">PPC Land</a></p>]]></description>
+</item>
+<item>
+<title>UK institute finds open-weight Chinese model Kimi K3.1 Pro on par with Claude Mythos 5 in cyber tests</title>
+<link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
+<guid isPermaLink="false">ea44eb69e4ac62f2</guid>
+<pubDate>Thu, 10 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>The AI Security Institute says Moonshot AI&#x27;s Kimi K3.1 Pro performed comparably to Anthropic&#x27;s restricted Mythos 5 on three new simulated attack ranges, the first open-weight model to reach that level. It refused none of the tasks, though neither model completed the hardest range.</p><p>Sources: <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">UK AI Security Institute</a> (primary), <a href="https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute">The Guardian</a>, <a href="https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges">The Next Web</a></p>]]></description>
+</item>
+<item>
+<title>DeepSeek reportedly targets $250 billion valuation in a Shanghai IPO</title>
+<link>https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo</link>
+<guid isPermaLink="false">9e121096a8aa47fb</guid>
+<pubDate>Thu, 10 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>Reuters reports that DeepSeek is aiming for a valuation of about $250 billion, nearly triple its latest private round, with a filing by early February and a STAR Market debut around mid-2027. The valuation and timetable are not final.</p><p>Sources: <a href="https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo">South China Morning Post</a> (primary), <a href="https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation">StockAnalysis</a></p>]]></description>
+</item>
+<item>
+<title>Broadcom&#x27;s quarterly AI chip revenue rises 245% to $22.3 billion</title>
+<link>https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html</link>
+<guid isPermaLink="false">cf3fa6ebcbca74f5</guid>
+<pubDate>Thu, 10 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>Broadcom reported fiscal fourth-quarter revenue of $35.4 billion, up 97% from a year earlier. It forecast $26 billion in AI chip revenue for the current quarter.</p><p>Sources: <a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">CNBC</a> (primary), <a href="https://theinference.org/article/broadcom-guides-26-billion-of-ai-chip-revenue-for-next-quarter">The Inference</a></p>]]></description>
+</item>
+<item>
+<title>Google rolls out Gemini agent to Workspace and adds &#x27;minis&#x27; AI coworkers</title>
+<link>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/</link>
+<guid isPermaLink="false">8f15e3915103dea7</guid>
+<pubDate>Thu, 10 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>Google is rolling out its Gemini agent globally, including to Workspace, where users can create task-specific agents from a written prompt. The agent can use Anthropic and OpenAI models as well as Gemini.</p><p>Sources: <a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/">TechCrunch</a> (primary), <a href="https://9to5google.com/2026/12/09/gemini-agent-google-workspace/">9to5Google</a>, <a href="https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html">CNBC</a></p>]]></description>
+</item>
 <item>
 <title>Justice Department indicts executives over $2.5 billion in Nvidia servers diverted to China via Megaspeed</title>
 <link>https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges</link>

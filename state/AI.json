@@ -4648,6 +4648,192 @@
     "point",
     "releases"
    ]
+  },
+  {
+   "id": "37790215098a3269",
+   "title": "Defense bill drafts in House and Senate add curbs on AI chip exports to China",
+   "description": "The House and Senate released defense authorization drafts carrying identical AI chip export-control language drawn from the Chip Security, AI Overwatch, MATCH and Remote Access Security acts. Neither version has passed yet.",
+   "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+   "source_name": "CNBC",
+   "sources": [
+    {
+     "name": "Chip Dispatch",
+     "url": "https://chipdispatch.com/articles/house-and-senate-add-ai-chip-export-controls-to-defense-drafts"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://qz.com/congress-fast-tracking-ai-chip-export-controls-ndaa-120926"
+    }
+   ],
+   "published": "2026-12-10T11:44:15+00:00",
+   "added": "2026-12-10T11:44:15+00:00",
+   "tokens": [
+    "add",
+    "ai",
+    "bill",
+    "china",
+    "chip",
+    "curbs",
+    "defense",
+    "drafts",
+    "exports",
+    "house",
+    "senate"
+   ]
+  },
+  {
+   "id": "05288ac018f146f6",
+   "title": "UK opens antitrust probe into Meta for keeping rival AI agents off WhatsApp",
+   "description": "The Competition and Markets Authority is investigating whether Meta abused a dominant position by shutting out third-party AI agents while promoting its own Muse agent. The regulator says it is minded to impose interim measures restoring rivals' access while the case proceeds.",
+   "link": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp",
+   "source_name": "Engadget",
+   "sources": [
+    {
+     "name": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/"
+    },
+    {
+     "name": "Malay Mail (AFP)",
+     "url": "https://malaymail.com/news/world/2026/12/10/uk-competition-regulator-probes-meta-over-exclusion-of-third-party-ai-agents-on-whatsapp/246647"
+    },
+    {
+     "name": "PPC Land",
+     "url": "https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/"
+    }
+   ],
+   "published": "2026-12-10T11:44:15+00:00",
+   "added": "2026-12-10T11:44:15+00:00",
+   "tokens": [
+    "agents",
+    "ai",
+    "antitrust",
+    "keeping",
+    "meta",
+    "off",
+    "opens",
+    "probe",
+    "rival",
+    "uk",
+    "whatsapp"
+   ]
+  },
+  {
+   "id": "ea44eb69e4ac62f2",
+   "title": "UK institute finds open-weight Chinese model Kimi K3.1 Pro on par with Claude Mythos 5 in cyber tests",
+   "description": "The AI Security Institute says Moonshot AI's Kimi K3.1 Pro performed comparably to Anthropic's restricted Mythos 5 on three new simulated attack ranges, the first open-weight model to reach that level. It refused none of the tasks, though neither model completed the hardest range.",
+   "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "source_name": "UK AI Security Institute",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges"
+    }
+   ],
+   "published": "2026-12-10T11:44:15+00:00",
+   "added": "2026-12-10T11:44:15+00:00",
+   "tokens": [
+    "chinese",
+    "claude",
+    "cyber",
+    "finds",
+    "institute",
+    "k3",
+    "kimi",
+    "model",
+    "mythos",
+    "open",
+    "par",
+    "pro",
+    "tests",
+    "uk",
+    "weight"
+   ]
+  },
+  {
+   "id": "9e121096a8aa47fb",
+   "title": "DeepSeek reportedly targets $250 billion valuation in a Shanghai IPO",
+   "description": "Reuters reports that DeepSeek is aiming for a valuation of about $250 billion, nearly triple its latest private round, with a filing by early February and a STAR Market debut around mid-2027. The valuation and timetable are not final.",
+   "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+   "source_name": "South China Morning Post",
+   "sources": [
+    {
+     "name": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation"
+    }
+   ],
+   "published": "2026-12-10T11:44:15+00:00",
+   "added": "2026-12-10T11:44:15+00:00",
+   "tokens": [
+    "250",
+    "billion",
+    "deepseek",
+    "ipo",
+    "reportedly",
+    "shanghai",
+    "targets",
+    "valuation"
+   ]
+  },
+  {
+   "id": "cf3fa6ebcbca74f5",
+   "title": "Broadcom's quarterly AI chip revenue rises 245% to $22.3 billion",
+   "description": "Broadcom reported fiscal fourth-quarter revenue of $35.4 billion, up 97% from a year earlier. It forecast $26 billion in AI chip revenue for the current quarter.",
+   "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "source_name": "CNBC",
+   "sources": [
+    {
+     "name": "The Inference",
+     "url": "https://theinference.org/article/broadcom-guides-26-billion-of-ai-chip-revenue-for-next-quarter"
+    }
+   ],
+   "published": "2026-12-10T11:44:15+00:00",
+   "added": "2026-12-10T11:44:15+00:00",
+   "tokens": [
+    "22",
+    "245",
+    "ai",
+    "billion",
+    "broadcom",
+    "chip",
+    "quarterly",
+    "revenue",
+    "rises"
+   ]
+  },
+  {
+   "id": "8f15e3915103dea7",
+   "title": "Google rolls out Gemini agent to Workspace and adds 'minis' AI coworkers",
+   "description": "Google is rolling out its Gemini agent globally, including to Workspace, where users can create task-specific agents from a written prompt. The agent can use Anthropic and OpenAI models as well as Gemini.",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "9to5Google",
+     "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+    }
+   ],
+   "published": "2026-12-10T11:44:15+00:00",
+   "added": "2026-12-10T11:44:15+00:00",
+   "tokens": [
+    "adds",
+    "agent",
+    "ai",
+    "coworkers",
+    "gemini",
+    "google",
+    "minis",
+    "out",
+    "rolls",
+    "workspace"
+   ]
   }
  ]
 }
