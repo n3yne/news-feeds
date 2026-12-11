@@ -4834,6 +4834,159 @@
     "rolls",
     "workspace"
    ]
+  },
+  {
+   "id": "53dcdd769bcd6b03",
+   "title": "Anthropic raises its alignment risk rating and delays pretraining of its next frontier model",
+   "description": "Anthropic now rates alignment risk as low rather than very low and calls the risk from automated AI research uncertain, citing in part the difficulty of securing model weights. The company also said it has delayed pretraining its next frontier model until January.",
+   "link": "https://www.anthropic.com/news/risk-report-updates",
+   "source_name": "Anthropic",
+   "sources": [
+    {
+     "name": "New Straits Times",
+     "url": "https://www.nst.com.my/business/corporate/2026/12/1596789/anthropic-says-catastrophic-risk-automated-ai-research-now"
+    }
+   ],
+   "published": "2026-12-11T11:42:53+00:00",
+   "added": "2026-12-11T11:42:53+00:00",
+   "tokens": [
+    "alignment",
+    "anthropic",
+    "delays",
+    "frontier",
+    "model",
+    "next",
+    "pretraining",
+    "raises",
+    "rating",
+    "risk"
+   ]
+  },
+  {
+   "id": "05f31a2d524428f0",
+   "title": "Suspected AI-driven cyberattacks hit unemployment systems in at least 17 states",
+   "description": "An official told AP that AI-linked attacks affected at least 17 states, with at least seven taking unemployment portals offline. The Labor Department says a criminal investigation is open.",
+   "link": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+   "source_name": "CBS News",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+    },
+    {
+     "name": "Fast Company",
+     "url": "https://www.fastcompany.com/91656211/17-states-hit-ai-attacks-unemployment-systems-causing-some-offline"
+    }
+   ],
+   "published": "2026-12-11T11:42:53+00:00",
+   "added": "2026-12-11T11:42:53+00:00",
+   "tokens": [
+    "17",
+    "ai",
+    "cyberattacks",
+    "driven",
+    "hit",
+    "least",
+    "states",
+    "suspected",
+    "systems",
+    "unemployment"
+   ]
+  },
+  {
+   "id": "35b849ef3f1a6b7a",
+   "title": "Nvidia tells House panel it will keep ownership of AI systems supplied to regional clouds to stop chip diversion",
+   "description": "Jensen Huang's statement to the House Intelligence Committee says Nvidia will retain ownership of systems sold to regional cloud providers, verify GPU location and identity, and conduct in-person inspections. Lawmakers criticized the company after the closed-door hearing.",
+   "link": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+   "source_name": "Engadget",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/"
+    }
+   ],
+   "published": "2026-12-11T11:42:53+00:00",
+   "added": "2026-12-11T11:42:53+00:00",
+   "tokens": [
+    "ai",
+    "chip",
+    "clouds",
+    "diversion",
+    "house",
+    "keep",
+    "nvidia",
+    "ownership",
+    "panel",
+    "regional",
+    "stop",
+    "supplied",
+    "systems",
+    "tells"
+   ]
+  },
+  {
+   "id": "77e51cc4a09ceccd",
+   "title": "Nscale pauses West Virginia data center work tied to Anthropic's $45 billion compute commitment",
+   "description": "Nscale is winding down construction at its Monarch campus while it seeks project financing, which it hopes to close in the first quarter. Anthropic has said it would spend up to $45 billion to use Nvidia chips hosted there.",
+   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source_name": "TechCrunch",
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html"
+    },
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
+    }
+   ],
+   "published": "2026-12-11T11:42:53+00:00",
+   "added": "2026-12-11T11:42:53+00:00",
+   "tokens": [
+    "45",
+    "anthropic",
+    "billion",
+    "center",
+    "commitment",
+    "compute",
+    "data",
+    "nscale",
+    "pauses",
+    "tied",
+    "virginia",
+    "west",
+    "work"
+   ]
+  },
+  {
+   "id": "b86ed330fda27e56",
+   "title": "Virginia governor proposes emergency powers to restrict computing for dangerous AI models",
+   "description": "Governor Abigail Spanberger wants the state able to limit computing power for dangerous models during a declared emergency, with fines of $1 million a day for defiance. Frontier developers would also face new safety testing and incident reporting rules.",
+   "link": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+   "source_name": "Virginia Mercury",
+   "sources": [],
+   "published": "2026-12-11T11:42:53+00:00",
+   "added": "2026-12-11T11:42:53+00:00",
+   "tokens": [
+    "ai",
+    "computing",
+    "dangerous",
+    "emergency",
+    "governor",
+    "models",
+    "powers",
+    "proposes",
+    "restrict",
+    "virginia"
+   ]
   }
  ]
 }
