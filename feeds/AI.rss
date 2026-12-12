@@ -5,8 +5,36 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 11:42:53 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 11:45:29 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI releases GPT-6.3 Astra and rates it a critical cybersecurity risk</title>
+<link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+<guid isPermaLink="false">a0beaac744c1327e</guid>
+<pubDate>Sat, 12 Dec 2026 11:45:29 +0000</pubDate>
+<description><![CDATA[<p>OpenAI launched GPT-6.3 Astra with stronger coding, native audio and video understanding, and a persistent mode that can work on a problem for more than a day, at unchanged API prices. Its system card says the model meets the Critical cybersecurity threshold and was more likely than its predecessor to proceed without asking when permission was required.</p><p>Sources: <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> (primary), <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">OpenAI system card</a>, <a href="https://srnnews.com/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic/">Reuters via SRN News</a></p>]]></description>
+</item>
+<item>
+<title>Trump signs memo ordering federal agencies to use frontier AI for cyber defense</title>
+<link>https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/</link>
+<guid isPermaLink="false">f799b485295d3613</guid>
+<pubDate>Sat, 12 Dec 2026 11:45:29 +0000</pubDate>
+<description><![CDATA[<p>National Security Presidential Memorandum 19 gives civilian agencies 30 days to inventory internet-facing systems and 90 days to assess and reduce their risks. It also seeks conditional civil-penalty relief for companies that quickly fix flaws and starts work on securing critical infrastructure with AI and cybersecurity firms.</p><p>Sources: <a href="https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/">The White House</a> (primary), <a href="https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense">Axios</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks">Bloomberg</a>, <a href="https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/">The Washington Post</a></p>]]></description>
+</item>
+<item>
+<title>AI financing worries set off a global stock selloff</title>
+<link>https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html</link>
+<guid isPermaLink="false">954111b3b30ab040</guid>
+<pubDate>Sat, 12 Dec 2026 11:45:29 +0000</pubDate>
+<description><![CDATA[<p>The Nasdaq fell more than 3% on Thursday and Asian markets slid on Friday after Nvidia-backed Nscale paused work on a West Virginia data center while seeking financing. South Korea&#x27;s KOSPI closed Friday down 5.4%, and the main US indexes ended the week lower.</p><p>Sources: <a href="https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html">Reuters via Yahoo Finance</a> (primary), <a href="https://hngn.com/articles/274114/20261212/stocks-log-weekly-loss-ai-funding-fears-hit-asia.htm">HNGN</a></p>]]></description>
+</item>
+<item>
+<title>Cryptography researchers ask OpenAI and Anthropic to restore access for code-breaking research</title>
+<link>https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228</link>
+<guid isPermaLink="false">e706b33c30ff72e3</guid>
+<pubDate>Sat, 12 Dec 2026 11:45:29 +0000</pubDate>
+<description><![CDATA[<p>An open letter signed by more than 100 researchers says new limits on frontier models are hindering legitimate cryptography work. The signers ask the two companies to reopen access under narrow safeguards.</p><p>Sources: <a href="https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228">The Register</a> (primary), <a href="https://cryptography-letter.ai/">Open letter</a></p>]]></description>
+</item>
 <item>
 <title>Anthropic raises its alignment risk rating and delays pretraining of its next frontier model</title>
 <link>https://www.anthropic.com/news/risk-report-updates</link>

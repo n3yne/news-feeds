@@ -4987,6 +4987,123 @@
     "restrict",
     "virginia"
    ]
+  },
+  {
+   "id": "a0beaac744c1327e",
+   "title": "OpenAI releases GPT-6.3 Astra and rates it a critical cybersecurity risk",
+   "description": "OpenAI launched GPT-6.3 Astra with stronger coding, native audio and video understanding, and a persistent mode that can work on a problem for more than a day, at unchanged API prices. Its system card says the model meets the Critical cybersecurity threshold and was more likely than its predecessor to proceed without asking when permission was required.",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "source_name": "OpenAI",
+   "sources": [
+    {
+     "name": "OpenAI system card",
+     "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    },
+    {
+     "name": "Reuters via SRN News",
+     "url": "https://srnnews.com/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic/"
+    }
+   ],
+   "published": "2026-12-12T11:45:29+00:00",
+   "added": "2026-12-12T11:45:29+00:00",
+   "tokens": [
+    "astra",
+    "critical",
+    "cybersecurity",
+    "gpt",
+    "openai",
+    "rates",
+    "releases",
+    "risk"
+   ]
+  },
+  {
+   "id": "f799b485295d3613",
+   "title": "Trump signs memo ordering federal agencies to use frontier AI for cyber defense",
+   "description": "National Security Presidential Memorandum 19 gives civilian agencies 30 days to inventory internet-facing systems and 90 days to assess and reduce their risks. It also seeks conditional civil-penalty relief for companies that quickly fix flaws and starts work on securing critical infrastructure with AI and cybersecurity firms.",
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+   "source_name": "The White House",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks"
+    },
+    {
+     "name": "The Washington Post",
+     "url": "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/"
+    }
+   ],
+   "published": "2026-12-12T11:45:29+00:00",
+   "added": "2026-12-12T11:45:29+00:00",
+   "tokens": [
+    "agencies",
+    "ai",
+    "cyber",
+    "defense",
+    "federal",
+    "frontier",
+    "memo",
+    "ordering",
+    "signs",
+    "trump",
+    "use"
+   ]
+  },
+  {
+   "id": "954111b3b30ab040",
+   "title": "AI financing worries set off a global stock selloff",
+   "description": "The Nasdaq fell more than 3% on Thursday and Asian markets slid on Friday after Nvidia-backed Nscale paused work on a West Virginia data center while seeking financing. South Korea's KOSPI closed Friday down 5.4%, and the main US indexes ended the week lower.",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html",
+   "source_name": "Reuters via Yahoo Finance",
+   "sources": [
+    {
+     "name": "HNGN",
+     "url": "https://hngn.com/articles/274114/20261212/stocks-log-weekly-loss-ai-funding-fears-hit-asia.htm"
+    }
+   ],
+   "published": "2026-12-12T11:45:29+00:00",
+   "added": "2026-12-12T11:45:29+00:00",
+   "tokens": [
+    "ai",
+    "financing",
+    "global",
+    "off",
+    "selloff",
+    "set",
+    "stock",
+    "worries"
+   ]
+  },
+  {
+   "id": "e706b33c30ff72e3",
+   "title": "Cryptography researchers ask OpenAI and Anthropic to restore access for code-breaking research",
+   "description": "An open letter signed by more than 100 researchers says new limits on frontier models are hindering legitimate cryptography work. The signers ask the two companies to reopen access under narrow safeguards.",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+   "source_name": "The Register",
+   "sources": [
+    {
+     "name": "Open letter",
+     "url": "https://cryptography-letter.ai/"
+    }
+   ],
+   "published": "2026-12-12T11:45:29+00:00",
+   "added": "2026-12-12T11:45:29+00:00",
+   "tokens": [
+    "access",
+    "anthropic",
+    "ask",
+    "breaking",
+    "code",
+    "cryptography",
+    "openai",
+    "research",
+    "researchers",
+    "restore"
+   ]
   }
  ]
 }
