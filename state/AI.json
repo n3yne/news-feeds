@@ -5104,6 +5104,154 @@
     "researchers",
     "restore"
    ]
+  },
+  {
+   "id": "7874f7b1924e29b2",
+   "title": "Newsom orders California to prepare emergency shutoff rules for frontier AI models",
+   "description": "Governor Gavin Newsom signed Executive Order N-16-26, directing state agencies to draft risk-containment guidance for large frontier AI developers, including an emergency shutdown procedure. It also calls for disclosure metrics on AI self-improvement to inform possible caps and tells state entities to retire weak encryption; new shutdown or cap powers would still need legislation.",
+   "link": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+   "source_name": "Office of the Governor of California",
+   "sources": [
+    {
+     "name": "MLQ News",
+     "url": "https://mlq.ai/news/newsom-orders-california-to-prep-ai-shutdown-rules-and-drop-weak-encryption/"
+    },
+    {
+     "name": "N Global News",
+     "url": "https://nglobenews.com/en/article/us-california-newsom-ai-emergency-shutoff-executive-order-2026-12-11"
+    }
+   ],
+   "published": "2026-12-13T11:45:00+00:00",
+   "added": "2026-12-13T11:45:00+00:00",
+   "tokens": [
+    "ai",
+    "california",
+    "emergency",
+    "frontier",
+    "models",
+    "newsom",
+    "orders",
+    "prepare",
+    "rules",
+    "shutoff"
+   ]
+  },
+  {
+   "id": "09be1a31884633e7",
+   "title": "OpenAI posts AI-generated manuscripts claiming proofs of the abc conjecture and extended Riemann hypothesis",
+   "description": "OpenAI added 12 manuscripts with Lean formalizations to its public math repository, including claimed proofs of the abc conjecture and the extended Riemann hypothesis. The company describes them as raw research output, and the claims have not been peer reviewed.",
+   "link": "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+   "source_name": "OpenAI (GitHub)",
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/"
+    }
+   ],
+   "published": "2026-12-13T11:45:00+00:00",
+   "added": "2026-12-13T11:45:00+00:00",
+   "tokens": [
+    "abc",
+    "ai",
+    "claiming",
+    "conjecture",
+    "extended",
+    "generated",
+    "hypothesis",
+    "manuscripts",
+    "openai",
+    "posts",
+    "proofs",
+    "riemann"
+   ]
+  },
+  {
+   "id": "1195a2b09fa1f518",
+   "title": "OpenAI reportedly missed its enterprise sales target by 42% as growth slowed",
+   "description": "The Wall Street Journal reports that OpenAI missed most of its November revenue targets, with its enterprise product 42% short of goal. Sales to corporate customers grew about 1% from the prior month and the consumer business about 6%.",
+   "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+   "source_name": "The Wall Street Journal",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports"
+    }
+   ],
+   "published": "2026-12-13T11:45:00+00:00",
+   "added": "2026-12-13T11:45:00+00:00",
+   "tokens": [
+    "42",
+    "enterprise",
+    "growth",
+    "missed",
+    "openai",
+    "reportedly",
+    "sales",
+    "slowed",
+    "target"
+   ]
+  },
+  {
+   "id": "01f5e819e21ceddc",
+   "title": "Huawei says Ascend AI product shipments topped 1 million in 2026",
+   "description": "Rotating chairman Eric Xu said Huawei shipped more than 1 million Ascend AI products this year, beating expectations despite US export controls. He said insufficient supply will remain the main constraint on the company's growth.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+   "source_name": "Bloomberg",
+   "sources": [
+    {
+     "name": "MLQ News",
+     "url": "https://mlq.ai/news/huawei-ascend-ai-chip-shipments-top-1-million-as-2026-revenue-heads-past-1-trillion-yuan/"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026"
+    }
+   ],
+   "published": "2026-12-13T11:45:00+00:00",
+   "added": "2026-12-13T11:45:00+00:00",
+   "tokens": [
+    "2026",
+    "ai",
+    "ascend",
+    "huawei",
+    "million",
+    "product",
+    "shipments",
+    "topped"
+   ]
+  },
+  {
+   "id": "79e67710bc8f4297",
+   "title": "Google pauses work with AI data-labeling startup Mercor",
+   "description": "Google has suspended work with Mercor, one of the data-labeling firm's largest customers, Forbes reports, citing two sources. Google declined to comment, and one source said the decision was unrelated to Mercor's China business.",
+   "link": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+   "source_name": "Forbes",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    }
+   ],
+   "published": "2026-12-13T11:45:00+00:00",
+   "added": "2026-12-13T11:45:00+00:00",
+   "tokens": [
+    "ai",
+    "data",
+    "google",
+    "labeling",
+    "mercor",
+    "pauses",
+    "startup",
+    "work"
+   ]
   }
  ]
 }

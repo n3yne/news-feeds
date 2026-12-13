@@ -5,8 +5,43 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 12 Dec 2026 11:45:29 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 11:45:00 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Newsom orders California to prepare emergency shutoff rules for frontier AI models</title>
+<link>https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/</link>
+<guid isPermaLink="false">7874f7b1924e29b2</guid>
+<pubDate>Sun, 13 Dec 2026 11:45:00 +0000</pubDate>
+<description><![CDATA[<p>Governor Gavin Newsom signed Executive Order N-16-26, directing state agencies to draft risk-containment guidance for large frontier AI developers, including an emergency shutdown procedure. It also calls for disclosure metrics on AI self-improvement to inform possible caps and tells state entities to retire weak encryption; new shutdown or cap powers would still need legislation.</p><p>Sources: <a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">Office of the Governor of California</a> (primary), <a href="https://mlq.ai/news/newsom-orders-california-to-prep-ai-shutdown-rules-and-drop-weak-encryption/">MLQ News</a>, <a href="https://nglobenews.com/en/article/us-california-newsom-ai-emergency-shutoff-executive-order-2026-12-11">N Global News</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI posts AI-generated manuscripts claiming proofs of the abc conjecture and extended Riemann hypothesis</title>
+<link>https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c</link>
+<guid isPermaLink="false">09be1a31884633e7</guid>
+<pubDate>Sun, 13 Dec 2026 11:45:00 +0000</pubDate>
+<description><![CDATA[<p>OpenAI added 12 manuscripts with Lean formalizations to its public math repository, including claimed proofs of the abc conjecture and the extended Riemann hypothesis. The company describes them as raw research output, and the claims have not been peer reviewed.</p><p>Sources: <a href="https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c">OpenAI (GitHub)</a> (primary), <a href="https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/">Unite.AI</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI reportedly missed its enterprise sales target by 42% as growth slowed</title>
+<link>https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98</link>
+<guid isPermaLink="false">1195a2b09fa1f518</guid>
+<pubDate>Sun, 13 Dec 2026 11:45:00 +0000</pubDate>
+<description><![CDATA[<p>The Wall Street Journal reports that OpenAI missed most of its November revenue targets, with its enterprise product 42% short of goal. Sales to corporate customers grew about 1% from the prior month and the consumer business about 6%.</p><p>Sources: <a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98">The Wall Street Journal</a> (primary), <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says">Bloomberg</a>, <a href="https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports">The Next Web</a></p>]]></description>
+</item>
+<item>
+<title>Huawei says Ascend AI product shipments topped 1 million in 2026</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations</link>
+<guid isPermaLink="false">01f5e819e21ceddc</guid>
+<pubDate>Sun, 13 Dec 2026 11:45:00 +0000</pubDate>
+<description><![CDATA[<p>Rotating chairman Eric Xu said Huawei shipped more than 1 million Ascend AI products this year, beating expectations despite US export controls. He said insufficient supply will remain the main constraint on the company&#x27;s growth.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations">Bloomberg</a> (primary), <a href="https://mlq.ai/news/huawei-ascend-ai-chip-shipments-top-1-million-as-2026-revenue-heads-past-1-trillion-yuan/">MLQ News</a>, <a href="https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026">The Next Web</a></p>]]></description>
+</item>
+<item>
+<title>Google pauses work with AI data-labeling startup Mercor</title>
+<link>https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/</link>
+<guid isPermaLink="false">79e67710bc8f4297</guid>
+<pubDate>Sun, 13 Dec 2026 11:45:00 +0000</pubDate>
+<description><![CDATA[<p>Google has suspended work with Mercor, one of the data-labeling firm&#x27;s largest customers, Forbes reports, citing two sources. Google declined to comment, and one source said the decision was unrelated to Mercor&#x27;s China business.</p><p>Sources: <a href="https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/">Forbes</a> (primary), <a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/">TechCrunch</a></p>]]></description>
+</item>
 <item>
 <title>OpenAI releases GPT-6.3 Astra and rates it a critical cybersecurity risk</title>
 <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
