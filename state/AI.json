@@ -5252,6 +5252,155 @@
     "startup",
     "work"
    ]
+  },
+  {
+   "id": "468538e5baa404ce",
+   "title": "Anthropic's Amodei tells 60 Minutes that some tech leaders underestimate how unpredictable AI is",
+   "description": "In a CBS interview aired Sunday, Dario Amodei said the industry needs a deep concern about safety and repeated his call for slowing development to human speed. He said he puts the risk of AI wiping out humanity below the more than 10% estimate given by an Anthropic alignment researcher.",
+   "link": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+   "source_name": "CBS News",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
+    }
+   ],
+   "published": "2026-12-14T11:44:31+00:00",
+   "added": "2026-12-14T11:44:31+00:00",
+   "tokens": [
+    "60",
+    "ai",
+    "amodei",
+    "anthropic",
+    "how",
+    "leaders",
+    "minutes",
+    "some",
+    "tech",
+    "tells",
+    "underestimate",
+    "unpredictable"
+   ]
+  },
+  {
+   "id": "e5e86102ad97c299",
+   "title": "US-China AI dialogue has stalled ahead of the Trump-Xi meeting at the G20, FT reports",
+   "description": "Plans for official AI talks on the sidelines of the Miami summit have stalled, according to a Financial Times report. Friction points include new US rules on Chinese remote access to advanced chips and the controversy around Nvidia.",
+   "link": "https://aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563",
+   "source_name": "Anadolu Agency",
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/china-us-ai-talks-hit-roadblock-ahead-of-trump-xi-g20-meeting-report-126121400162_1.html"
+    }
+   ],
+   "published": "2026-12-14T11:44:31+00:00",
+   "added": "2026-12-14T11:44:31+00:00",
+   "tokens": [
+    "ahead",
+    "ai",
+    "china",
+    "dialogue",
+    "ft",
+    "g20",
+    "meeting",
+    "reports",
+    "stalled",
+    "trump",
+    "us",
+    "xi"
+   ]
+  },
+  {
+   "id": "44c8ceb606ba07f7",
+   "title": "UK's Burnham seeks G20 support for a global agreement on AI safety",
+   "description": "Prime Minister Andy Burnham is using the Miami summit to promote a proposed Manchester Compact covering human control of AI systems, incident disclosure and independent safety assessment. Britain aims to reach agreement during its G20 presidency in 2027.",
+   "link": "https://ca.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5010986",
+   "source_name": "Reuters via Investing.com",
+   "sources": [
+    {
+     "name": "AI Affairs",
+     "url": "https://www.aiaffairs.com/government/burnham-g20-miami-ai-safety-talks/"
+    },
+    {
+     "name": "EconoTimes",
+     "url": "https://econotimes.com/UK-Prime-Minister-Andy-Burnham-to-Seek-Human-Control-of-AI-at-G20-Meeting-1786068"
+    }
+   ],
+   "published": "2026-12-14T11:44:31+00:00",
+   "added": "2026-12-14T11:44:31+00:00",
+   "tokens": [
+    "agreement",
+    "ai",
+    "burnham",
+    "g20",
+    "global",
+    "safety",
+    "seeks",
+    "support",
+    "uk"
+   ]
+  },
+  {
+   "id": "0087088a6e2eb0d5",
+   "title": "Xi's frustration with Shanghai's AI sector helped bring down the city's party chief, WSJ reports",
+   "description": "The Wall Street Journal reports that Xi Jinping's dissatisfaction with AI development in Shanghai contributed to the downfall of Chen Jining, and that investigators have begun summoning local AI executives. Chinese authorities have not publicly linked the case to AI.",
+   "link": "https://www.techtimes.com/articles/332529/20261214/shanghai-ai-executives-summoned-xis-frustration-reportedly-helped-topple-party-chief-chen-jining.htm",
+   "source_name": "Tech Times",
+   "sources": [
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/xi-jinpings-clashes-over-shanghai-ai-policy-helped-fuel-chen-jining-purge-wsj-reports/"
+    }
+   ],
+   "published": "2026-12-14T11:44:31+00:00",
+   "added": "2026-12-14T11:44:31+00:00",
+   "tokens": [
+    "ai",
+    "bring",
+    "chief",
+    "city",
+    "down",
+    "frustration",
+    "helped",
+    "party",
+    "reports",
+    "sector",
+    "shanghai",
+    "wsj",
+    "xi"
+   ]
+  },
+  {
+   "id": "ae4b8d4eab011db6",
+   "title": "Samsung is weighing a 300 billion won investment in AI chip designer Rebellions",
+   "description": "Samsung Electronics is considering an equity stake worth about $226 million through its US subsidiary, sources told Yonhap. The deal is not final and would value the South Korean inference chip company at about 5 trillion won.",
+   "link": "https://www.koreaherald.com/article/10967923",
+   "source_name": "The Korea Herald",
+   "sources": [
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/korea/samsung-electronics-reportedly-weighing-investment-in-fabless-firm-rebellions/13020367"
+    }
+   ],
+   "published": "2026-12-14T11:44:31+00:00",
+   "added": "2026-12-14T11:44:31+00:00",
+   "tokens": [
+    "300",
+    "ai",
+    "billion",
+    "chip",
+    "designer",
+    "investment",
+    "rebellions",
+    "samsung",
+    "weighing",
+    "won"
+   ]
   }
  ]
 }
