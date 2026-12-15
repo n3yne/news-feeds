@@ -5401,6 +5401,33 @@
     "weighing",
     "won"
    ]
+  },
+  {
+   "id": "87294e41da960f3b",
+   "title": "Cloudflare signs $8.6 billion, seven-year compute deal with an unnamed U.S. AI company",
+   "description": "Cloudflare disclosed a seven-year agreement with a leading U.S.-based AI company, comprising a $7.9 billion CPU compute infrastructure contract plus a cloud-services commitment of more than $750 million. It expects about $2.3 billion in added capital spending, with roughly 45% of capacity online by the end of its fiscal second quarter of 2027. The customer was not named.",
+   "link": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+   "source_name": "SEC (Cloudflare 8-K)",
+   "sources": [
+    {
+     "name": "SEC (Cloudflare 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm"
+    }
+   ],
+   "published": "2026-12-15T11:42:37+00:00",
+   "added": "2026-12-15T11:42:37+00:00",
+   "tokens": [
+    "ai",
+    "billion",
+    "cloudflare",
+    "company",
+    "compute",
+    "deal",
+    "seven",
+    "signs",
+    "unnamed",
+    "year"
+   ]
   }
  ]
 }

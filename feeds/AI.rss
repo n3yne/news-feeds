@@ -5,8 +5,15 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 11:44:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 11:42:37 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cloudflare signs $8.6 billion, seven-year compute deal with an unnamed U.S. AI company</title>
+<link>https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm</link>
+<guid isPermaLink="false">87294e41da960f3b</guid>
+<pubDate>Tue, 15 Dec 2026 11:42:37 +0000</pubDate>
+<description><![CDATA[<p>Cloudflare disclosed a seven-year agreement with a leading U.S.-based AI company, comprising a $7.9 billion CPU compute infrastructure contract plus a cloud-services commitment of more than $750 million. It expects about $2.3 billion in added capital spending, with roughly 45% of capacity online by the end of its fiscal second quarter of 2027. The customer was not named.</p><p>Sources: <a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">SEC (Cloudflare 8-K)</a> (primary), <a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">SEC (Cloudflare 8-K)</a></p>]]></description>
+</item>
 <item>
 <title>Anthropic&#x27;s Amodei tells 60 Minutes that some tech leaders underestimate how unpredictable AI is</title>
 <link>https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/</link>
