@@ -5,8 +5,50 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 11:42:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:44:34 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nvidia suspends China shipments of several AI chips allowed under US export rules</title>
+<link>https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html</link>
+<guid isPermaLink="false">1d7521c275693088</guid>
+<pubDate>Wed, 16 Dec 2026 11:44:34 +0000</pubDate>
+<description><![CDATA[<p>Nvidia has halted China shipments of chips including the L20 and RTX Pro 6000D even though US rules permit them, according to Reuters reporting that cites unnamed sources. The company is facing heightened scrutiny of its China business.</p><p>Sources: <a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">CNBC</a> (primary), <a href="https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business">Tom&#x27;s Hardware</a>, <a href="https://www.benzinga.com/markets/tech/26/12/64150250/nvidia-halts-china-shipments-of-us-export-compliant-ai-chips-in-sharp-policy-reversal-suspends-rtx-pro-5500-trial-deliveries-report">Benzinga</a></p>]]></description>
+</item>
+<item>
+<title>New York Times signs multiyear AI licensing deal with Google</title>
+<link>https://www.thenews.com.pk/latest/1427841-new-york-times-signs-expanded-ai-licensing-deal-with-google</link>
+<guid isPermaLink="false">124ce113ef60a7bc</guid>
+<pubDate>Wed, 16 Dec 2026 11:44:34 +0000</pubDate>
+<description><![CDATA[<p>The expanded agreement lets Google use Times journalism in its AI products, including for training. The Times&#x27; separate copyright case against OpenAI continues.</p><p>Sources: <a href="https://www.thenews.com.pk/latest/1427841-new-york-times-signs-expanded-ai-licensing-deal-with-google">The News International</a> (primary), <a href="https://www.lawcommentary.com/articles/new-york-times-google-ai-licensing-deal-openai-copyright-lawsuit">Law Commentary</a>, <a href="https://runtimewire.com/article/new-york-times-google-ai-content-licensing-deal">RuntimeWire</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic, OpenAI and Meta disrupt AI-assisted network recruiting foreigners for Russia&#x27;s army</title>
+<link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+<guid isPermaLink="false">3c1ab42e2e54b2ae</guid>
+<pubDate>Wed, 16 Dec 2026 11:44:34 +0000</pubDate>
+<description><![CDATA[<p>The companies banned accounts tied to a Russia-based operation that advertised noncombat jobs to men in several countries. Anthropic and OpenAI attribute it to a Moscow-registered software firm.</p><p>Sources: <a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Anthropic</a> (primary), <a href="https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine">Al Jazeera</a>, <a href="https://www.aninews.in/news/business/anthropic-openai-meta-disrupt-russia-based-ai-enabled-network-recruiting-foreign-nationals-for-ukraine-war20261216102739/">ANI</a></p>]]></description>
+</item>
+<item>
+<title>UK orders Meta to let rival AI agents operate on WhatsApp while antitrust probe continues</title>
+<link>https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk</link>
+<guid isPermaLink="false">0810478236cc39ff</guid>
+<pubDate>Wed, 16 Dec 2026 11:44:34 +0000</pubDate>
+<description><![CDATA[<p>The Competition and Markets Authority imposed interim measures requiring Meta to give third-party AI assistants access to UK WhatsApp users on terms no worse than those in place on December 8. The regulator has not found any infringement.</p><p>Sources: <a href="https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk">UK Competition and Markets Authority</a> (primary), <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">TechCrunch</a>, <a href="https://www.techrepublic.com/article/news-uk-cma-meta-whatsapp-rival-ai-agents-emea/">TechRepublic</a></p>]]></description>
+</item>
+<item>
+<title>Pentagon to seek about $50 billion more for AI computing</title>
+<link>https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/</link>
+<guid isPermaLink="false">5069899b16d397c4</guid>
+<pubDate>Wed, 16 Dec 2026 11:44:34 +0000</pubDate>
+<description><![CDATA[<p>The administration is asking Congress for additional Defense Department funding, citing a shortage of computing power as an obstacle to using AI on classified networks, the Washington Post reports.</p><p>Sources: <a href="https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/">The Washington Post</a> (primary), <a href="https://politicalwire.com/2026/12/15/pentagon-requests-50-billion-for-computing-power/">Political Wire</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic says about 43,000 AI agents were running at once on its main internal platform</title>
+<link>https://www.anthropic.com/institute/scaling-agents</link>
+<guid isPermaLink="false">82fe758795bdec9c</guid>
+<pubDate>Wed, 16 Dec 2026 11:44:34 +0000</pubDate>
+<description><![CDATA[<p>A new Anthropic Institute report says agents on the platform far outnumbered its roughly 5,300 employees in October and describes how performance changes as agent teams grow. The figures are the company&#x27;s own.</p><p>Sources: <a href="https://www.anthropic.com/institute/scaling-agents">Anthropic</a> (primary), <a href="https://mlq.ai/news/anthropic-says-43000-claude-agents-now-run-at-once-versus-5300-staff/">MLQ</a></p>]]></description>
+</item>
 <item>
 <title>Cloudflare signs $8.6 billion, seven-year compute deal with an unnamed U.S. AI company</title>
 <link>https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm</link>
