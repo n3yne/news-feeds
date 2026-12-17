@@ -5607,6 +5607,228 @@
     "platform",
     "running"
    ]
+  },
+  {
+   "id": "2414998c630fbec5",
+   "title": "Four states sue OpenAI, Anthropic, Google and other AI developers over 'ultrahazardous' models",
+   "description": "The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island filed a joint complaint against US and Chinese AI companies. They ask a court to halt training and release of high-risk models until they are independently verified as reasonably safe.",
+   "link": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+   "source_name": "BBC",
+   "sources": [
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/us-states-sue-openai-anthropic-144605431.html"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    }
+   ],
+   "published": "2026-12-17T11:44:15+00:00",
+   "added": "2026-12-17T11:44:15+00:00",
+   "tokens": [
+    "ai",
+    "anthropic",
+    "developers",
+    "four",
+    "google",
+    "models",
+    "openai",
+    "other",
+    "states",
+    "sue",
+    "ultrahazardous"
+   ]
+  },
+  {
+   "id": "b595193c90825d07",
+   "title": "Google to pay $1 billion and let schools turn off AI in Search under FTC settlement",
+   "description": "The FTC alleged Google built AI into Search for children without giving parents a way to switch it off, in violation of children's privacy rules. Google will let K-12 schools and parents choose a version of Search without AI features in the coming months.",
+   "link": "https://abc7.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/",
+   "source_name": "Associated Press",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement"
+    }
+   ],
+   "published": "2026-12-17T11:44:15+00:00",
+   "added": "2026-12-17T11:44:15+00:00",
+   "tokens": [
+    "ai",
+    "billion",
+    "ftc",
+    "google",
+    "let",
+    "off",
+    "pay",
+    "schools",
+    "search",
+    "settlement",
+    "turn",
+    "under"
+   ]
+  },
+  {
+   "id": "6617828288ac6592",
+   "title": "Justice Department probes possible breach amid wave of AI-assisted attacks on Microsoft servers",
+   "description": "Attackers exploiting a flaw in Microsoft's IIS web server reportedly reached a Justice Department emergency alert system, with researchers saying employee contact data was accessed. The department says it is still assessing the impact.",
+   "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+   "source_name": "Forbes",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html"
+    },
+    {
+     "name": "Tech Startups",
+     "url": "https://techstartups.com/2026/12/16/doj-hacked-ai-powered-hackers-hit-u-s-justice-department-exploiting-critical-microsoft-vulnerability-report/"
+    }
+   ],
+   "published": "2026-12-17T11:44:15+00:00",
+   "added": "2026-12-17T11:44:15+00:00",
+   "tokens": [
+    "ai",
+    "amid",
+    "assisted",
+    "attacks",
+    "breach",
+    "department",
+    "justice",
+    "microsoft",
+    "possible",
+    "probes",
+    "servers",
+    "wave"
+   ]
+  },
+  {
+   "id": "f17890c1c86ed5f2",
+   "title": "Samsung raises planned Texas chip investment to $133 billion with three more fabs",
+   "description": "Samsung is adding $96 billion to its Texas plans, most of it for three new fabs in Taylor making logic chips at 2 nanometers and below. It had previously committed more than $37 billion in the state.",
+   "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "source_name": "CNBC",
+   "sources": [
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
+    },
+    {
+     "name": "TrendForce",
+     "url": "https://trendforce.com/news/2026/12/17/news-samsung-raises-texas-chip-bet-to-us133b-with-three-new-fabs-as-tsmc-terafab-turn-up-the-heat"
+    }
+   ],
+   "published": "2026-12-17T11:44:15+00:00",
+   "added": "2026-12-17T11:44:15+00:00",
+   "tokens": [
+    "133",
+    "billion",
+    "chip",
+    "fabs",
+    "investment",
+    "more",
+    "planned",
+    "raises",
+    "samsung",
+    "texas",
+    "three"
+   ]
+  },
+  {
+   "id": "d6696815e2ede18d",
+   "title": "TSMC to build $22.6 billion advanced chip fab in Brazos County, Texas",
+   "description": "TSMC said the plant will use 2-nanometer technology and directly create more than 2,000 jobs. It would be the company's third US manufacturing site.",
+   "link": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm",
+   "source_name": "TSMC (SEC filing)",
+   "sources": [
+    {
+     "name": "Reuters via Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas"
+    },
+    {
+     "name": "Data Center Dynamics",
+     "url": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/"
+    }
+   ],
+   "published": "2026-12-17T11:44:15+00:00",
+   "added": "2026-12-17T11:44:15+00:00",
+   "tokens": [
+    "22",
+    "advanced",
+    "billion",
+    "brazos",
+    "build",
+    "chip",
+    "county",
+    "fab",
+    "texas",
+    "tsmc"
+   ]
+  },
+  {
+   "id": "6d1aade10c4ed9f3",
+   "title": "Google launches Gemini Titanium, a cybersecurity model limited to vetted defenders",
+   "description": "The model finds, exploits and patches software flaws and is offered only through a tiered access program called Fairwind Beacon. Google says outside testers found more than 100 previously unknown vulnerabilities in 48 hours.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source_name": "Google",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon"
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours"
+    }
+   ],
+   "published": "2026-12-17T11:44:15+00:00",
+   "added": "2026-12-17T11:44:15+00:00",
+   "tokens": [
+    "cybersecurity",
+    "defenders",
+    "gemini",
+    "google",
+    "launches",
+    "limited",
+    "model",
+    "titanium",
+    "vetted"
+   ]
+  },
+  {
+   "id": "2c90d26558e85a78",
+   "title": "OpenAI's latest funding round remains unfilled at a lower $1.25 trillion valuation",
+   "description": "OpenAI is seeking up to $20 billion, having lowered its valuation target from at least $1.4 trillion, according to reporting that cites investors and internal figures. The reports say some investors view rival Anthropic as the safer bet.",
+   "link": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+   "source_name": "Fortune",
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/openai-reportedly-struggles-to-close-20b-funding-round-as-investors-favor"
+    }
+   ],
+   "published": "2026-12-17T11:44:15+00:00",
+   "added": "2026-12-17T11:44:15+00:00",
+   "tokens": [
+    "25",
+    "funding",
+    "latest",
+    "lower",
+    "openai",
+    "remains",
+    "round",
+    "trillion",
+    "unfilled",
+    "valuation"
+   ]
   }
  ]
 }

@@ -5,8 +5,57 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 11:44:34 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 11:44:15 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Four states sue OpenAI, Anthropic, Google and other AI developers over &#x27;ultrahazardous&#x27; models</title>
+<link>https://www.bbc.com/news/articles/c3pw4glkp202o</link>
+<guid isPermaLink="false">2414998c630fbec5</guid>
+<pubDate>Thu, 17 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island filed a joint complaint against US and Chinese AI companies. They ask a court to halt training and release of high-risk models until they are independently verified as reasonably safe.</p><p>Sources: <a href="https://www.bbc.com/news/articles/c3pw4glkp202o">BBC</a> (primary), <a href="https://www.yahoo.com/news/us/articles/us-states-sue-openai-anthropic-144605431.html">Yahoo News</a>, <a href="https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html">The New York Times</a></p>]]></description>
+</item>
+<item>
+<title>Google to pay $1 billion and let schools turn off AI in Search under FTC settlement</title>
+<link>https://abc7.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/</link>
+<guid isPermaLink="false">b595193c90825d07</guid>
+<pubDate>Thu, 17 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>The FTC alleged Google built AI into Search for children without giving parents a way to switch it off, in violation of children&#x27;s privacy rules. Google will let K-12 schools and parents choose a version of Search without AI features in the coming months.</p><p>Sources: <a href="https://abc7.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/">Associated Press</a> (primary), <a href="https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html">CNBC</a>, <a href="https://foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement">Fox Business</a></p>]]></description>
+</item>
+<item>
+<title>Justice Department probes possible breach amid wave of AI-assisted attacks on Microsoft servers</title>
+<link>https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/</link>
+<guid isPermaLink="false">6617828288ac6592</guid>
+<pubDate>Thu, 17 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>Attackers exploiting a flaw in Microsoft&#x27;s IIS web server reportedly reached a Justice Department emergency alert system, with researchers saying employee contact data was accessed. The department says it is still assessing the impact.</p><p>Sources: <a href="https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/">Forbes</a> (primary), <a href="https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html">CNBC</a>, <a href="https://techstartups.com/2026/12/16/doj-hacked-ai-powered-hackers-hit-u-s-justice-department-exploiting-critical-microsoft-vulnerability-report/">Tech Startups</a></p>]]></description>
+</item>
+<item>
+<title>Samsung raises planned Texas chip investment to $133 billion with three more fabs</title>
+<link>https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html</link>
+<guid isPermaLink="false">f17890c1c86ed5f2</guid>
+<pubDate>Thu, 17 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>Samsung is adding $96 billion to its Texas plans, most of it for three new fabs in Taylor making logic chips at 2 nanometers and below. It had previously committed more than $37 billion in the state.</p><p>Sources: <a href="https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html">CNBC</a> (primary), <a href="https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil">The Korea Times</a>, <a href="https://trendforce.com/news/2026/12/17/news-samsung-raises-texas-chip-bet-to-us133b-with-three-new-fabs-as-tsmc-terafab-turn-up-the-heat">TrendForce</a></p>]]></description>
+</item>
+<item>
+<title>TSMC to build $22.6 billion advanced chip fab in Brazos County, Texas</title>
+<link>https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm</link>
+<guid isPermaLink="false">d6696815e2ede18d</guid>
+<pubDate>Thu, 17 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>TSMC said the plant will use 2-nanometer technology and directly create more than 2,000 jobs. It would be the company&#x27;s third US manufacturing site.</p><p>Sources: <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm">TSMC (SEC filing)</a> (primary), <a href="https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html">Reuters via Yahoo Finance</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas">Bloomberg</a>, <a href="https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/">Data Center Dynamics</a></p>]]></description>
+</item>
+<item>
+<title>Google launches Gemini Titanium, a cybersecurity model limited to vetted defenders</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
+<guid isPermaLink="false">6d1aade10c4ed9f3</guid>
+<pubDate>Thu, 17 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>The model finds, exploits and patches software flaws and is offered only through a tiered access program called Fairwind Beacon. Google says outside testers found more than 100 previously unknown vulnerabilities in 48 hours.</p><p>Sources: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google</a> (primary), <a href="https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon">The Next Web</a>, <a href="https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours">VentureBeat</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI&#x27;s latest funding round remains unfilled at a lower $1.25 trillion valuation</title>
+<link>https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/</link>
+<guid isPermaLink="false">2c90d26558e85a78</guid>
+<pubDate>Thu, 17 Dec 2026 11:44:15 +0000</pubDate>
+<description><![CDATA[<p>OpenAI is seeking up to $20 billion, having lowered its valuation target from at least $1.4 trillion, according to reporting that cites investors and internal figures. The reports say some investors view rival Anthropic as the safer bet.</p><p>Sources: <a href="https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/">Fortune</a> (primary), <a href="https://cryptobriefing.com/openai-reportedly-struggles-to-close-20b-funding-round-as-investors-favor">Crypto Briefing</a></p>]]></description>
+</item>
 <item>
 <title>Nvidia suspends China shipments of several AI chips allowed under US export rules</title>
 <link>https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html</link>
