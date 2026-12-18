@@ -5829,6 +5829,157 @@
     "unfilled",
     "valuation"
    ]
+  },
+  {
+   "id": "2681d5c6d9d8356b",
+   "title": "Thinking Machines Lab launches Inkling Interaction, a real-time voice and video model",
+   "description": "The model scores 87.4 on a Speech to Speech Index when paired with an Inkling 2 backend, ahead of Gemini Live and Grok Voice in the company's comparison. A free US playground is open to adults with daily session limits, and the API is in waitlist preview.",
+   "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "source_name": "Thinking Machines Lab",
+   "sources": [
+    {
+     "name": "AI TLDR",
+     "url": "https://ai-tldr.dev/releases/thinking-machines-inkling-interaction/"
+    }
+   ],
+   "published": "2026-12-18T11:36:09+00:00",
+   "added": "2026-12-18T11:36:09+00:00",
+   "tokens": [
+    "inkling",
+    "interaction",
+    "lab",
+    "launches",
+    "machines",
+    "model",
+    "real",
+    "thinking",
+    "time",
+    "video",
+    "voice"
+   ]
+  },
+  {
+   "id": "50a40c75ee0d86bc",
+   "title": "Anthropic opens Claude Conjectures, a catalog of AI-found biology leads backed by up to $100 million in grants",
+   "description": "Anthropic published several hundred candidate biological anomalies that its agents surfaced from tens of thousands of candidates. It will fund follow-up projects with cash and Claude credits, with reviews starting in January.",
+   "link": "https://www.anthropic.com/conjectures",
+   "source_name": "Anthropic",
+   "sources": [
+    {
+     "name": "Claude Conjectures catalog",
+     "url": "https://conjectures.claude.com/"
+    },
+    {
+     "name": "AI TLDR",
+     "url": "https://ai-tldr.dev/releases/anthropic-claude-conjectures/"
+    }
+   ],
+   "published": "2026-12-18T11:36:09+00:00",
+   "added": "2026-12-18T11:36:09+00:00",
+   "tokens": [
+    "100",
+    "ai",
+    "anthropic",
+    "backed",
+    "biology",
+    "catalog",
+    "claude",
+    "conjectures",
+    "found",
+    "grants",
+    "leads",
+    "million",
+    "opens",
+    "up"
+   ]
+  },
+  {
+   "id": "3e8f8d3eac1496c9",
+   "title": "Mistral previews open-weight Mistral 5 Flash and Nano mixture-of-experts models",
+   "description": "Flash has about 422 billion total parameters with 24 billion active, and Nano about 95 billion with 7 billion active. Both handle text and image input with a 1 million token context under a modified MIT license.",
+   "link": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "source_name": "Hugging Face (Mistral AI)",
+   "sources": [
+    {
+     "name": "Mistral 5 Nano model card",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+     "name": "AI TLDR",
+     "url": "https://ai-tldr.dev/releases/mistral-5-flash-nano-preview/"
+    }
+   ],
+   "published": "2026-12-18T11:36:09+00:00",
+   "added": "2026-12-18T11:36:09+00:00",
+   "tokens": [
+    "experts",
+    "flash",
+    "mistral",
+    "mixture",
+    "models",
+    "nano",
+    "open",
+    "previews",
+    "weight"
+   ]
+  },
+  {
+   "id": "add62e83b1af4ae5",
+   "title": "AI-written preprint claims subexponential-time attack on elliptic-curve cryptography, but no human has checked it",
+   "description": "A 37-page preprint by researcher Kaiyi Zhang, drafted with OpenAI's Codex, claims an L[1/2]-time algorithm for elliptic-curve discrete logarithms. The author's own README says no part has yet been verified by a person, so the claim is unconfirmed.",
+   "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+   "source_name": "GitHub (kzoacn/math)",
+   "sources": [
+    {
+     "name": "AI TLDR",
+     "url": "https://ai-tldr.dev/releases/kaiyi-zhang-codex-ecdlp-l-half/"
+    }
+   ],
+   "published": "2026-12-18T11:36:09+00:00",
+   "added": "2026-12-18T11:36:09+00:00",
+   "tokens": [
+    "ai",
+    "attack",
+    "but",
+    "checked",
+    "claims",
+    "cryptography",
+    "curve",
+    "elliptic",
+    "human",
+    "no",
+    "preprint",
+    "subexponential",
+    "time",
+    "written"
+   ]
+  },
+  {
+   "id": "ab1945834ca5c05f",
+   "title": "Meta opens its Muse realtime voice model to developers at $0.02 per minute",
+   "description": "The muse-realtime-voice-1.0 API offers more than 200 voices in 11 languages with sessions of up to 60 minutes.",
+   "link": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+   "source_name": "Meta for Developers",
+   "sources": [
+    {
+     "name": "AI TLDR",
+     "url": "https://ai-tldr.dev/releases/meta-muse-realtime-voice-api/"
+    }
+   ],
+   "published": "2026-12-18T11:36:09+00:00",
+   "added": "2026-12-18T11:36:09+00:00",
+   "tokens": [
+    "02",
+    "developers",
+    "meta",
+    "minute",
+    "model",
+    "muse",
+    "opens",
+    "per",
+    "realtime",
+    "voice"
+   ]
   }
  ]
 }

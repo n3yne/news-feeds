@@ -5,8 +5,43 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 11:44:15 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:36:09 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Thinking Machines Lab launches Inkling Interaction, a real-time voice and video model</title>
+<link>https://thinkingmachines.ai/news/inkling-interaction/</link>
+<guid isPermaLink="false">2681d5c6d9d8356b</guid>
+<pubDate>Fri, 18 Dec 2026 11:36:09 +0000</pubDate>
+<description><![CDATA[<p>The model scores 87.4 on a Speech to Speech Index when paired with an Inkling 2 backend, ahead of Gemini Live and Grok Voice in the company&#x27;s comparison. A free US playground is open to adults with daily session limits, and the API is in waitlist preview.</p><p>Sources: <a href="https://thinkingmachines.ai/news/inkling-interaction/">Thinking Machines Lab</a> (primary), <a href="https://ai-tldr.dev/releases/thinking-machines-inkling-interaction/">AI TLDR</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic opens Claude Conjectures, a catalog of AI-found biology leads backed by up to $100 million in grants</title>
+<link>https://www.anthropic.com/conjectures</link>
+<guid isPermaLink="false">50a40c75ee0d86bc</guid>
+<pubDate>Fri, 18 Dec 2026 11:36:09 +0000</pubDate>
+<description><![CDATA[<p>Anthropic published several hundred candidate biological anomalies that its agents surfaced from tens of thousands of candidates. It will fund follow-up projects with cash and Claude credits, with reviews starting in January.</p><p>Sources: <a href="https://www.anthropic.com/conjectures">Anthropic</a> (primary), <a href="https://conjectures.claude.com/">Claude Conjectures catalog</a>, <a href="https://ai-tldr.dev/releases/anthropic-claude-conjectures/">AI TLDR</a></p>]]></description>
+</item>
+<item>
+<title>Mistral previews open-weight Mistral 5 Flash and Nano mixture-of-experts models</title>
+<link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link>
+<guid isPermaLink="false">3e8f8d3eac1496c9</guid>
+<pubDate>Fri, 18 Dec 2026 11:36:09 +0000</pubDate>
+<description><![CDATA[<p>Flash has about 422 billion total parameters with 24 billion active, and Nano about 95 billion with 7 billion active. Both handle text and image input with a 1 million token context under a modified MIT license.</p><p>Sources: <a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview">Hugging Face (Mistral AI)</a> (primary), <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">Mistral 5 Nano model card</a>, <a href="https://ai-tldr.dev/releases/mistral-5-flash-nano-preview/">AI TLDR</a></p>]]></description>
+</item>
+<item>
+<title>AI-written preprint claims subexponential-time attack on elliptic-curve cryptography, but no human has checked it</title>
+<link>https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026</link>
+<guid isPermaLink="false">add62e83b1af4ae5</guid>
+<pubDate>Fri, 18 Dec 2026 11:36:09 +0000</pubDate>
+<description><![CDATA[<p>A 37-page preprint by researcher Kaiyi Zhang, drafted with OpenAI&#x27;s Codex, claims an L[1/2]-time algorithm for elliptic-curve discrete logarithms. The author&#x27;s own README says no part has yet been verified by a person, so the claim is unconfirmed.</p><p>Sources: <a href="https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026">GitHub (kzoacn/math)</a> (primary), <a href="https://ai-tldr.dev/releases/kaiyi-zhang-codex-ecdlp-l-half/">AI TLDR</a></p>]]></description>
+</item>
+<item>
+<title>Meta opens its Muse realtime voice model to developers at $0.02 per minute</title>
+<link>https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice</link>
+<guid isPermaLink="false">ab1945834ca5c05f</guid>
+<pubDate>Fri, 18 Dec 2026 11:36:09 +0000</pubDate>
+<description><![CDATA[<p>The muse-realtime-voice-1.0 API offers more than 200 voices in 11 languages with sessions of up to 60 minutes.</p><p>Sources: <a href="https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice">Meta for Developers</a> (primary), <a href="https://ai-tldr.dev/releases/meta-muse-realtime-voice-api/">AI TLDR</a></p>]]></description>
+</item>
 <item>
 <title>Four states sue OpenAI, Anthropic, Google and other AI developers over &#x27;ultrahazardous&#x27; models</title>
 <link>https://www.bbc.com/news/articles/c3pw4glkp202o</link>
