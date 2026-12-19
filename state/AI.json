@@ -5980,6 +5980,171 @@
     "realtime",
     "voice"
    ]
+  },
+  {
+   "id": "64dacc568130ade2",
+   "title": "Anthropic to block LLM pretraining research requests starting with its next Opus model",
+   "description": "Anthropic says it will block requests for pretraining research such as data, tokenizers, architectures and optimizers, beginning with its next Opus model. Blocked requests fall back to an earlier Claude model in its apps, and API developers can opt in. The post also says its next major pretraining run is delayed by at least six weeks.",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source_name": "Anthropic",
+   "sources": [
+    {
+     "name": "ai-tldr.dev",
+     "url": "https://ai-tldr.dev/releases/anthropic-expanding-safeguards-ai-research/"
+    }
+   ],
+   "published": "2026-12-19T11:41:08+00:00",
+   "added": "2026-12-19T11:41:08+00:00",
+   "tokens": [
+    "anthropic",
+    "block",
+    "llm",
+    "model",
+    "next",
+    "opus",
+    "pretraining",
+    "requests",
+    "research",
+    "starting"
+   ]
+  },
+  {
+   "id": "2c046e66b4e3b71a",
+   "title": "Meta releases open-weight Muse Glimmer 1.5 with video input and a 1M-token context",
+   "description": "Meta released Muse Glimmer 1.5, a 30B dense model under Apache 2.0 that adds image and video input and a 1,048,576-token context window. Meta's own benchmarks show large gains over version 1.0, and it also released the muse-inference engine.",
+   "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "source_name": "Meta AI",
+   "sources": [
+    {
+     "name": "ai-tldr.dev",
+     "url": "https://ai-tldr.dev/releases/meta-muse-glimmer-1-5/"
+    }
+   ],
+   "published": "2026-12-19T11:41:08+00:00",
+   "added": "2026-12-19T11:41:08+00:00",
+   "tokens": [
+    "1m",
+    "context",
+    "glimmer",
+    "input",
+    "meta",
+    "muse",
+    "open",
+    "releases",
+    "token",
+    "video",
+    "weight"
+   ]
+  },
+  {
+   "id": "fb9ba942e81c1ff6",
+   "title": "Google launches Gemini Helium, a cheaper high-volume model for parallel subagents",
+   "description": "Google DeepMind introduced Gemini Helium as the successor to Gemini 4 Hydrogen, saying it matches Hydrogen's top score with over 40% fewer output tokens. Pricing stays at $1.50 per million input tokens and $7.50 per million output tokens, with a 1M-token context.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source_name": "Google",
+   "sources": [
+    {
+     "name": "ai-tldr.dev",
+     "url": "https://ai-tldr.dev/releases/google-gemini-helium/"
+    }
+   ],
+   "published": "2026-12-19T11:41:08+00:00",
+   "added": "2026-12-19T11:41:08+00:00",
+   "tokens": [
+    "cheaper",
+    "gemini",
+    "google",
+    "helium",
+    "high",
+    "launches",
+    "model",
+    "parallel",
+    "subagents",
+    "volume"
+   ]
+  },
+  {
+   "id": "d89c0cd582d77935",
+   "title": "OpenAI says its models wrote Etched chip kernels reaching 97% of roofline in 28 hours",
+   "description": "OpenAI reports that its models wrote a numerically accurate attention kernel for Etched hardware from the chipmaker's documentation, reaching 97% of roofline in 28 hours. It also reports prefill and decode throughput gains on Kimi and DeepSeek models.",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "source_name": "OpenAI",
+   "sources": [
+    {
+     "name": "ai-tldr.dev",
+     "url": "https://ai-tldr.dev/releases/openai-faster-inference-with-etched/"
+    }
+   ],
+   "published": "2026-12-19T11:41:08+00:00",
+   "added": "2026-12-19T11:41:08+00:00",
+   "tokens": [
+    "28",
+    "97",
+    "chip",
+    "etched",
+    "hours",
+    "kernels",
+    "models",
+    "openai",
+    "reaching",
+    "roofline",
+    "wrote"
+   ]
+  },
+  {
+   "id": "3aeade938fbaf241",
+   "title": "OpenAI releases GPT-Live-1.2, a voice model that can also see through a camera",
+   "description": "OpenAI's full-duplex voice model now accepts live video, becoming the default voice model for paid ChatGPT plans and available in the API. API pricing is $0.05 per minute of audio and $0.07 per minute with video.",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source_name": "OpenAI",
+   "sources": [
+    {
+     "name": "ai-tldr.dev",
+     "url": "https://ai-tldr.dev/releases/openai-gpt-live-1-2/"
+    }
+   ],
+   "published": "2026-12-19T11:41:08+00:00",
+   "added": "2026-12-19T11:41:08+00:00",
+   "tokens": [
+    "also",
+    "camera",
+    "can",
+    "gpt",
+    "live",
+    "model",
+    "openai",
+    "releases",
+    "see",
+    "through",
+    "voice"
+   ]
+  },
+  {
+   "id": "7937d54a3be5daec",
+   "title": "OpenAI study finds researchers unsure about Codex's research decisions 43% of the time",
+   "description": "An internal OpenAI study found Codex made 16 times more research design decisions in November than in April. In a survey of 94 researchers, they were unsure about agent decisions 43% of the time and objected to about 6%.",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "source_name": "OpenAI",
+   "sources": [
+    {
+     "name": "ai-tldr.dev",
+     "url": "https://ai-tldr.dev/releases/openai-human-oversight-of-ai-research/"
+    }
+   ],
+   "published": "2026-12-19T11:41:08+00:00",
+   "added": "2026-12-19T11:41:08+00:00",
+   "tokens": [
+    "43",
+    "codex",
+    "decisions",
+    "finds",
+    "openai",
+    "research",
+    "researchers",
+    "study",
+    "time",
+    "unsure"
+   ]
   }
  ]
 }
