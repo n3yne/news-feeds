@@ -5,8 +5,43 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 11:41:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 11:41:24 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>US adds 47 entities, including Megaspeed&#x27;s Indonesian unit, to export blacklist over AI chip diversion</title>
+<link>https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities</link>
+<guid isPermaLink="false">fc9b00440cc8c6ae</guid>
+<pubDate>Sun, 20 Dec 2026 11:41:24 +0000</pubDate>
+<description><![CDATA[<p>The Commerce Department added 47 entities across 12 destinations to its Entity List, mostly tied to advanced computing, with Megaspeed&#x27;s Indonesian unit among them. The rule took effect Dec 18 and requires licenses for items subject to US export rules.</p><p>Sources: <a href="https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities">The Next Web</a> (primary), <a href="https://scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit">SCMP</a>, <a href="https://aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195">Anadolu Agency</a></p>]]></description>
+</item>
+<item>
+<title>Lutnick says Commerce is drafting a rule to track AI chips and disable those diverted to China</title>
+<link>https://www.freemalaysiatoday.com/category/business/2026/12/18/lutnick-says-chip-tracking-requirement-in-the-works</link>
+<guid isPermaLink="false">82187c162dbd3381</guid>
+<pubDate>Sun, 20 Dec 2026 11:41:24 +0000</pubDate>
+<description><![CDATA[<p>Commerce Secretary Howard Lutnick said a rule requiring chipmakers to build in location-verification software that can disable chips reaching China could arrive within about a month. The semiconductor industry has pushed back on the idea.</p><p>Sources: <a href="https://www.freemalaysiatoday.com/category/business/2026/12/18/lutnick-says-chip-tracking-requirement-in-the-works">Free Malaysia Today</a> (primary), <a href="https://www.unite.ai/lutnick-proposes-rule-to-disable-ai-chips-smuggled-into-china/">Unite.AI</a></p>]]></description>
+</item>
+<item>
+<title>Court approves Character.AI bankruptcy sale, with a separate $20 million Disney license</title>
+<link>https://thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs</link>
+<guid isPermaLink="false">c9dbec7cff0e5b5d</guid>
+<pubDate>Sun, 20 Dec 2026 11:41:24 +0000</pubDate>
+<description><![CDATA[<p>A Delaware bankruptcy court approved the sale of Character.AI&#x27;s consumer platform to Smirks and Pangs Acquisition LLC. Accounts and data belonging to users under 18 will not transfer, and Disney&#x27;s separate $20 million licensing deal was also approved.</p><p>Sources: <a href="https://thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs">The Next Web</a> (primary), <a href="https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns">Analytics India Magazine</a>, <a href="https://news.bgov.com/litigation/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids">Bloomberg Law</a></p>]]></description>
+</item>
+<item>
+<title>Meta&#x27;s Muse assistant can share users&#x27; interests and shopping preferences with Facebook and Instagram</title>
+<link>https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy</link>
+<guid isPermaLink="false">058fe8dc2f47a925</guid>
+<pubDate>Sun, 20 Dec 2026 11:41:24 +0000</pubDate>
+<description><![CDATA[<p>A new Muse &#x27;Interests&#x27; feature can pass summaries of a user&#x27;s interests to Meta&#x27;s other apps. It is on by default only for new Muse users who already have other Meta profiles, excludes sensitive categories, and will not be used to personalize ads before March 31.</p><p>Sources: <a href="https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy">Axios</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Google research team&#x27;s Gemini multi-agent system produces verified math proofs across six fields</title>
+<link>https://research.google/blog/mathematical-proof-discovery-with-gemini</link>
+<guid isPermaLink="false">31f53144efefb1cc</guid>
+<pubDate>Sun, 20 Dec 2026 11:41:24 +0000</pubDate>
+<description><![CDATA[<p>Google Research says a multi-agent system built on Gemini models produced proofs in six mathematical fields, each formally checked in Lean 4 or verified by experts.</p><p>Sources: <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini">Google Research</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>Anthropic to block LLM pretraining research requests starting with its next Opus model</title>
 <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>

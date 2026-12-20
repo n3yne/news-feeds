@@ -6145,6 +6145,149 @@
     "time",
     "unsure"
    ]
+  },
+  {
+   "id": "fc9b00440cc8c6ae",
+   "title": "US adds 47 entities, including Megaspeed's Indonesian unit, to export blacklist over AI chip diversion",
+   "description": "The Commerce Department added 47 entities across 12 destinations to its Entity List, mostly tied to advanced computing, with Megaspeed's Indonesian unit among them. The rule took effect Dec 18 and requires licenses for items subject to US export rules.",
+   "link": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "SCMP",
+     "url": "https://scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195"
+    }
+   ],
+   "published": "2026-12-20T11:41:24+00:00",
+   "added": "2026-12-20T11:41:24+00:00",
+   "tokens": [
+    "47",
+    "adds",
+    "ai",
+    "blacklist",
+    "chip",
+    "diversion",
+    "entities",
+    "export",
+    "including",
+    "indonesian",
+    "megaspeed",
+    "unit",
+    "us"
+   ]
+  },
+  {
+   "id": "82187c162dbd3381",
+   "title": "Lutnick says Commerce is drafting a rule to track AI chips and disable those diverted to China",
+   "description": "Commerce Secretary Howard Lutnick said a rule requiring chipmakers to build in location-verification software that can disable chips reaching China could arrive within about a month. The semiconductor industry has pushed back on the idea.",
+   "link": "https://www.freemalaysiatoday.com/category/business/2026/12/18/lutnick-says-chip-tracking-requirement-in-the-works",
+   "source_name": "Free Malaysia Today",
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/lutnick-proposes-rule-to-disable-ai-chips-smuggled-into-china/"
+    }
+   ],
+   "published": "2026-12-20T11:41:24+00:00",
+   "added": "2026-12-20T11:41:24+00:00",
+   "tokens": [
+    "ai",
+    "china",
+    "chips",
+    "commerce",
+    "disable",
+    "diverted",
+    "drafting",
+    "lutnick",
+    "rule",
+    "those",
+    "track"
+   ]
+  },
+  {
+   "id": "c9dbec7cff0e5b5d",
+   "title": "Court approves Character.AI bankruptcy sale, with a separate $20 million Disney license",
+   "description": "A Delaware bankruptcy court approved the sale of Character.AI's consumer platform to Smirks and Pangs Acquisition LLC. Accounts and data belonging to users under 18 will not transfer, and Disney's separate $20 million licensing deal was also approved.",
+   "link": "https://thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns"
+    },
+    {
+     "name": "Bloomberg Law",
+     "url": "https://news.bgov.com/litigation/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids"
+    }
+   ],
+   "published": "2026-12-20T11:41:24+00:00",
+   "added": "2026-12-20T11:41:24+00:00",
+   "tokens": [
+    "20",
+    "ai",
+    "approves",
+    "bankruptcy",
+    "character",
+    "court",
+    "disney",
+    "license",
+    "million",
+    "sale",
+    "separate"
+   ]
+  },
+  {
+   "id": "058fe8dc2f47a925",
+   "title": "Meta's Muse assistant can share users' interests and shopping preferences with Facebook and Instagram",
+   "description": "A new Muse 'Interests' feature can pass summaries of a user's interests to Meta's other apps. It is on by default only for new Muse users who already have other Meta profiles, excludes sensitive categories, and will not be used to personalize ads before March 31.",
+   "link": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+   "source_name": "Axios",
+   "sources": [],
+   "published": "2026-12-20T11:41:24+00:00",
+   "added": "2026-12-20T11:41:24+00:00",
+   "tokens": [
+    "assistant",
+    "can",
+    "facebook",
+    "instagram",
+    "interests",
+    "meta",
+    "muse",
+    "preferences",
+    "share",
+    "shopping",
+    "users"
+   ]
+  },
+  {
+   "id": "31f53144efefb1cc",
+   "title": "Google research team's Gemini multi-agent system produces verified math proofs across six fields",
+   "description": "Google Research says a multi-agent system built on Gemini models produced proofs in six mathematical fields, each formally checked in Lean 4 or verified by experts.",
+   "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+   "source_name": "Google Research",
+   "sources": [],
+   "published": "2026-12-20T11:41:24+00:00",
+   "added": "2026-12-20T11:41:24+00:00",
+   "tokens": [
+    "across",
+    "agent",
+    "fields",
+    "gemini",
+    "google",
+    "math",
+    "multi",
+    "produces",
+    "proofs",
+    "research",
+    "six",
+    "system",
+    "team",
+    "verified"
+   ]
   }
  ]
 }
