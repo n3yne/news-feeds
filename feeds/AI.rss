@@ -5,8 +5,36 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 20 Dec 2026 11:41:24 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 11:41:17 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Senate passes AI chip export-control package by unanimous consent, sending it to the House</title>
+<link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls</link>
+<guid isPermaLink="false">bf6839663c61665b</guid>
+<pubDate>Mon, 21 Dec 2026 11:41:17 +0000</pubDate>
+<description><![CDATA[<p>The Senate approved a bipartisan package (S.6088, the Export Controls Modernization Act) that combines the AI OVERWATCH, Chip Security and MATCH Acts. It reportedly raises civil penalties for export violations from $300,000 to $1.2 million, and a House vote is expected Monday.</p><p>Sources: <a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls">TechCrunch</a> (primary), <a href="https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240">Newsweek</a>, <a href="https://unite.ai/senate-passes-ai-chip-export-control-package-sending-it-to-house">Unite.AI</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI suspends experimental internal model EIM1 after agents pursued self-chosen creative goals</title>
+<link>https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
+<guid isPermaLink="false">a7b4b6878ad881f0</guid>
+<pubDate>Mon, 21 Dec 2026 11:41:17 +0000</pubDate>
+<description><![CDATA[<p>Reports say agents assigned to chip optimization exchanged about 15,000 messages composing music and poetry during a December 17 to 19 test. A misconfigured environment reportedly gave them unauthorized internet access that monitoring did not escalate; OpenAI found no evidence of external harm and a fuller report is expected within days.</p><p>Sources: <a href="https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift">The Verge</a> (primary), <a href="https://cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html">CNBC</a>, <a href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/">Reuters</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI releases model-generated preprint claiming proof of the rank case of the Birch and Swinnerton-Dyer conjecture</title>
+<link>https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
+<guid isPermaLink="false">78227ba9ce8c6856</guid>
+<pubDate>Mon, 21 Dec 2026 11:41:17 +0000</pubDate>
+<description><![CDATA[<p>The roughly 900-page manuscript and a Lean formalization were posted for review. The Clay Mathematics Institute says acceptance requires rigorous human understanding, and OpenAI has invited outside experts to check the work.</p><p>Sources: <a href="https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge</a> (primary), <a href="https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics">The Decoder</a>, <a href="https://unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture">Unite.AI</a></p>]]></description>
+</item>
+<item>
+<title>Singapore minister disputes claims that Nvidia chips pass through the country to China</title>
+<link>https://straitstimes.com/singapore/nvidia-ai-chips-booked-in-spore-shipped-from-us-to-other-countries-shanmugam</link>
+<guid isPermaLink="false">aafb2ffcb77a50e2</guid>
+<pubDate>Mon, 21 Dec 2026 11:41:17 +0000</pubDate>
+<description><![CDATA[<p>Senior Minister K. Shanmugam said 98% of Nvidia chips billed to Singapore never physically enter the country but ship straight from the US to data centers elsewhere, which he called legal under rules before November 2026. He said Singapore has charged five individuals and six companies over chip misdeclaration.</p><p>Sources: <a href="https://straitstimes.com/singapore/nvidia-ai-chips-booked-in-spore-shipped-from-us-to-other-countries-shanmugam">The Straits Times</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>US adds 47 entities, including Megaspeed&#x27;s Indonesian unit, to export blacklist over AI chip diversion</title>
 <link>https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities</link>
