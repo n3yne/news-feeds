@@ -5,8 +5,36 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 11:41:17 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 11:41:32 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>DeepMind interpretability lead Neel Nanda resigns to join METR, warning chain-of-thought monitoring may fail within a year</title>
+<link>https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr</link>
+<guid isPermaLink="false">28368d0c31ffc6c6</guid>
+<pubDate>Tue, 22 Dec 2026 11:41:32 +0000</pubDate>
+<description><![CDATA[<p>Neel Nanda, who led Google DeepMind&#x27;s interpretability team, is leaving for the AI-evaluation nonprofit METR in January. He estimates chain of thought could stop being a reliable safety signal in roughly 6 to 12 months, and reports say about two dozen senior safety staff have left major labs since June.</p><p>Sources: <a href="https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr">The Next Web</a> (primary), <a href="https://cryptobriefing.com/neel-nanda-leaves-google-joins-metr/">Crypto Briefing</a>, <a href="https://aiweekly.co/alerts/deepminds-nanda-resigns-for-metr-warns-of-ai-chernobyl">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>FAA whistleblower tells Congress the agency&#x27;s AI routing tool SMART endangers flights</title>
+<link>https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent</link>
+<guid isPermaLink="false">75a353b251d96f35</guid>
+<pubDate>Tue, 22 Dec 2026 11:41:32 +0000</pubDate>
+<description><![CDATA[<p>Traffic management specialist Michael Rejent says SMART, built by Air Space Intelligence under an $875 million FAA contract and live nationwide since Nov. 10, has caused confusion and overrides by controllers. The FAA and Transportation Secretary Sean Duffy defend the tool.</p><p>Sources: <a href="https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent">The Next Web</a> (primary), <a href="https://cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety">CBS News</a>, <a href="https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/">OPB/NPR</a></p>]]></description>
+</item>
+<item>
+<title>Japan&#x27;s Noetra releases 110B and 226B sovereign AI models for robotics three months early</title>
+<link>https://letsdatascience.com/news/noetra-releases-two-japanese-physical-ai-foundation-models-a-924be583</link>
+<guid isPermaLink="false">2e6dbcf9c7284208</guid>
+<pubDate>Tue, 22 Dec 2026 11:41:32 +0000</pubDate>
+<description><![CDATA[<p>The 44-company Noetra consortium released Noetra-110B and a 226B mixture-of-experts model, initially limited to Japanese organizations for noncommercial R&amp;D. Its claim of beating Qwen3 in eight areas is self-reported.</p><p>Sources: <a href="https://letsdatascience.com/news/noetra-releases-two-japanese-physical-ai-foundation-models-a-924be583">Let&#x27;s Data Science</a> (primary), <a href="https://aiweekly.co/alerts/noetra-ships-japans-110b-and-226b-sovereign-ai-models-early">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>Microsoft pulls post-quantum encryption target forward to end of 2027, citing AI-found attack risk</title>
+<link>https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking</link>
+<guid isPermaLink="false">eab81d388db0cdd6</guid>
+<pubDate>Tue, 22 Dec 2026 11:41:32 +0000</pubDate>
+<description><![CDATA[<p>Azure CTO Mark Russinovich says Microsoft fears AI could uncover a critical weakness in current encryption before quantum computers arrive, so it is moving its goal up from 2029 and adopting hybrid cryptography. Amazon aims to migrate its services by the end of March.</p><p>Sources: <a href="https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking">The Next Web</a> (primary), <a href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/">CyberScoop</a></p>]]></description>
+</item>
 <item>
 <title>Senate passes AI chip export-control package by unanimous consent, sending it to the House</title>
 <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls</link>

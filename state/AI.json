@@ -6409,6 +6409,135 @@
     "singapore",
     "through"
    ]
+  },
+  {
+   "id": "28368d0c31ffc6c6",
+   "title": "DeepMind interpretability lead Neel Nanda resigns to join METR, warning chain-of-thought monitoring may fail within a year",
+   "description": "Neel Nanda, who led Google DeepMind's interpretability team, is leaving for the AI-evaluation nonprofit METR in January. He estimates chain of thought could stop being a reliable safety signal in roughly 6 to 12 months, and reports say about two dozen senior safety staff have left major labs since June.",
+   "link": "https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/neel-nanda-leaves-google-joins-metr/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/deepminds-nanda-resigns-for-metr-warns-of-ai-chernobyl"
+    }
+   ],
+   "published": "2026-12-22T11:41:32+00:00",
+   "added": "2026-12-22T11:41:32+00:00",
+   "tokens": [
+    "chain",
+    "deepmind",
+    "fail",
+    "interpretability",
+    "join",
+    "lead",
+    "may",
+    "metr",
+    "monitoring",
+    "nanda",
+    "neel",
+    "resigns",
+    "thought",
+    "warning",
+    "within",
+    "year"
+   ]
+  },
+  {
+   "id": "75a353b251d96f35",
+   "title": "FAA whistleblower tells Congress the agency's AI routing tool SMART endangers flights",
+   "description": "Traffic management specialist Michael Rejent says SMART, built by Air Space Intelligence under an $875 million FAA contract and live nationwide since Nov. 10, has caused confusion and overrides by controllers. The FAA and Transportation Secretary Sean Duffy defend the tool.",
+   "link": "https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety"
+    },
+    {
+     "name": "OPB/NPR",
+     "url": "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/"
+    }
+   ],
+   "published": "2026-12-22T11:41:32+00:00",
+   "added": "2026-12-22T11:41:32+00:00",
+   "tokens": [
+    "agency",
+    "ai",
+    "congress",
+    "endangers",
+    "faa",
+    "flights",
+    "routing",
+    "smart",
+    "tells",
+    "tool",
+    "whistleblower"
+   ]
+  },
+  {
+   "id": "2e6dbcf9c7284208",
+   "title": "Japan's Noetra releases 110B and 226B sovereign AI models for robotics three months early",
+   "description": "The 44-company Noetra consortium released Noetra-110B and a 226B mixture-of-experts model, initially limited to Japanese organizations for noncommercial R&D. Its claim of beating Qwen3 in eight areas is self-reported.",
+   "link": "https://letsdatascience.com/news/noetra-releases-two-japanese-physical-ai-foundation-models-a-924be583",
+   "source_name": "Let's Data Science",
+   "sources": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/noetra-ships-japans-110b-and-226b-sovereign-ai-models-early"
+    }
+   ],
+   "published": "2026-12-22T11:41:32+00:00",
+   "added": "2026-12-22T11:41:32+00:00",
+   "tokens": [
+    "110b",
+    "226b",
+    "ai",
+    "early",
+    "japan",
+    "models",
+    "months",
+    "noetra",
+    "releases",
+    "robotics",
+    "sovereign",
+    "three"
+   ]
+  },
+  {
+   "id": "eab81d388db0cdd6",
+   "title": "Microsoft pulls post-quantum encryption target forward to end of 2027, citing AI-found attack risk",
+   "description": "Azure CTO Mark Russinovich says Microsoft fears AI could uncover a critical weakness in current encryption before quantum computers arrive, so it is moving its goal up from 2029 and adopting hybrid cryptography. Amazon aims to migrate its services by the end of March.",
+   "link": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+    }
+   ],
+   "published": "2026-12-22T11:41:32+00:00",
+   "added": "2026-12-22T11:41:32+00:00",
+   "tokens": [
+    "2027",
+    "ai",
+    "attack",
+    "citing",
+    "encryption",
+    "end",
+    "forward",
+    "found",
+    "microsoft",
+    "post",
+    "pulls",
+    "quantum",
+    "risk",
+    "target"
+   ]
   }
  ]
 }
