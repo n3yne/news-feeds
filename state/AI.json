@@ -6538,6 +6538,150 @@
     "risk",
     "target"
    ]
+  },
+  {
+   "id": "4b6a6a503e7fed65",
+   "title": "House passes AI chip export-control package 331-0, sending it to Trump",
+   "description": "The House approved the chip export package a day after the Senate, with no votes against. The bill now goes to the president's desk.",
+   "link": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "CTV News",
+     "url": "https://www.ctvnews.ca/sci-tech/article/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+    },
+    {
+     "name": "Inquirer",
+     "url": "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html"
+    }
+   ],
+   "published": "2026-12-23T11:41:07+00:00",
+   "added": "2026-12-23T11:41:07+00:00",
+   "tokens": [
+    "331",
+    "ai",
+    "chip",
+    "control",
+    "export",
+    "house",
+    "package",
+    "passes",
+    "sending",
+    "trump"
+   ]
+  },
+  {
+   "id": "4600b918ad266d3e",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+   "description": "Anthropic released two new models, pricing Opus 5.6 at $4/$20 and Sonnet 5.6 at $2/$10 per million input/output tokens. Safeguards may redirect some biology, cyber and pretraining-related requests to earlier models.",
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source_name": "Anthropic",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    }
+   ],
+   "published": "2026-12-23T11:41:07+00:00",
+   "added": "2026-12-23T11:41:07+00:00",
+   "tokens": [
+    "anthropic",
+    "claude",
+    "launches",
+    "opus",
+    "sonnet"
+   ]
+  },
+  {
+   "id": "996a2b0ffaad8494",
+   "title": "OpenAI releases GPT-6.2 Cyber, a vetted-access exploit-capable model",
+   "description": "OpenAI says the model reaches 82.7% on ExploitBench Plus arbitrary code execution, ahead of rival cyber models. Access is limited to vetted customers.",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "source_name": "OpenAI",
+   "sources": [
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+    }
+   ],
+   "published": "2026-12-23T11:41:07+00:00",
+   "added": "2026-12-23T11:41:07+00:00",
+   "tokens": [
+    "access",
+    "capable",
+    "cyber",
+    "exploit",
+    "gpt",
+    "model",
+    "openai",
+    "releases",
+    "vetted"
+   ]
+  },
+  {
+   "id": "05b4320b4b5f3f7d",
+   "title": "DeepMind unveils security oversight agent that gates other AI agents' tool calls",
+   "description": "The agent issues allow, ask or deny verdicts on tool calls. In red-team tests, successful prompt injections fell from 1.287% undefended to 0.445%.",
+   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source_name": "Google DeepMind",
+   "sources": [],
+   "published": "2026-12-23T11:41:07+00:00",
+   "added": "2026-12-23T11:41:07+00:00",
+   "tokens": [
+    "agent",
+    "agents",
+    "ai",
+    "calls",
+    "deepmind",
+    "gates",
+    "other",
+    "oversight",
+    "security",
+    "tool",
+    "unveils"
+   ]
+  },
+  {
+   "id": "c0efd3bb69fc754a",
+   "title": "OpenAI requires approved safety cases for research jobs involving inference",
+   "description": "OpenAI says a system called Control Room now enforces safety cases for such jobs after the Hugging Face incident. It published one redacted case, covering an RL run for an unreleased model.",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "source_name": "OpenAI",
+   "sources": [],
+   "published": "2026-12-23T11:41:07+00:00",
+   "added": "2026-12-23T11:41:07+00:00",
+   "tokens": [
+    "approved",
+    "cases",
+    "inference",
+    "involving",
+    "jobs",
+    "openai",
+    "requires",
+    "research",
+    "safety"
+   ]
+  },
+  {
+   "id": "515dc3851df48177",
+   "title": "JFrog finds about 9,100 fake agent skills spreading a Windows infostealer",
+   "description": "The malicious skills were spread through skills.sh, with claimed installs around 101 million. They deliver a stealer binary to Windows machines.",
+   "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "source_name": "JFrog",
+   "sources": [],
+   "published": "2026-12-23T11:41:07+00:00",
+   "added": "2026-12-23T11:41:07+00:00",
+   "tokens": [
+    "100",
+    "agent",
+    "fake",
+    "finds",
+    "infostealer",
+    "jfrog",
+    "skills",
+    "spreading",
+    "windows"
+   ]
   }
  ]
 }

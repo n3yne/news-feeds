@@ -5,8 +5,50 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 11:41:32 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:41:07 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>House passes AI chip export-control package 331-0, sending it to Trump</title>
+<link>https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump</link>
+<guid isPermaLink="false">4b6a6a503e7fed65</guid>
+<pubDate>Wed, 23 Dec 2026 11:41:07 +0000</pubDate>
+<description><![CDATA[<p>The House approved the chip export package a day after the Senate, with no votes against. The bill now goes to the president&#x27;s desk.</p><p>Sources: <a href="https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump">The Next Web</a> (primary), <a href="https://www.ctvnews.ca/sci-tech/article/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/">CTV News</a>, <a href="https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html">Inquirer</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic launches Claude Opus 5.6 and Sonnet 5.6</title>
+<link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="false">4600b918ad266d3e</guid>
+<pubDate>Wed, 23 Dec 2026 11:41:07 +0000</pubDate>
+<description><![CDATA[<p>Anthropic released two new models, pricing Opus 5.6 at $4/$20 and Sonnet 5.6 at $2/$10 per million input/output tokens. Safeguards may redirect some biology, cyber and pretraining-related requests to earlier models.</p><p>Sources: <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic</a> (primary), <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Simon Willison</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI releases GPT-6.2 Cyber, a vetted-access exploit-capable model</title>
+<link>https://openai.com/index/introducing-gpt-6-2-cyber/</link>
+<guid isPermaLink="false">996a2b0ffaad8494</guid>
+<pubDate>Wed, 23 Dec 2026 11:41:07 +0000</pubDate>
+<description><![CDATA[<p>OpenAI says the model reaches 82.7% on ExploitBench Plus arbitrary code execution, ahead of rival cyber models. Access is limited to vetted customers.</p><p>Sources: <a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI</a> (primary), <a href="https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047">The Register</a></p>]]></description>
+</item>
+<item>
+<title>DeepMind unveils security oversight agent that gates other AI agents&#x27; tool calls</title>
+<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+<guid isPermaLink="false">05b4320b4b5f3f7d</guid>
+<pubDate>Wed, 23 Dec 2026 11:41:07 +0000</pubDate>
+<description><![CDATA[<p>The agent issues allow, ask or deny verdicts on tool calls. In red-team tests, successful prompt injections fell from 1.287% undefended to 0.445%.</p><p>Sources: <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>OpenAI requires approved safety cases for research jobs involving inference</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="false">c0efd3bb69fc754a</guid>
+<pubDate>Wed, 23 Dec 2026 11:41:07 +0000</pubDate>
+<description><![CDATA[<p>OpenAI says a system called Control Room now enforces safety cases for such jobs after the Hugging Face incident. It published one redacted case, covering an RL run for an unreleased model.</p><p>Sources: <a href="https://openai.com/index/openai-safety-cases-update">OpenAI</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>JFrog finds about 9,100 fake agent skills spreading a Windows infostealer</title>
+<link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+<guid isPermaLink="false">515dc3851df48177</guid>
+<pubDate>Wed, 23 Dec 2026 11:41:07 +0000</pubDate>
+<description><![CDATA[<p>The malicious skills were spread through skills.sh, with claimed installs around 101 million. They deliver a stealer binary to Windows machines.</p><p>Sources: <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">JFrog</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>DeepMind interpretability lead Neel Nanda resigns to join METR, warning chain-of-thought monitoring may fail within a year</title>
 <link>https://thenextweb.com/news/neel-nanda-deepmind-resigns-ai-chernobyl-metr</link>
