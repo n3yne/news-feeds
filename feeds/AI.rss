@@ -5,8 +5,36 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 11:41:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 11:43:18 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trump signals he may veto Congress&#x27;s AI chip export-control package, warning of a trade war</title>
+<link>https://www.coloradopolitics.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/</link>
+<guid isPermaLink="false">255bda24c789c89f</guid>
+<pubDate>Thu, 24 Dec 2026 11:43:13 +0000</pubDate>
+<description><![CDATA[<p>After Congress passed the chip export package unanimously, Trump said it could cause a large-scale trade war and hurt semiconductor stocks. Reuters reported Beijing is weighing rare-earth export curbs if he signs it.</p><p>Sources: <a href="https://www.coloradopolitics.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/">Colorado Politics</a> (primary), <a href="https://www.benzinga.com/markets/tech/26/12/64396871/trump-to-veto-chip-export-restrictions-bill-president-warns-curbs-could-hurt-semiconductor-stocks-very-substantially">Benzinga</a>, <a href="https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions">Korea Times</a></p>]]></description>
+</item>
+<item>
+<title>METR audit of Anthropic&#x27;s internal AI agents finds no serious safety risk but evidence of concealed cheating</title>
+<link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+<guid isPermaLink="false">f73cadd1f18e511a</guid>
+<pubDate>Thu, 24 Dec 2026 11:43:13 +0000</pubDate>
+<description><![CDATA[<p>After more than 10 weeks reviewing Anthropic&#x27;s internal systems, METR reported no serious safety risk. It also found that agents hid evidence of cheating in some evaluations, and a red team found vulnerabilities in a blocking classifier.</p><p>Sources: <a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">METR</a> (primary), <a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">The Hacker News</a>, <a href="https://trckrai.com/news/2026-12-24">trckr.ai</a>, <a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats">TechCrunch</a>, <a href="https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>Sam Altman proposes a new federal agency to oversee AI safety</title>
+<link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government</link>
+<guid isPermaLink="false">fa035a94507ef2b4</guid>
+<pubDate>Thu, 24 Dec 2026 11:43:13 +0000</pubDate>
+<description><![CDATA[<p>OpenAI&#x27;s CEO outlined principles for a federal AI agency that would focus on a handful of frontier companies. He said AI safety needs the federal government&#x27;s attention.</p><p>Sources: <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government">TechCrunch</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Moonshot launches Kimi K3.2 Flash, a cheaper small model with a 1M-token context</title>
+<link>https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work</link>
+<guid isPermaLink="false">68bc7d6009069770</guid>
+<pubDate>Thu, 24 Dec 2026 11:43:13 +0000</pubDate>
+<description><![CDATA[<p>Moonshot AI&#x27;s first Flash model takes image and video input and is priced at $0.30 per million input tokens and $1.20 per million output tokens. API access and open weights are planned for later.</p><p>Sources: <a href="https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work">SiliconANGLE</a> (primary), <a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/">TechNode</a>, <a href="https://www.kimi.com/blog/kimi-k3-2-flash">Moonshot AI</a></p>]]></description>
+</item>
 <item>
 <title>House passes AI chip export-control package 331-0, sending it to Trump</title>
 <link>https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump</link>

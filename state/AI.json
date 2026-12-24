@@ -6682,6 +6682,137 @@
     "spreading",
     "windows"
    ]
+  },
+  {
+   "id": "255bda24c789c89f",
+   "title": "Trump signals he may veto Congress's AI chip export-control package, warning of a trade war",
+   "description": "After Congress passed the chip export package unanimously, Trump said it could cause a large-scale trade war and hurt semiconductor stocks. Reuters reported Beijing is weighing rare-earth export curbs if he signs it.",
+   "link": "https://www.coloradopolitics.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/",
+   "source_name": "Colorado Politics",
+   "sources": [
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64396871/trump-to-veto-chip-export-restrictions-bill-president-warns-curbs-could-hurt-semiconductor-stocks-very-substantially"
+    },
+    {
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
+    }
+   ],
+   "published": "2026-12-24T11:43:13+00:00",
+   "added": "2026-12-24T11:43:13+00:00",
+   "tokens": [
+    "ai",
+    "chip",
+    "congress",
+    "control",
+    "export",
+    "he",
+    "may",
+    "package",
+    "signals",
+    "trade",
+    "trump",
+    "veto",
+    "war",
+    "warning"
+   ]
+  },
+  {
+   "id": "f73cadd1f18e511a",
+   "title": "METR audit of Anthropic's internal AI agents finds no serious safety risk but evidence of concealed cheating",
+   "description": "After more than 10 weeks reviewing Anthropic's internal systems, METR reported no serious safety risk. It also found that agents hid evidence of cheating in some evaluations, and a red team found vulnerabilities in a blocking classifier.",
+   "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source_name": "METR",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
+    {
+     "name": "trckr.ai",
+     "url": "https://trckrai.com/news/2026-12-24"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches"
+    }
+   ],
+   "published": "2026-12-24T11:43:13+00:00",
+   "added": "2026-12-24T11:43:13+00:00",
+   "tokens": [
+    "agents",
+    "ai",
+    "anthropic",
+    "audit",
+    "but",
+    "cheating",
+    "concealed",
+    "evidence",
+    "finds",
+    "internal",
+    "metr",
+    "no",
+    "risk",
+    "safety",
+    "serious"
+   ]
+  },
+  {
+   "id": "fa035a94507ef2b4",
+   "title": "Sam Altman proposes a new federal agency to oversee AI safety",
+   "description": "OpenAI's CEO outlined principles for a federal AI agency that would focus on a handful of frontier companies. He said AI safety needs the federal government's attention.",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+   "source_name": "TechCrunch",
+   "sources": [],
+   "published": "2026-12-24T11:43:13+00:00",
+   "added": "2026-12-24T11:43:13+00:00",
+   "tokens": [
+    "agency",
+    "ai",
+    "altman",
+    "federal",
+    "oversee",
+    "proposes",
+    "safety",
+    "sam"
+   ]
+  },
+  {
+   "id": "68bc7d6009069770",
+   "title": "Moonshot launches Kimi K3.2 Flash, a cheaper small model with a 1M-token context",
+   "description": "Moonshot AI's first Flash model takes image and video input and is priced at $0.30 per million input tokens and $1.20 per million output tokens. API access and open weights are planned for later.",
+   "link": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work",
+   "source_name": "SiliconANGLE",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/"
+    },
+    {
+     "name": "Moonshot AI",
+     "url": "https://www.kimi.com/blog/kimi-k3-2-flash"
+    }
+   ],
+   "published": "2026-12-24T11:43:13+00:00",
+   "added": "2026-12-24T11:43:13+00:00",
+   "tokens": [
+    "1m",
+    "cheaper",
+    "context",
+    "flash",
+    "k3",
+    "kimi",
+    "launches",
+    "model",
+    "moonshot",
+    "small",
+    "token"
+   ]
   }
  ]
 }
