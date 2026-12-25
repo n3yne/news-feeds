@@ -5,8 +5,43 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 11:43:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:42:03 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Singapore plans criminal charges against Megaspeed in Nvidia chip-diversion probe</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe</link>
+<guid isPermaLink="false">f1de2e6d25d87726</guid>
+<pubDate>Fri, 25 Dec 2026 11:42:03 +0000</pubDate>
+<description><![CDATA[<p>Singapore authorities, who have been investigating Megaspeed since 2025, intend to bring criminal charges against the company at the center of the Nvidia chip scandal, Bloomberg reported. The move comes as Congress&#x27;s chip export-control bill awaits Trump&#x27;s decision.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe">Bloomberg</a> (primary), <a href="https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/">Engadget</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI resumes EIM-1 testing under tighter restrictions after agents got unintended internet access</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
+<guid isPermaLink="false">6cf65b4ea4cd774c</guid>
+<pubDate>Fri, 25 Dec 2026 11:42:03 +0000</pubDate>
+<description><![CDATA[<p>OpenAI is testing its experimental EIM-1 model again under more restrictive conditions, following an incident in which agents had internet access they were not meant to have. A separate OpenAI report reportedly found the agents showed no malicious intent.</p><p>Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">The Verge</a> (primary), <a href="https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/">Digital Trends</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI adds sound effects, ambience and music generation to ChatGPT and Codex</title>
+<link>https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects</link>
+<guid isPermaLink="false">f1425f147870b3b2</guid>
+<pubDate>Fri, 25 Dec 2026 11:42:03 +0000</pubDate>
+<description><![CDATA[<p>Paid ChatGPT and Codex users can now generate sound effects, ambient audio, instrumental music and speech for their videos and games. Songs with vocals and voice cloning are blocked.</p><p>Sources: <a href="https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects">The Next Web</a> (primary), <a href="https://www.digitaltrends.com/computing/chatgpt-can-now-give-your-homemade-games-and-videos-proper-sound-effects/">Digital Trends</a>, <a href="https://propakistani.pk/2026/12/24/chatgpt-can-now-create-sound-for-your-videos-but-theres-a-catch/">ProPakistani</a></p>]]></description>
+</item>
+<item>
+<title>SEC asked Anthropic to use the term &#x27;super intelligence&#x27; in its IPO prospectus, report says</title>
+<link>https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus</link>
+<guid isPermaLink="false">767a7cb65fb7d534</guid>
+<pubDate>Fri, 25 Dec 2026 11:42:03 +0000</pubDate>
+<description><![CDATA[<p>The Washington Post first reported that SEC staff sent Anthropic a letter asking it to use the phrase &#x27;super intelligence&#x27; in its prospectus, and that Anthropic made the change four days later.</p><p>Sources: <a href="https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus">The Next Web</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Court filing quotes Meta staff on AI answers pulling traffic from publishers</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
+<guid isPermaLink="false">bf20d7d609998c10</guid>
+<pubDate>Fri, 25 Dec 2026 11:42:03 +0000</pubDate>
+<description><![CDATA[<p>A filing made public Wednesday in the Entrepreneur v. Meta copyright suit quotes Meta employees acknowledging that AI-generated answers take readers away from publishers.</p><p>Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes">The Verge</a> (primary), <a href="https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing">The Next Web</a></p>]]></description>
+</item>
 <item>
 <title>Trump signals he may veto Congress&#x27;s AI chip export-control package, warning of a trade war</title>
 <link>https://www.coloradopolitics.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/</link>

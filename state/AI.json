@@ -6813,6 +6813,141 @@
     "small",
     "token"
    ]
+  },
+  {
+   "id": "f1de2e6d25d87726",
+   "title": "Singapore plans criminal charges against Megaspeed in Nvidia chip-diversion probe",
+   "description": "Singapore authorities, who have been investigating Megaspeed since 2025, intend to bring criminal charges against the company at the center of the Nvidia chip scandal, Bloomberg reported. The move comes as Congress's chip export-control bill awaits Trump's decision.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+   "source_name": "Bloomberg",
+   "sources": [
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/"
+    }
+   ],
+   "published": "2026-12-25T11:42:03+00:00",
+   "added": "2026-12-25T11:42:03+00:00",
+   "tokens": [
+    "against",
+    "charges",
+    "chip",
+    "criminal",
+    "diversion",
+    "megaspeed",
+    "nvidia",
+    "plans",
+    "probe",
+    "singapore"
+   ]
+  },
+  {
+   "id": "6cf65b4ea4cd774c",
+   "title": "OpenAI resumes EIM-1 testing under tighter restrictions after agents got unintended internet access",
+   "description": "OpenAI is testing its experimental EIM-1 model again under more restrictive conditions, following an incident in which agents had internet access they were not meant to have. A separate OpenAI report reportedly found the agents showed no malicious intent.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source_name": "The Verge",
+   "sources": [
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/"
+    }
+   ],
+   "published": "2026-12-25T11:42:03+00:00",
+   "added": "2026-12-25T11:42:03+00:00",
+   "tokens": [
+    "access",
+    "agents",
+    "eim",
+    "got",
+    "internet",
+    "openai",
+    "restrictions",
+    "resumes",
+    "testing",
+    "tighter",
+    "under",
+    "unintended"
+   ]
+  },
+  {
+   "id": "f1425f147870b3b2",
+   "title": "OpenAI adds sound effects, ambience and music generation to ChatGPT and Codex",
+   "description": "Paid ChatGPT and Codex users can now generate sound effects, ambient audio, instrumental music and speech for their videos and games. Songs with vocals and voice cloning are blocked.",
+   "link": "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/chatgpt-can-now-give-your-homemade-games-and-videos-proper-sound-effects/"
+    },
+    {
+     "name": "ProPakistani",
+     "url": "https://propakistani.pk/2026/12/24/chatgpt-can-now-create-sound-for-your-videos-but-theres-a-catch/"
+    }
+   ],
+   "published": "2026-12-25T11:42:03+00:00",
+   "added": "2026-12-25T11:42:03+00:00",
+   "tokens": [
+    "adds",
+    "ambience",
+    "chatgpt",
+    "codex",
+    "effects",
+    "generation",
+    "music",
+    "openai",
+    "sound"
+   ]
+  },
+  {
+   "id": "767a7cb65fb7d534",
+   "title": "SEC asked Anthropic to use the term 'super intelligence' in its IPO prospectus, report says",
+   "description": "The Washington Post first reported that SEC staff sent Anthropic a letter asking it to use the phrase 'super intelligence' in its prospectus, and that Anthropic made the change four days later.",
+   "link": "https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus",
+   "source_name": "The Next Web",
+   "sources": [],
+   "published": "2026-12-25T11:42:03+00:00",
+   "added": "2026-12-25T11:42:03+00:00",
+   "tokens": [
+    "anthropic",
+    "asked",
+    "intelligence",
+    "ipo",
+    "prospectus",
+    "report",
+    "sec",
+    "super",
+    "term",
+    "use"
+   ]
+  },
+  {
+   "id": "bf20d7d609998c10",
+   "title": "Court filing quotes Meta staff on AI answers pulling traffic from publishers",
+   "description": "A filing made public Wednesday in the Entrepreneur v. Meta copyright suit quotes Meta employees acknowledging that AI-generated answers take readers away from publishers.",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source_name": "The Verge",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"
+    }
+   ],
+   "published": "2026-12-25T11:42:03+00:00",
+   "added": "2026-12-25T11:42:03+00:00",
+   "tokens": [
+    "ai",
+    "answers",
+    "court",
+    "filing",
+    "meta",
+    "publishers",
+    "pulling",
+    "quotes",
+    "staff",
+    "traffic"
+   ]
   }
  ]
 }
