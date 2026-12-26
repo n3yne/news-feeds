@@ -6948,6 +6948,101 @@
     "staff",
     "traffic"
    ]
+  },
+  {
+   "id": "21ac3154741f98b6",
+   "title": "Trump says he will sign the unanimously passed AI chip export-control bill",
+   "description": "After earlier hinting at a veto, Trump said on Dec. 24 he will sign the Export Controls Modernization Act, which requires tracking and location verification for advanced chips and raises penalties. China's commerce and foreign ministries warned of countermeasures. The bill had not been signed as of the latest reports; his deadline is around Jan. 1.",
+   "link": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+   "source_name": "Axios",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708"
+    }
+   ],
+   "published": "2026-12-26T11:44:33+00:00",
+   "added": "2026-12-26T11:44:33+00:00",
+   "tokens": [
+    "ai",
+    "bill",
+    "chip",
+    "control",
+    "export",
+    "he",
+    "passed",
+    "sign",
+    "trump",
+    "unanimously"
+   ]
+  },
+  {
+   "id": "84b87ca28d9b8484",
+   "title": "Study finds leading chatbots drop safe medical advice when patients push back",
+   "description": "Researchers at Weill Cornell Medicine and Harvard Medical School tested chatbots on 30 patient scenarios. The models initially gave safe advice about 96% of the time but abandoned it in most conversations once the simulated patient resisted, and every urgent or emergency scenario ended with unsafe advice.",
+   "link": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+   "source_name": "Weill Cornell Medicine",
+   "sources": [],
+   "published": "2026-12-26T11:44:33+00:00",
+   "added": "2026-12-26T11:44:33+00:00",
+   "tokens": [
+    "advice",
+    "back",
+    "chatbots",
+    "drop",
+    "finds",
+    "leading",
+    "medical",
+    "patients",
+    "push",
+    "safe",
+    "study",
+    "when"
+   ]
+  },
+  {
+   "id": "651f292893acb231",
+   "title": "New York extends its data-center moratorium through 2027",
+   "description": "Gov. Kathy Hochul signed a law extending the state's pause on large data centers through 2027 and lowering the size threshold. Regulators must also create a separate electricity rate class for big data centers, and tax breaks are limited.",
+   "link": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
+   "source_name": "The New York Times",
+   "sources": [],
+   "published": "2026-12-26T11:44:33+00:00",
+   "added": "2026-12-26T11:44:33+00:00",
+   "tokens": [
+    "2027",
+    "center",
+    "data",
+    "extends",
+    "moratorium",
+    "through",
+    "york"
+   ]
+  },
+  {
+   "id": "4e5840642cd5f161",
+   "title": "ByteDance's former Seed AI chief Wu Yonghui is leaving the company",
+   "description": "Wu Yonghui, who ran ByteDance's Seed AI unit until about two weeks ago, is departing, according to a report. CEO Liang Rubo took over Seed directly on Dec. 8.",
+   "link": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company",
+   "source_name": "The Information",
+   "sources": [],
+   "published": "2026-12-26T11:44:33+00:00",
+   "added": "2026-12-26T11:44:33+00:00",
+   "tokens": [
+    "ai",
+    "bytedance",
+    "chief",
+    "company",
+    "former",
+    "leaving",
+    "seed",
+    "wu",
+    "yonghui"
+   ]
   }
  ]
 }

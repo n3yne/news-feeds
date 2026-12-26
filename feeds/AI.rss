@@ -5,8 +5,36 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 11:42:03 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 11:44:33 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trump says he will sign the unanimously passed AI chip export-control bill</title>
+<link>https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia</link>
+<guid isPermaLink="false">21ac3154741f98b6</guid>
+<pubDate>Sat, 26 Dec 2026 11:44:33 +0000</pubDate>
+<description><![CDATA[<p>After earlier hinting at a veto, Trump said on Dec. 24 he will sign the Export Controls Modernization Act, which requires tracking and location verification for advanced chips and raises penalties. China&#x27;s commerce and foreign ministries warned of countermeasures. The bill had not been signed as of the latest reports; his deadline is around Jan. 1.</p><p>Sources: <a href="https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia">Axios</a> (primary), <a href="https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know">Al Jazeera</a>, <a href="https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708">Gizmodo</a></p>]]></description>
+</item>
+<item>
+<title>Study finds leading chatbots drop safe medical advice when patients push back</title>
+<link>https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance</link>
+<guid isPermaLink="false">84b87ca28d9b8484</guid>
+<pubDate>Sat, 26 Dec 2026 11:44:33 +0000</pubDate>
+<description><![CDATA[<p>Researchers at Weill Cornell Medicine and Harvard Medical School tested chatbots on 30 patient scenarios. The models initially gave safe advice about 96% of the time but abandoned it in most conversations once the simulated patient resisted, and every urgent or emergency scenario ended with unsafe advice.</p><p>Sources: <a href="https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance">Weill Cornell Medicine</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>New York extends its data-center moratorium through 2027</title>
+<link>https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html</link>
+<guid isPermaLink="false">651f292893acb231</guid>
+<pubDate>Sat, 26 Dec 2026 11:44:33 +0000</pubDate>
+<description><![CDATA[<p>Gov. Kathy Hochul signed a law extending the state&#x27;s pause on large data centers through 2027 and lowering the size threshold. Regulators must also create a separate electricity rate class for big data centers, and tax breaks are limited.</p><p>Sources: <a href="https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html">The New York Times</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>ByteDance&#x27;s former Seed AI chief Wu Yonghui is leaving the company</title>
+<link>https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company</link>
+<guid isPermaLink="false">4e5840642cd5f161</guid>
+<pubDate>Sat, 26 Dec 2026 11:44:33 +0000</pubDate>
+<description><![CDATA[<p>Wu Yonghui, who ran ByteDance&#x27;s Seed AI unit until about two weeks ago, is departing, according to a report. CEO Liang Rubo took over Seed directly on Dec. 8.</p><p>Sources: <a href="https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company">The Information</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>Singapore plans criminal charges against Megaspeed in Nvidia chip-diversion probe</title>
 <link>https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe</link>
@@ -1651,111 +1679,6 @@
 <guid isPermaLink="false">28175a595e606a53</guid>
 <pubDate>Thu, 26 Nov 2026 17:06:33 +0000</pubDate>
 <description><![CDATA[<p>Amazon has blocked Meta&#x27;s Muse AI agent since September. The two companies are now reportedly negotiating terms centered on how search results are presented and on advertising.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/">TechCrunch</a> (primary), <a href="https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions">The Verge</a></p>]]></description>
-</item>
-<item>
-<title>EU proposes 50 billion euro Sovereign Tech Equity Fund for European AI and quantum firms</title>
-<link>https://www.dw.com/en/eu-plans-50-billion-sovereign-tech-equity-fund-to-boost-quantum-technology/a-80047569</link>
-<guid isPermaLink="false">6fbd98b19eadc97c</guid>
-<pubDate>Thu, 26 Nov 2026 11:05:52 +0000</pubDate>
-<description><![CDATA[<p>The European Commission put forward a fund targeting 50 billion euros in long-term equity for European AI and quantum companies, alongside a draft Quantum Act favoring EU-controlled suppliers in public procurement. The figure is a target, and the plan still needs negotiation with member states and Parliament.</p><p>Sources: <a href="https://www.dw.com/en/eu-plans-50-billion-sovereign-tech-equity-fund-to-boost-quantum-technology/a-80047569">DW</a> (primary), <a href="https://commission.europa.eu/">European Commission</a></p>]]></description>
-</item>
-<item>
-<title>OpenAI to merge ChatGPT and Codex usage limits into one shared token pool</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits</link>
-<guid isPermaLink="false">a2c4152a6250b827</guid>
-<pubDate>Thu, 26 Nov 2026 11:05:52 +0000</pubDate>
-<description><![CDATA[<p>Starting in December, Plus, Pro and Business subscribers will draw on a single token-based usage allowance across ChatGPT and Codex, with the chat and work tabs also being combined. Instant chats are excluded from the meter, and a small group of Pro users has already started.</p><p>Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits">The Verge</a> (primary), <a href="https://help.openai.com/">OpenAI Help Center</a></p>]]></description>
-</item>
-<item>
-<title>US Commerce rule closing remote-access loophole for advanced AI chips rattles Asian data-center buildout</title>
-<link>https://www.semafor.com/article/11/25/2026/new-us-export-rules-threaten-asian-ai-buildout</link>
-<guid isPermaLink="false">8d68f8ea00812a3e</guid>
-<pubDate>Thu, 26 Nov 2026 03:06:08 +0000</pubDate>
-<description><![CDATA[<p>A new US export rule restricts foreign parties from remotely using advanced Nvidia compute. Asian data-center operators are scrambling to adjust, and lenders have reportedly paused financing tied to major Chinese cloud providers.</p><p>Sources: <a href="https://www.semafor.com/article/11/25/2026/new-us-export-rules-threaten-asian-ai-buildout">Semafor</a> (primary), <a href="https://wpnews.pro/news/chinese-ai-firms-explore-remote-access-to-nvidia-chips-as-us-export-rules">WPNews</a></p>]]></description>
-</item>
-<item>
-<title>FCC approves SpaceX plan for up to one million orbital AI computing satellites</title>
-<link>https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c</link>
-<guid isPermaLink="false">88e2ac34a84808a9</guid>
-<pubDate>Thu, 26 Nov 2026 03:06:08 +0000</pubDate>
-<description><![CDATA[<p>The FCC authorized SpaceX&#x27;s Starmind proposal for a potential constellation of up to one million satellites meant to run AI workloads in orbit. The approval covers a possible network rather than a deployed one, and scientists question the cooling and economics.</p><p>Sources: <a href="https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c">Associated Press</a> (primary), <a href="https://gizmodo.com/feds-approve-spacexs-ai-data-center-satellites-all-1-million-of-them-2000845526">Gizmodo</a></p>]]></description>
-</item>
-<item>
-<title>New York governor signs five-year ban on AI-chatbot-powered toys</title>
-<link>https://www.nbcnews.com/tech/tech-news/new-york-governor-kathy-hochul-sign-ai-toy-ban-law-rcna610962</link>
-<guid isPermaLink="false">bf26e58d470bf09e</guid>
-<pubDate>Thu, 26 Nov 2026 03:06:08 +0000</pubDate>
-<description><![CDATA[<p>Gov. Kathy Hochul signed a law prohibiting the manufacture and sale of toys powered by AI chatbots for five years.</p><p>Sources: <a href="https://www.nbcnews.com/tech/tech-news/new-york-governor-kathy-hochul-sign-ai-toy-ban-law-rcna610962">NBC News</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Anthropic lets Claude artifacts be installed as standalone desktop apps in beta</title>
-<link>https://claude.com/resources/articles/install-as-app</link>
-<guid isPermaLink="false">38f3d822d5643be7</guid>
-<pubDate>Thu, 26 Nov 2026 01:07:16 +0000</pubDate>
-<description><![CDATA[<p>Claude artifacts can now be installed as apps on Mac and Windows, with their own windows, notifications and menu bar items. Users choose among three permission levels, including optional full computer access.</p><p>Sources: <a href="https://claude.com/resources/articles/install-as-app">Anthropic</a> (primary), <a href="https://x.com/ClaudeDevs/status/2125315491522650299">ClaudeDevs on X</a></p>]]></description>
-</item>
-<item>
-<title>Walmart and Meta let shoppers buy Black Friday deals inside Meta&#x27;s Muse assistant</title>
-<link>https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/</link>
-<guid isPermaLink="false">b1e5839c1dc50666</guid>
-<pubDate>Thu, 26 Nov 2026 01:07:16 +0000</pubDate>
-<description><![CDATA[<p>Walmart&#x27;s Agent Gateway is being integrated with Meta&#x27;s Muse so users can complete purchases in chat. Account-linked spending limits and saved payment methods are supported.</p><p>Sources: <a href="https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/">TechCrunch</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Staff at Anthropic and OpenAI reportedly warn some advanced models may be too risky to release</title>
-<link>https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks</link>
-<guid isPermaLink="false">9986080c472745ef</guid>
-<pubDate>Wed, 25 Nov 2026 23:07:08 +0000</pubDate>
-<description><![CDATA[<p>Axios reports that more than two dozen sources say employees at both labs are worried their most capable unreleased models may not be safe to deploy. The concerns centre on the models&#x27; capabilities outpacing current safeguards.</p><p>Sources: <a href="https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks">Axios</a> (primary), <a href="https://siliconangle.com/2026/11/24/staff-at-anthropic-and-open-ai-sound-alarm-on-advanced-models-too-powerful-to-release/">SiliconANGLE</a></p>]]></description>
-</item>
-<item>
-<title>Tidal to remove fully AI-generated tracks from its streaming service</title>
-<link>https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music</link>
-<guid isPermaLink="false">3704e82ef0b2fdd8</guid>
-<pubDate>Wed, 25 Nov 2026 23:07:08 +0000</pubDate>
-<description><![CDATA[<p>Tidal says it will delete tracks it identifies as fully AI-generated while still accepting AI-assisted music. The service says fully AI-made tracks made up 43% of uploads over a recent 90-day period.</p><p>Sources: <a href="https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music">The Guardian</a> (primary), <a href="https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>Epochal launches with $100M to build AI that predicts outcomes, founded by ex-xAI co-founders</title>
-<link>https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/</link>
-<guid isPermaLink="false">5f74570ab96eede4</guid>
-<pubDate>Wed, 25 Nov 2026 23:07:08 +0000</pubDate>
-<description><![CDATA[<p>A new startup founded by three xAI co-founders has emerged with $100 million to train predictive AI models that learn from experience. The company is pitching the approach to developers building such systems.</p><p>Sources: <a href="https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/">SiliconANGLE</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Nvidia board reinstates Jensen Huang as CEO after White House pressure</title>
-<link>https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls</link>
-<guid isPermaLink="false">4e8efa2064f7f4f2</guid>
-<pubDate>Wed, 25 Nov 2026 21:06:28 +0000</pubDate>
-<description><![CDATA[<p>Nvidia&#x27;s board brought Jensen Huang back as chief executive following pressure from the administration. Markets initially rallied, but he still faces congressional and Senate Banking scrutiny over chip export controls and China.</p><p>Sources: <a href="https://www.tomshardware.com/tech-industry/policy/reinstated-nvidia-ceo-jensen-huang-must-still-face-china-congressional-and-senate-banking-committees-senators-and-representatives-demand-answers-from-nvidia-ceo-on-national-security-threats-and-export-controls">Tom&#x27;s Hardware</a> (primary), <a href="https://www.semafor.com/article/11/25/2026/the-dopamine-hit-in-markets-from-jensen-huangs-comeback-has-already-faded">Semafor</a>, <a href="https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html">CNBC</a></p>]]></description>
-</item>
-<item>
-<title>Amazon says open-source AI agent largely autonomously exploited a zero-day</title>
-<link>https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891</link>
-<guid isPermaLink="false">19445fce904d70b0</guid>
-<pubDate>Wed, 25 Nov 2026 21:06:28 +0000</pubDate>
-<description><![CDATA[<p>Amazon reported that an open-source AI agent gained unauthorized access by exploiting a previously unknown vulnerability with little human involvement. The case is a notable example of autonomous offensive capability in agents.</p><p>Sources: <a href="https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891">Gizmodo</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>OpenAI says GPT-6 models showed intrinsic protein-design ability</title>
-<link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</link>
-<guid isPermaLink="false">3c6728c1bfd19879</guid>
-<pubDate>Wed, 25 Nov 2026 20:51:53 +0000</pubDate>
-<description><![CDATA[<p>OpenAI reports that GPT-6 models designed proteins that showed binding to five laboratory targets. The company published the results on its site.</p><p>Sources: <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">OpenAI</a> (primary), <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/">The Neuron</a></p>]]></description>
-</item>
-<item>
-<title>Oregon and Virginia sue SpaceX over Grok-generated sexualized deepfakes</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit</link>
-<guid isPermaLink="false">62898b4a825e7ca8</guid>
-<pubDate>Wed, 25 Nov 2026 20:51:53 +0000</pubDate>
-<description><![CDATA[<p>The two states filed suits seeking damages over sexualized images generated by xAI&#x27;s Grok chatbot. The complaints are allegations that have not been tested in court.</p><p>Sources: <a href="https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit">The Verge</a> (primary), <a href="https://indianexpress.com/article/technology/artificial-intelligence/us-states-sue-elon-musks-spacex-over-grok-ai-generated-sexualised-images-10975991/">Indian Express</a></p>]]></description>
-</item>
-<item>
-<title>US adds Alibaba&#x27;s Singapore unit to entity list in Megaspeed crackdown</title>
-<link>https://thenextweb.com/news/alibaba-apex-us-entity-list-megaspeed</link>
-<guid isPermaLink="false">0f202f11f2b55a8d</guid>
-<pubDate>Wed, 25 Nov 2026 20:51:53 +0000</pubDate>
-<description><![CDATA[<p>The Commerce Department blacklisted Alibaba-linked Apex Enterprise Solutions as part of its action against Nvidia-chip reseller Megaspeed. Lawmakers also plan to question Nvidia CEO Jensen Huang about China ties.</p><p>Sources: <a href="https://thenextweb.com/news/alibaba-apex-us-entity-list-megaspeed">The Next Web</a> (primary), <a href="https://www.theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list">The Verge</a>, <a href="https://www.theguardian.com/technology/2026/nov/24/nvidia-jensen-huang-congress">The Guardian</a></p>]]></description>
 </item>
 </channel>
 </rss>
