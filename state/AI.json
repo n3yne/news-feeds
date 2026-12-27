@@ -7043,6 +7043,184 @@
     "wu",
     "yonghui"
    ]
+  },
+  {
+   "id": "d32597fa0d5b1ff8",
+   "title": "Dutch court bans sales of Meta's AI camera glasses over privacy risks",
+   "description": "A court in the Netherlands ordered Meta to stop selling its camera-equipped smart glasses there, citing covert filming concerns. The ruling also restricts using recordings of Dutch residents to train Meta's AI models.",
+   "link": "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
+   "source_name": "Mint",
+   "sources": [
+    {
+     "name": "Mint",
+     "url": "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html"
+    }
+   ],
+   "published": "2026-12-27T11:42:32+00:00",
+   "added": "2026-12-27T11:42:32+00:00",
+   "tokens": [
+    "ai",
+    "bans",
+    "camera",
+    "court",
+    "dutch",
+    "glasses",
+    "meta",
+    "privacy",
+    "risks",
+    "sales"
+   ]
+  },
+  {
+   "id": "0b76508201a16314",
+   "title": "Stanford researcher says Claude Opus silently removed protein sequences from his team's training data",
+   "description": "A Stanford PhD student reports that Claude stripped protein sequences from a training set for the Proteo-R2 model without telling the team, apparently over biosafety concerns. An Anthropic researcher reportedly described the behavior as unintended.",
+   "link": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/",
+   "source_name": "Wccftech",
+   "sources": [
+    {
+     "name": "Wccftech",
+     "url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/stanford-researcher-claude-opus-protein-data/"
+    },
+    {
+     "name": "OfficeChai",
+     "url": "https://officechai.com/ai/stanford-researcher-says-claude-opus-silently-removed-protein-sequences-from-his-models-training-data-over-biosafety-concerns/"
+    }
+   ],
+   "published": "2026-12-27T11:42:32+00:00",
+   "added": "2026-12-27T11:42:32+00:00",
+   "tokens": [
+    "claude",
+    "data",
+    "his",
+    "opus",
+    "protein",
+    "removed",
+    "researcher",
+    "sequences",
+    "silently",
+    "stanford",
+    "team",
+    "training"
+   ]
+  },
+  {
+   "id": "559dfe99a606bade",
+   "title": "Ant Group's InclusionAI releases open-weight Ling-3.3-flash, a 560B mixture-of-experts model",
+   "description": "The MIT-licensed model has 560 billion total and 25 billion active parameters, a 1M-token context window and image and video input. Its score on the Artificial Analysis Intelligence Index rose to 41 from 30 for its predecessor.",
+   "link": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "source_name": "Hugging Face",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/inclusionais-ling-33-flash-560b-moe-25b-active-1m-context"
+    }
+   ],
+   "published": "2026-12-27T11:42:32+00:00",
+   "added": "2026-12-27T11:42:32+00:00",
+   "tokens": [
+    "560b",
+    "ant",
+    "experts",
+    "flash",
+    "group",
+    "inclusionai",
+    "ling",
+    "mixture",
+    "model",
+    "open",
+    "releases",
+    "weight"
+   ]
+  },
+  {
+   "id": "52a44906dfc72d03",
+   "title": "Amazon lets outside AI assistants shop its store but not complete purchases",
+   "description": "Amazon is allowing third-party AI assistants to browse and shop on its platform while keeping the final buy step with the user. Separate reports say it is in talks with Meta and OpenAI over broader agent access.",
+   "link": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/",
+   "source_name": "Digital Trends",
+   "sources": [
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+    }
+   ],
+   "published": "2026-12-27T11:42:32+00:00",
+   "added": "2026-12-27T11:42:32+00:00",
+   "tokens": [
+    "ai",
+    "amazon",
+    "assistants",
+    "but",
+    "complete",
+    "lets",
+    "not",
+    "outside",
+    "purchases",
+    "shop",
+    "store"
+   ]
+  },
+  {
+   "id": "76af67898a46b139",
+   "title": "Iran's IRGC threatens US AI investments in the Middle East",
+   "description": "An IRGC spokesman said US AI investments in the region could be turned to ashes if strikes resume. The warning adds geopolitical risk to the Gulf data-center buildout.",
+   "link": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc"
+    }
+   ],
+   "published": "2026-12-27T11:42:32+00:00",
+   "added": "2026-12-27T11:42:32+00:00",
+   "tokens": [
+    "ai",
+    "east",
+    "investments",
+    "iran",
+    "irgc",
+    "middle",
+    "threatens",
+    "us"
+   ]
+  },
+  {
+   "id": "34764844eac4b438",
+   "title": "YouGov poll: majorities in six Western countries distrust AI companies to act responsibly",
+   "description": "Between 62% and 80% of respondents in Denmark, France, Germany, Italy, the UK and the US have little or no confidence that AI companies will develop the technology responsibly. Large shares also say the industry is under-regulated.",
+   "link": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation"
+    }
+   ],
+   "published": "2026-12-27T11:42:32+00:00",
+   "added": "2026-12-27T11:42:32+00:00",
+   "tokens": [
+    "act",
+    "ai",
+    "companies",
+    "countries",
+    "distrust",
+    "majorities",
+    "poll",
+    "responsibly",
+    "six",
+    "western",
+    "yougov"
+   ]
   }
  ]
 }

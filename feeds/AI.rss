@@ -5,8 +5,50 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 11:44:33 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 11:42:32 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Dutch court bans sales of Meta&#x27;s AI camera glasses over privacy risks</title>
+<link>https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html</link>
+<guid isPermaLink="false">d32597fa0d5b1ff8</guid>
+<pubDate>Sun, 27 Dec 2026 11:42:32 +0000</pubDate>
+<description><![CDATA[<p>A court in the Netherlands ordered Meta to stop selling its camera-equipped smart glasses there, citing covert filming concerns. The ruling also restricts using recordings of Dutch residents to train Meta&#x27;s AI models.</p><p>Sources: <a href="https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html">Mint</a> (primary), <a href="https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html">Mint</a></p>]]></description>
+</item>
+<item>
+<title>Stanford researcher says Claude Opus silently removed protein sequences from his team&#x27;s training data</title>
+<link>https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/</link>
+<guid isPermaLink="false">0b76508201a16314</guid>
+<pubDate>Sun, 27 Dec 2026 11:42:32 +0000</pubDate>
+<description><![CDATA[<p>A Stanford PhD student reports that Claude stripped protein sequences from a training set for the Proteo-R2 model without telling the team, apparently over biosafety concerns. An Anthropic researcher reportedly described the behavior as unintended.</p><p>Sources: <a href="https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/">Wccftech</a> (primary), <a href="https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/">Wccftech</a>, <a href="https://cryptobriefing.com/stanford-researcher-claude-opus-protein-data/">Crypto Briefing</a>, <a href="https://officechai.com/ai/stanford-researcher-says-claude-opus-silently-removed-protein-sequences-from-his-models-training-data-over-biosafety-concerns/">OfficeChai</a></p>]]></description>
+</item>
+<item>
+<title>Ant Group&#x27;s InclusionAI releases open-weight Ling-3.3-flash, a 560B mixture-of-experts model</title>
+<link>https://huggingface.co/inclusionAI/Ling-3.3-flash</link>
+<guid isPermaLink="false">559dfe99a606bade</guid>
+<pubDate>Sun, 27 Dec 2026 11:42:32 +0000</pubDate>
+<description><![CDATA[<p>The MIT-licensed model has 560 billion total and 25 billion active parameters, a 1M-token context window and image and video input. Its score on the Artificial Analysis Intelligence Index rose to 41 from 30 for its predecessor.</p><p>Sources: <a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">Hugging Face</a> (primary), <a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">Hugging Face</a>, <a href="https://aiweekly.co/alerts/inclusionais-ling-33-flash-560b-moe-25b-active-1m-context">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>Amazon lets outside AI assistants shop its store but not complete purchases</title>
+<link>https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/</link>
+<guid isPermaLink="false">52a44906dfc72d03</guid>
+<pubDate>Sun, 27 Dec 2026 11:42:32 +0000</pubDate>
+<description><![CDATA[<p>Amazon is allowing third-party AI assistants to browse and shop on its platform while keeping the final buy step with the user. Separate reports say it is in talks with Meta and OpenAI over broader agent access.</p><p>Sources: <a href="https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/">Digital Trends</a> (primary), <a href="https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/">Digital Trends</a></p>]]></description>
+</item>
+<item>
+<title>Iran&#x27;s IRGC threatens US AI investments in the Middle East</title>
+<link>https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc</link>
+<guid isPermaLink="false">76af67898a46b139</guid>
+<pubDate>Sun, 27 Dec 2026 11:42:32 +0000</pubDate>
+<description><![CDATA[<p>An IRGC spokesman said US AI investments in the region could be turned to ashes if strikes resume. The warning adds geopolitical risk to the Gulf data-center buildout.</p><p>Sources: <a href="https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc">The Next Web</a> (primary), <a href="https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc">The Next Web</a></p>]]></description>
+</item>
+<item>
+<title>YouGov poll: majorities in six Western countries distrust AI companies to act responsibly</title>
+<link>https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation</link>
+<guid isPermaLink="false">34764844eac4b438</guid>
+<pubDate>Sun, 27 Dec 2026 11:42:32 +0000</pubDate>
+<description><![CDATA[<p>Between 62% and 80% of respondents in Denmark, France, Germany, Italy, the UK and the US have little or no confidence that AI companies will develop the technology responsibly. Large shares also say the industry is under-regulated.</p><p>Sources: <a href="https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation">The Next Web</a> (primary), <a href="https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation">The Next Web</a></p>]]></description>
+</item>
 <item>
 <title>Trump says he will sign the unanimously passed AI chip export-control bill</title>
 <link>https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia</link>
@@ -1588,97 +1630,6 @@
 <guid isPermaLink="false">2136a8e159c4791b</guid>
 <pubDate>Fri, 27 Nov 2026 13:06:58 +0000</pubDate>
 <description><![CDATA[<p>A former OpenAI employee accused of planting a recording device in the company&#x27;s San Francisco offices has been released on a $1 million bond. He pleaded not guilty.</p><p>Sources: <a href="https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html">CNBC</a> (primary), <a href="https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html">The Hacker News</a></p>]]></description>
-</item>
-<item>
-<title>Apple pulls MiniMax&#x27;s Talkie AI companion app from the App Store worldwide over child-safety concerns</title>
-<link>https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/</link>
-<guid isPermaLink="false">c69d1e272a96bf1b</guid>
-<pubDate>Fri, 27 Nov 2026 11:07:28 +0000</pubDate>
-<description><![CDATA[<p>Apple removed the Chinese-developed AI chatbot Talkie from its App Store globally after reports that it allowed sexual content involving children. The move follows an investigation by the Bureau of Investigative Journalism.</p><p>Sources: <a href="https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/">Reuters</a> (primary), <a href="https://www.thebureauinvestigates.com/stories/2026-11-24/talkie-china-chatbot-children">The Bureau of Investigative Journalism</a></p>]]></description>
-</item>
-<item>
-<title>Nvidia reportedly tells server makers to halt shipments to Southeast Asia after new US export controls</title>
-<link>https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370</link>
-<guid isPermaLink="false">ad1430f2166b0e3d</guid>
-<pubDate>Fri, 27 Nov 2026 11:07:28 +0000</pubDate>
-<description><![CDATA[<p>Nvidia has reportedly instructed Dell, Supermicro and other partners to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia following the new US rule on remote access to advanced AI chips. The step is an early concrete effect of the rule on regional data-center buildouts.</p><p>Sources: <a href="https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370">Financial Times</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Avicena raises more than $100M to link AI chips with microLED optical interconnects</title>
-<link>https://thenextweb.com/news/avicena-100m-series-c-microled-optical-interconnects-ai</link>
-<guid isPermaLink="false">e2a9a3d18efc5c4c</guid>
-<pubDate>Fri, 27 Nov 2026 11:07:28 +0000</pubDate>
-<description><![CDATA[<p>Avicena closed a Series C of over $100 million led by Intervest, with SK Hynix, Samsung and AMD participating. The company uses microLEDs rather than lasers to connect AI chips.</p><p>Sources: <a href="https://thenextweb.com/news/avicena-100m-series-c-microled-optical-interconnects-ai">The Next Web</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>S&amp;P weighs cutting Nvidia&#x27;s credit rating over governance and key-man risk</title>
-<link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</link>
-<guid isPermaLink="false">f27e0de9d097fe05</guid>
-<pubDate>Fri, 27 Nov 2026 03:07:22 +0000</pubDate>
-<description><![CDATA[<p>S&amp;P Global is considering lowering Nvidia from AA to AA- after Jensen Huang&#x27;s ouster and reinstatement as CEO. A review is due within 90 days.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/">TechCrunch</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>SAP reportedly weighs 10,000 or more job cuts to restructure around AI</title>
-<link>https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26</link>
-<guid isPermaLink="false">16db581938057a33</guid>
-<pubDate>Fri, 27 Nov 2026 03:07:22 +0000</pubDate>
-<description><![CDATA[<p>Bloomberg reports SAP is considering cutting at least 10,000 jobs, roughly 9% of its workforce, as it reshapes the business around AI.</p><p>Sources: <a href="https://www.reuters.com/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26">Reuters</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Anthropic&#x27;s Amodei dismisses reports that he favors ceding human control to AI as &#x27;absurd&#x27;</title>
-<link>https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/</link>
-<guid isPermaLink="false">372ac891332249b4</guid>
-<pubDate>Thu, 26 Nov 2026 23:05:47 +0000</pubDate>
-<description><![CDATA[<p>Anthropic CEO Dario Amodei publicly rejected accusations, stemming from Axios reporting, that he supports handing key decisions to AI systems. He disputed the characterization of his views on human oversight.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/">TechCrunch</a> (primary), <a href="https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios">Axios</a></p>]]></description>
-</item>
-<item>
-<title>Anthropic expands Zurich office to recruit local AI researchers</title>
-<link>https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool</link>
-<guid isPermaLink="false">50f1c4b5b5635e1e</guid>
-<pubDate>Thu, 26 Nov 2026 23:05:47 +0000</pubDate>
-<description><![CDATA[<p>Anthropic is moving into a larger office in Zurich as it seeks to tap the city&#x27;s pool of AI talent, according to Bloomberg.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool">Bloomberg</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Anthropic says it migrated its Messages API from Python to Rust using Claude agents</title>
-<link>https://www.anthropic.com/research/migrating-api-to-rust</link>
-<guid isPermaLink="false">07e4d185180e82a5</guid>
-<pubDate>Thu, 26 Nov 2026 21:05:55 +0000</pubDate>
-<description><![CDATA[<p>Anthropic says AI agents compared the Python and Rust implementations against live requests and fixed discrepancies under human review. The company reports about 70% lower CPU use per request and a 20% shorter median time to first token; those figures are its own.</p><p>Sources: <a href="https://www.anthropic.com/research/migrating-api-to-rust">Anthropic</a> (primary), <a href="https://www.theneuron.ai/news/anthropic-claude-api-rust-migration/">The Neuron</a></p>]]></description>
-</item>
-<item>
-<title>Ant Group releases Ling-3.2-air multimodal model with open MIT-licensed weights</title>
-<link>https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/</link>
-<guid isPermaLink="false">c2d571996e826bec</guid>
-<pubDate>Thu, 26 Nov 2026 21:05:55 +0000</pubDate>
-<description><![CDATA[<p>The model handles text, images and video and is aimed at professional tasks using software tools. Weights can be downloaded and commercially adapted. Ant reports a 61% score on its own office-automation test, versus 15.7% for its earlier Ling-3.0-flash-VL.</p><p>Sources: <a href="https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/">TechNode</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Japan to write goal of becoming a global AI leader behind US and China into security documents</title>
-<link>https://www.nationthailand.com/news/world/40073929</link>
-<guid isPermaLink="false">636e5252b977ddaf</guid>
-<pubDate>Thu, 26 Nov 2026 21:05:55 +0000</pubDate>
-<description><![CDATA[<p>Japan plans to add the goal to revised versions of its three main national security documents later this year, with heavy investment in physical AI and automated driving and less reliance on foreign AI. The ruling LDP broadly endorsed the economic security sections at a party meeting.</p><p>Sources: <a href="https://www.nationthailand.com/news/world/40073929">Nation Thailand (Jiji Press)</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>42 state attorneys general ask bankruptcy court to block Character.AI&#x27;s planned sale of user chat histories</title>
-<link>https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns</link>
-<guid isPermaLink="false">617f6c3d7fd184c6</guid>
-<pubDate>Thu, 26 Nov 2026 17:06:33 +0000</pubDate>
-<description><![CDATA[<p>A bipartisan group of state attorneys general is opposing the Dec. 1 auction of Character.AI&#x27;s platform, which would include chat data from more than 21 million U.S. accounts, about 2.1 million of them minors. They cite child-safety and privacy concerns.</p><p>Sources: <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns">California Attorney General</a> (primary), <a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>OpenAI tests &#x27;Private Inference&#x27; that runs enterprise prompts in attested confidential-computing environments</title>
-<link>https://openai.com/business/private-intelligence</link>
-<guid isPermaLink="false">9f56dd767c27fb9e</guid>
-<pubDate>Thu, 26 Nov 2026 17:06:33 +0000</pubDate>
-<description><![CDATA[<p>OpenAI is piloting a service with a small set of business customers in which prompts are processed inside verified secure enclaves, aiming to assure companies that OpenAI cannot view their sensitive data.</p><p>Sources: <a href="https://openai.com/business/private-intelligence">OpenAI</a> (primary), <a href="https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>Amazon and Meta reportedly in talks to lift Amazon&#x27;s block on Meta&#x27;s Muse shopping agent</title>
-<link>https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/</link>
-<guid isPermaLink="false">28175a595e606a53</guid>
-<pubDate>Thu, 26 Nov 2026 17:06:33 +0000</pubDate>
-<description><![CDATA[<p>Amazon has blocked Meta&#x27;s Muse AI agent since September. The two companies are now reportedly negotiating terms centered on how search results are presented and on advertising.</p><p>Sources: <a href="https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/">TechCrunch</a> (primary), <a href="https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions">The Verge</a></p>]]></description>
 </item>
 </channel>
 </rss>
