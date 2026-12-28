@@ -5,8 +5,43 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 27 Dec 2026 11:42:32 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 11:42:06 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trump will let the AI chip export-control bill become law without his signature</title>
+<link>https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142</link>
+<guid isPermaLink="false">09298729168f578f</guid>
+<pubDate>Mon, 28 Dec 2026 11:42:06 +0000</pubDate>
+<description><![CDATA[<p>Trump said on Dec 27 he will not sign the unanimously passed Export Controls Modernization Act and will not veto it, so it takes effect automatically on Jan 2. China&#x27;s Foreign Ministry said it plans countermeasures once the law is implemented.</p><p>Sources: <a href="https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142">NBC News</a> (primary), <a href="https://entarabi.com/en/2026/12/trump-refuses-to-sign-law-restricting-ai-chip-exports-to-china/">Entarabi</a>, <a href="https://aiweekly.co/alerts/trump-refuses-to-sign-chip-export-bill-lets-it-become-law">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>Mistral says an intruder accessed some Vibe coding sandboxes in early November</title>
+<link>https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4</link>
+<guid isPermaLink="false">8ac1268996773f1c</guid>
+<pubDate>Mon, 28 Dec 2026 11:42:06 +0000</pubDate>
+<description><![CDATA[<p>Mistral told AFP that a third party reached a limited number of Vibe sandboxes created Nov 3-4, possibly exposing source code, uploaded files, session history and stored credentials. Affected users were emailed on Dec 24 and the company says the intrusion was contained within hours.</p><p>Sources: <a href="https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4">AI Weekly</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Credit default swap prices on AI-heavy borrowers hit record highs, FT reports</title>
+<link>https://aiweekly.co/alerts/oracle-meta-nvidia-cds-hit-records-as-ai-hedging-jumps-sixfold</link>
+<guid isPermaLink="false">1f95fb23a5fec124</guid>
+<pubDate>Mon, 28 Dec 2026 11:42:06 +0000</pubDate>
+<description><![CDATA[<p>Five-year CDS spreads for Meta and Nvidia reached all-time highs in December, and insuring Oracle debt now costs over 4.2% a year. Morgan Stanley data show weekly CDS trading on seven big AI borrowers rose from under $2bn in July to over $9bn in September.</p><p>Sources: <a href="https://aiweekly.co/alerts/oracle-meta-nvidia-cds-hit-records-as-ai-hedging-jumps-sixfold">AI Weekly</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>OpenAI claims its AI has proven the full Birch and Swinnerton-Dyer formula, not just the rank case</title>
+<link>https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026</link>
+<guid isPermaLink="false">19cdc8cad076c113</guid>
+<pubDate>Mon, 28 Dec 2026 11:42:06 +0000</pubDate>
+<description><![CDATA[<p>OpenAI merged a pull request to its public math repository on Dec 27 asserting a proof of the full BSD formula, extending its earlier rank-case preprint. The claim has not yet been independently checked, including the accompanying Lean exports.</p><p>Sources: <a href="https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026">CASRAI</a> (primary)</p>]]></description>
+</item>
+<item>
+<title>Singapore links NHG Health&#x27;s 1.1 million-person breach to AI attack frameworks</title>
+<link>https://www.asiaone.com/singapore/csa-police-ai-data-breaches</link>
+<guid isPermaLink="false">4d83c09b11fcde3f</guid>
+<pubDate>Mon, 28 Dec 2026 11:42:06 +0000</pubDate>
+<description><![CDATA[<p>Singapore police and the Cyber Security Agency named three AI-based offensive frameworks as tools used in a recent wave of data breaches, including the NHG Health incident affecting about 1.1 million people.</p><p>Sources: <a href="https://www.asiaone.com/singapore/csa-police-ai-data-breaches">AsiaOne</a> (primary)</p>]]></description>
+</item>
 <item>
 <title>Dutch court bans sales of Meta&#x27;s AI camera glasses over privacy risks</title>
 <link>https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html</link>
@@ -1525,111 +1560,6 @@
 <guid isPermaLink="false">3973f080fe72e258</guid>
 <pubDate>Sat, 28 Nov 2026 15:06:22 +0000</pubDate>
 <description><![CDATA[<p>Sakana AI CEO David Ha says its upcoming Sawara model targets manufacturing and industrial use in Japan, with security needs as a near-term driver. A small model is planned for early 2027, followed by a larger one.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>OpenAI countersues Apple, alleging it pressured suppliers to shun OpenAI devices and blocked engineer moves</title>
-<link>https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices</link>
-<guid isPermaLink="false">782abf0585f6924b</guid>
-<pubDate>Sat, 28 Nov 2026 11:06:57 +0000</pubDate>
-<description><![CDATA[<p>In a California federal court filing, OpenAI accused Apple of pressuring shared suppliers not to work on OpenAI hardware and of using broad employment agreements to stop engineers from leaving. OpenAI also denies Apple&#x27;s July trade-secret claims over device technology.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices">Bloomberg</a> (primary), <a href="https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/">Engadget</a>, <a href="https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/">The Decoder</a>, <a href="https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices">TNW</a></p>]]></description>
-</item>
-<item>
-<title>Bloomberg traces restricted Nvidia GB300 rack at Chinese data center to Gigabyte</title>
-<link>https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/</link>
-<guid isPermaLink="false">4ff5374db0859657</guid>
-<pubDate>Sat, 28 Nov 2026 11:06:57 +0000</pubDate>
-<description><![CDATA[<p>Bloomberg reports that a server rack holding export-restricted Nvidia GB300 chips was installed at a Chinese data center linked to Alice Huang, and traced the hardware to Gigabyte Technology. Separately, Tom&#x27;s Hardware reports two California-based Nvidia customers were allegedly Chinese-owned fronts used to sidestep export controls.</p><p>Sources: <a href="https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/">Engadget</a> (primary), <a href="https://www.tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls">Tom&#x27;s Hardware</a></p>]]></description>
-</item>
-<item>
-<title>Nvidia reportedly warns specialty cloud providers they could lose GPU access if they rent capacity to Chinese firms</title>
-<link>https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters</link>
-<guid isPermaLink="false">d9a5ecf91372836e</guid>
-<pubDate>Sat, 28 Nov 2026 03:06:34 +0000</pubDate>
-<description><![CDATA[<p>Nvidia has reportedly told neocloud GPU providers that renting out capacity to Chinese customers could jeopardize their own chip supply. The move extends the company&#x27;s export-control compliance push beyond direct sales to downstream rentals.</p><p>Sources: <a href="https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters">The Next Web</a> (primary), <a href="https://thenextweb.com/news/nvidia-gpu-sellers-neoclouds-no-chinese-renters">The Next Web</a></p>]]></description>
-</item>
-<item>
-<title>US chip curbs and distillation crackdown slow Chinese AI labs, Reuters reports</title>
-<link>https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/</link>
-<guid isPermaLink="false">6372db989d9d218b</guid>
-<pubDate>Sat, 28 Nov 2026 03:06:34 +0000</pubDate>
-<description><![CDATA[<p>Z.AI is reportedly behind schedule on its next flagship model, and Moonshot AI expects the gap between major releases to stretch from about six months to a year or more without overseas compute. The report ties the slowdown to tighter US export controls.</p><p>Sources: <a href="https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/">Reuters</a> (primary), <a href="https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/">Reuters</a></p>]]></description>
-</item>
-<item>
-<title>OpenAI fixes GPT-6.2 pricing error, leaving Astra and Sol users hitting limits faster</title>
-<link>https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/</link>
-<guid isPermaLink="false">27f35f09a947a507</guid>
-<pubDate>Sat, 28 Nov 2026 03:06:34 +0000</pubDate>
-<description><![CDATA[<p>After correcting a billing mistake, OpenAI says users reach usage limits about 40% faster on Astra and 25% faster on Sol than the prior week. Eligible subscribers get an extra usage reset and Business users get free Fast Mode through the end of 2026.</p><p>Sources: <a href="https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/">The Decoder</a> (primary), <a href="https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>Google to require AI agents to use managed MCP servers for Gmail and Drive access from February 2027</title>
-<link>https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html</link>
-<guid isPermaLink="false">2800ee44151a5e10</guid>
-<pubDate>Fri, 27 Nov 2026 23:06:52 +0000</pubDate>
-<description><![CDATA[<p>Google says Workspace admins get new API controls in about two weeks, and from Feb 1, 2027 AI tools must connect to Gmail and Drive through Google&#x27;s managed MCP servers or CLI. The policy also bars scraping and long-term copies of user data.</p><p>Sources: <a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html">Google Workspace Updates</a> (primary), <a href="https://developers.google.com/workspace/gmail/api/guides/quotas">Google Developers</a></p>]]></description>
-</item>
-<item>
-<title>Google Research posts agent-written integer-factorization paper produced with Gemini 4 harness</title>
-<link>https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization</link>
-<guid isPermaLink="false">971f7afa718cdbea</guid>
-<pubDate>Fri, 27 Nov 2026 23:06:52 +0000</pubDate>
-<description><![CDATA[<p>Google Research published on GitHub a zero-error integer-factorization paper written by an AI agent with no human input after the first prompt, and promised a Lean 4 formalization. The post does not claim any threat to deployed encryption keys.</p><p>Sources: <a href="https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization">Google Research (GitHub)</a> (primary), <a href="https://www.nature.com/articles/d41586-026-03875-6">Nature</a></p>]]></description>
-</item>
-<item>
-<title>Canada adds C$700 million to AI Compute Access Fund, covering up to 80% of costs at sovereign providers</title>
-<link>https://thenextweb.com/news/canada-ai-compute-access-fund-700m-expansion</link>
-<guid isPermaLink="false">500cbf29a8cd934c</guid>
-<pubDate>Fri, 27 Nov 2026 23:06:52 +0000</pubDate>
-<description><![CDATA[<p>Canada is expanding its AI Compute Access Fund to C$1 billion in total. The government will now pay up to 80 percent of eligible costs when firms buy compute from qualifying sovereign providers.</p><p>Sources: <a href="https://thenextweb.com/news/canada-ai-compute-access-fund-700m-expansion">The Next Web</a> (primary), <a href="https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/">BetaKit</a></p>]]></description>
-</item>
-<item>
-<title>Volvo Cars begins training Hexagon&#x27;s AEON humanoid robots at its Ghent plant</title>
-<link>https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/</link>
-<guid isPermaLink="false">467f13dd911c8a54</guid>
-<pubDate>Fri, 27 Nov 2026 17:19:21 +0000</pubDate>
-<description><![CDATA[<p>Volvo Cars has brought AEON humanoid robots to its Ghent, Belgium factory, where they are being trained on real industrial tasks alongside Hexagon Robotics. A larger factory pilot with more units is planned for the first half of 2027, with production use targeted from mid-2027.</p><p>Sources: <a href="https://robotics.hexagon.com/volvo-cars-aeon-humanoid-robots-for-manufacturing/">Hexagon Robotics</a> (primary), <a href="https://www.volvocars.com/intl/media/press-releases/CC9EB8A9723DD536/">Volvo Cars</a></p>]]></description>
-</item>
-<item>
-<title>Microsoft says Chinese state-backed hacking groups Salt Typhoon and Crystal Typhoon now use ARTEX AI pentest tool</title>
-<link>https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool</link>
-<guid isPermaLink="false">17a805c0d69ce858</guid>
-<pubDate>Fri, 27 Nov 2026 15:06:23 +0000</pubDate>
-<description><![CDATA[<p>Microsoft threat researchers report that two China-linked groups have adopted the ARTEX AI-driven penetration-testing platform in their operations. Separately, Shadowserver counted about 4,200 internet-exposed servers running such AI hacking agents.</p><p>Sources: <a href="https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool">The Record</a> (primary), <a href="https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed/">Cybersecurity News</a></p>]]></description>
-</item>
-<item>
-<title>Switzerland says AI agents were used in five attacks on power, water and telecom targets</title>
-<link>https://www.globalbankingandfinance.com/ai-agents-used-five-cyber-attacks-switzerland-government/</link>
-<guid isPermaLink="false">6f370f8767d47f7c</guid>
-<pubDate>Fri, 27 Nov 2026 15:06:23 +0000</pubDate>
-<description><![CDATA[<p>Switzerland&#x27;s cyber security office confirmed five recent attacks on critical infrastructure that relied on AI agents, four of which succeeded in breaching their targets.</p><p>Sources: <a href="https://www.globalbankingandfinance.com/ai-agents-used-five-cyber-attacks-switzerland-government/">Global Banking &amp; Finance</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Bank of England puts AI-related financial exposure at about $4 trillion in stability report</title>
-<link>https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/</link>
-<guid isPermaLink="false">6d6d29372d121115</guid>
-<pubDate>Fri, 27 Nov 2026 15:06:23 +0000</pubDate>
-<description><![CDATA[<p>The Bank of England&#x27;s Financial Stability Report estimates total AI-linked exposure, including hyperscaler investment, at just over $4 trillion and flags it as a risk to markets.</p><p>Sources: <a href="https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/">StockAnalysis</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Anthropic says MCP now tops 700 million monthly SDK downloads and adds long-running Tasks and Elicitation</title>
-<link>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</link>
-<guid isPermaLink="false">44f76c8bfa0f2ce8</guid>
-<pubDate>Fri, 27 Nov 2026 13:06:58 +0000</pubDate>
-<description><![CDATA[<p>Anthropic reports the Model Context Protocol has more than 10,000 connectors and over 700 million monthly SDK downloads. The Tasks and Elicitation features, aimed at more autonomous agent workflows, are now generally available.</p><p>Sources: <a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more">Anthropic</a> (primary), <a href="https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>PrismML releases 5.9 GB ternary-weight coding model that scores 75.6 on SWE-bench Verified</title>
-<link>https://prismml.com/news/bonsai-2-5-27b</link>
-<guid isPermaLink="false">ca7efd0c9bb94d77</guid>
-<pubDate>Fri, 27 Nov 2026 13:06:58 +0000</pubDate>
-<description><![CDATA[<p>PrismML published Ternary Bonsai 2.5 27B, a 27-billion-parameter coding model compressed to 5.9 GB using ternary weights. It is released under the Apache 2.0 license and reports 75.6 on SWE-bench Verified.</p><p>Sources: <a href="https://prismml.com/news/bonsai-2-5-27b">PrismML</a> (primary), <a href="https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>Former OpenAI engineer released on $1 million bond over alleged recording device in San Francisco offices</title>
-<link>https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html</link>
-<guid isPermaLink="false">2136a8e159c4791b</guid>
-<pubDate>Fri, 27 Nov 2026 13:06:58 +0000</pubDate>
-<description><![CDATA[<p>A former OpenAI employee accused of planting a recording device in the company&#x27;s San Francisco offices has been released on a $1 million bond. He pleaded not guilty.</p><p>Sources: <a href="https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html">CNBC</a> (primary), <a href="https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html">The Hacker News</a></p>]]></description>
 </item>
 </channel>
 </rss>

@@ -7221,6 +7221,131 @@
     "western",
     "yougov"
    ]
+  },
+  {
+   "id": "09298729168f578f",
+   "title": "Trump will let the AI chip export-control bill become law without his signature",
+   "description": "Trump said on Dec 27 he will not sign the unanimously passed Export Controls Modernization Act and will not veto it, so it takes effect automatically on Jan 2. China's Foreign Ministry said it plans countermeasures once the law is implemented.",
+   "link": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+   "source_name": "NBC News",
+   "sources": [
+    {
+     "name": "Entarabi",
+     "url": "https://entarabi.com/en/2026/12/trump-refuses-to-sign-law-restricting-ai-chip-exports-to-china/"
+    },
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/trump-refuses-to-sign-chip-export-bill-lets-it-become-law"
+    }
+   ],
+   "published": "2026-12-28T11:42:06+00:00",
+   "added": "2026-12-28T11:42:06+00:00",
+   "tokens": [
+    "ai",
+    "become",
+    "bill",
+    "chip",
+    "control",
+    "export",
+    "his",
+    "law",
+    "let",
+    "signature",
+    "trump",
+    "without"
+   ]
+  },
+  {
+   "id": "8ac1268996773f1c",
+   "title": "Mistral says an intruder accessed some Vibe coding sandboxes in early November",
+   "description": "Mistral told AFP that a third party reached a limited number of Vibe sandboxes created Nov 3-4, possibly exposing source code, uploaded files, session history and stored credentials. Affected users were emailed on Dec 24 and the company says the intrusion was contained within hours.",
+   "link": "https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4",
+   "source_name": "AI Weekly",
+   "sources": [],
+   "published": "2026-12-28T11:42:06+00:00",
+   "added": "2026-12-28T11:42:06+00:00",
+   "tokens": [
+    "accessed",
+    "coding",
+    "early",
+    "intruder",
+    "mistral",
+    "november",
+    "sandboxes",
+    "some",
+    "vibe"
+   ]
+  },
+  {
+   "id": "1f95fb23a5fec124",
+   "title": "Credit default swap prices on AI-heavy borrowers hit record highs, FT reports",
+   "description": "Five-year CDS spreads for Meta and Nvidia reached all-time highs in December, and insuring Oracle debt now costs over 4.2% a year. Morgan Stanley data show weekly CDS trading on seven big AI borrowers rose from under $2bn in July to over $9bn in September.",
+   "link": "https://aiweekly.co/alerts/oracle-meta-nvidia-cds-hit-records-as-ai-hedging-jumps-sixfold",
+   "source_name": "AI Weekly",
+   "sources": [],
+   "published": "2026-12-28T11:42:06+00:00",
+   "added": "2026-12-28T11:42:06+00:00",
+   "tokens": [
+    "ai",
+    "borrowers",
+    "credit",
+    "default",
+    "ft",
+    "heavy",
+    "highs",
+    "hit",
+    "prices",
+    "record",
+    "reports",
+    "swap"
+   ]
+  },
+  {
+   "id": "19cdc8cad076c113",
+   "title": "OpenAI claims its AI has proven the full Birch and Swinnerton-Dyer formula, not just the rank case",
+   "description": "OpenAI merged a pull request to its public math repository on Dec 27 asserting a proof of the full BSD formula, extending its earlier rank-case preprint. The claim has not yet been independently checked, including the accompanying Lean exports.",
+   "link": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026",
+   "source_name": "CASRAI",
+   "sources": [],
+   "published": "2026-12-28T11:42:06+00:00",
+   "added": "2026-12-28T11:42:06+00:00",
+   "tokens": [
+    "ai",
+    "birch",
+    "case",
+    "claims",
+    "dyer",
+    "formula",
+    "full",
+    "just",
+    "not",
+    "openai",
+    "proven",
+    "rank",
+    "swinnerton"
+   ]
+  },
+  {
+   "id": "4d83c09b11fcde3f",
+   "title": "Singapore links NHG Health's 1.1 million-person breach to AI attack frameworks",
+   "description": "Singapore police and the Cyber Security Agency named three AI-based offensive frameworks as tools used in a recent wave of data breaches, including the NHG Health incident affecting about 1.1 million people.",
+   "link": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+   "source_name": "AsiaOne",
+   "sources": [],
+   "published": "2026-12-28T11:42:06+00:00",
+   "added": "2026-12-28T11:42:06+00:00",
+   "tokens": [
+    "ai",
+    "attack",
+    "breach",
+    "frameworks",
+    "health",
+    "links",
+    "million",
+    "nhg",
+    "person",
+    "singapore"
+   ]
   }
  ]
 }
