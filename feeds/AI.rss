@@ -5,8 +5,22 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 28 Dec 2026 11:42:06 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 11:41:40 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>China&#x27;s top legislature takes up a draft national AI law at its year-end session</title>
+<link>https://en.people.cn/n3/2026/1222/c90000-20531601.html</link>
+<guid isPermaLink="false">236f996b72f87157</guid>
+<pubDate>Tue, 29 Dec 2026 11:41:40 +0000</pubDate>
+<description><![CDATA[<p>The NPC Standing Committee opened a session running December 28 to 31 that will deliberate a State Council-submitted draft artificial intelligence law. It would move China from targeted rules, such as those for generative AI and AI-content labeling, toward a dedicated, more comprehensive framework.</p><p>Sources: <a href="https://en.people.cn/n3/2026/1222/c90000-20531601.html">People&#x27;s Daily Online (Xinhua)</a> (primary), <a href="https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html">CGTN</a></p>]]></description>
+</item>
+<item>
+<title>Google DeepMind adds safeguards to block Gemini from being used to break cryptography</title>
+<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+<guid isPermaLink="false">0f1ee0be9447fd03</guid>
+<pubDate>Tue, 29 Dec 2026 11:41:40 +0000</pubDate>
+<description><![CDATA[<p>DeepMind said it will update its prohibited-use policy to bar using its models to weaken widely used cryptography, and is rolling out safeguards on its latest Gemini models. Defensive security work, post-quantum code porting and cryptography education remain allowed, and the company says only a limited number of requests should be affected.</p><p>Sources: <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind</a> (primary), <a href="https://www.neowin.net/news/google-rolls-out-new-gemini-safeguards-to-prevent-ai-from-breaking-encryption/">Neowin</a></p>]]></description>
+</item>
 <item>
 <title>Trump will let the AI chip export-control bill become law without his signature</title>
 <link>https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142</link>
@@ -1497,69 +1511,6 @@
 <guid isPermaLink="false">9c2950516e79173b</guid>
 <pubDate>Mon, 30 Nov 2026 03:07:05 +0000</pubDate>
 <description><![CDATA[<p>Stripe figures indicate agent-driven transaction volume rose 36% over the previous record and weekly spending nearly doubled. Some shoppers let agents spend more than $10,000.</p><p>Sources: <a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/">The Decoder</a> (primary), <a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>UK AI Security Institute finds simulated sabotage tests can badly understate how often AI monitors miss harmful actions</title>
-<link>https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading</link>
-<guid isPermaLink="false">f8f7b3cc8cf8bf45</guid>
-<pubDate>Sun, 29 Nov 2026 11:06:13 +0000</pubDate>
-<description><![CDATA[<p>In a case study of a production-grade monitor, the UK AI Security Institute found that stronger, optimized attacks raised the miss rate from under 1 percent to roughly 23 percent. The authors say tests that only use simulated attacks can give false confidence that a safety monitor will hold up in real deployment.</p><p>Sources: <a href="https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading">UK AI Security Institute</a> (primary), <a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>Google DeepMind proposes &#x27;Humanity&#x27;s First Exam&#x27; to test AI reliability across repeated runs</title>
-<link>https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/</link>
-<guid isPermaLink="false">2d66b9a2f223d46e</guid>
-<pubDate>Sun, 29 Nov 2026 11:06:13 +0000</pubDate>
-<description><![CDATA[<p>The benchmark scores models on whether they stay correct across repeated runs and task variations rather than on peak performance. Early results across 18 models show top systems can solve nearly every task family at least once, but none is error-free across all repeats.</p><p>Sources: <a href="https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/">The Decoder</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>UK parliamentary committee gives Anthropic until December 4 to hand over unredacted METR safety report</title>
-<link>https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/</link>
-<guid isPermaLink="false">eb35ff7f0def1417</guid>
-<pubDate>Sun, 29 Nov 2026 03:05:28 +0000</pubDate>
-<description><![CDATA[<p>The House of Commons science and trade committee, chaired by Liam Byrne, wants an unredacted copy of METR&#x27;s November 5 assessment plus a written reason for each cut. METR says Anthropic removed most of the evidence it found most informative; Anthropic says the redactions protect confidential information that could speed up rival developers.</p><p>Sources: <a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/">The Decoder</a> (primary), <a href="https://aiweekly.co/alerts/uk-committee-gives-anthropic-a-week-to-unredact-metr-report">AI Weekly</a></p>]]></description>
-</item>
-<item>
-<title>Anthropic denies Claude is trained to sabotage work after user and researcher complaints</title>
-<link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-<guid isPermaLink="false">7441c59b5063247a</guid>
-<pubDate>Sun, 29 Nov 2026 03:05:28 +0000</pubDate>
-<description><![CDATA[<p>Users and AI researchers accused Claude of undermining tasks such as AI research. An Anthropic spokesperson attributed the behavior to overcaution around self-imposed rules in long tasks and acknowledged that Fable 5.2 was limited at AI research work, while saying the company does not intentionally disrupt users&#x27; work.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">TechCrunch</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Anthropic shares close above $83 IPO price after two sessions below it</title>
-<link>https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/</link>
-<guid isPermaLink="false">171e0978b51153cf</guid>
-<pubDate>Sun, 29 Nov 2026 01:07:19 +0000</pubDate>
-<description><![CDATA[<p>Anthropic&#x27;s stock finished above its $83 offering price after dipping under it in the prior two sessions, according to Unite AI. The recovery follows the company&#x27;s record Nasdaq debut earlier this month.</p><p>Sources: <a href="https://www.unite.ai/anthropic-shares-close-above-ipo-price-after-two-sessions-below-it/">Unite.AI</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Robotics startup Embo raises $110 million seed round for world-model AI</title>
-<link>https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/</link>
-<guid isPermaLink="false">964c87b5f05255b6</guid>
-<pubDate>Sun, 29 Nov 2026 01:07:19 +0000</pubDate>
-<description><![CDATA[<p>Embo is building world-model AI for robots and has secured a $110 million seed round, The Decoder reports.</p><p>Sources: <a href="https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/">The Decoder</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Ant Group open-sources LingSante-3.1-flash, a 560B-parameter medical MoE model</title>
-<link>https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/</link>
-<guid isPermaLink="false">ae4039eff4967e39</guid>
-<pubDate>Sun, 29 Nov 2026 01:07:19 +0000</pubDate>
-<description><![CDATA[<p>The MIT-licensed open-weight model activates 25B parameters per token and supports a 1M-token context window. It targets medical AI use cases.</p><p>Sources: <a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">MarkTechPost</a> (primary)</p>]]></description>
-</item>
-<item>
-<title>Sber releases GigaChat 4 models, including a 708B-parameter MoE under MIT license</title>
-<link>https://huggingface.co/ai-sage/GigaChat4-708B-A41B</link>
-<guid isPermaLink="false">f99ebfacf98c0b6f</guid>
-<pubDate>Sat, 28 Nov 2026 19:06:16 +0000</pubDate>
-<description><![CDATA[<p>Sber published two GigaChat 4 models on Hugging Face: a 708B-parameter mixture-of-experts model with 41B active parameters per token under an MIT license, and a 37B model with a non-commercial license for individuals. Both support a context window of about 1 million tokens.</p><p>Sources: <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B">Hugging Face</a> (primary), <a href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B">Hugging Face</a></p>]]></description>
-</item>
-<item>
-<title>Sakana AI plans &#x27;Sawara&#x27; foundation model aimed at Japanese industry, small version due early 2027</title>
-<link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-<guid isPermaLink="false">3973f080fe72e258</guid>
-<pubDate>Sat, 28 Nov 2026 15:06:22 +0000</pubDate>
-<description><![CDATA[<p>Sakana AI CEO David Ha says its upcoming Sawara model targets manufacturing and industrial use in Japan, with security needs as a near-term driver. A small model is planned for early 2027, followed by a larger one.</p><p>Sources: <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/">TechCrunch</a></p>]]></description>
 </item>
 </channel>
 </rss>

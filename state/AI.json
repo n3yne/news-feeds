@@ -7346,6 +7346,62 @@
     "person",
     "singapore"
    ]
+  },
+  {
+   "id": "236f996b72f87157",
+   "title": "China's top legislature takes up a draft national AI law at its year-end session",
+   "description": "The NPC Standing Committee opened a session running December 28 to 31 that will deliberate a State Council-submitted draft artificial intelligence law. It would move China from targeted rules, such as those for generative AI and AI-content labeling, toward a dedicated, more comprehensive framework.",
+   "link": "https://en.people.cn/n3/2026/1222/c90000-20531601.html",
+   "source_name": "People's Daily Online (Xinhua)",
+   "sources": [
+    {
+     "name": "CGTN",
+     "url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html"
+    }
+   ],
+   "published": "2026-12-29T11:41:40+00:00",
+   "added": "2026-12-29T11:41:40+00:00",
+   "tokens": [
+    "ai",
+    "china",
+    "draft",
+    "end",
+    "law",
+    "legislature",
+    "national",
+    "session",
+    "takes",
+    "top",
+    "up",
+    "year"
+   ]
+  },
+  {
+   "id": "0f1ee0be9447fd03",
+   "title": "Google DeepMind adds safeguards to block Gemini from being used to break cryptography",
+   "description": "DeepMind said it will update its prohibited-use policy to bar using its models to weaken widely used cryptography, and is rolling out safeguards on its latest Gemini models. Defensive security work, post-quantum code porting and cryptography education remain allowed, and the company says only a limited number of requests should be affected.",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source_name": "Google DeepMind",
+   "sources": [
+    {
+     "name": "Neowin",
+     "url": "https://www.neowin.net/news/google-rolls-out-new-gemini-safeguards-to-prevent-ai-from-breaking-encryption/"
+    }
+   ],
+   "published": "2026-12-29T11:41:40+00:00",
+   "added": "2026-12-29T11:41:40+00:00",
+   "tokens": [
+    "adds",
+    "being",
+    "block",
+    "break",
+    "cryptography",
+    "deepmind",
+    "gemini",
+    "google",
+    "safeguards",
+    "used"
+   ]
   }
  ]
 }
