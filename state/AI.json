@@ -7402,6 +7402,165 @@
     "safeguards",
     "used"
    ]
+  },
+  {
+   "id": "6a24bfd2591f1f4c",
+   "title": "Google says an attacker copied code from two Gemini models in a testing-environment breach",
+   "description": "Google says an intruder used an employee credential to reach a standalone cloud test environment on Dec 24-25 and copied code tied to two Gemini models. The company reports no sign that user data was accessed.",
+   "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+   "source_name": "The New York Times",
+   "sources": [
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+    }
+   ],
+   "published": "2026-12-30T11:42:49+00:00",
+   "added": "2026-12-30T11:42:49+00:00",
+   "tokens": [
+    "attacker",
+    "breach",
+    "code",
+    "copied",
+    "environment",
+    "gemini",
+    "google",
+    "models",
+    "testing",
+    "two"
+   ]
+  },
+  {
+   "id": "02098b1a61cb41f2",
+   "title": "Anthropic removes a hidden device-scanning test from Claude Desktop and says it is deleting the data",
+   "description": "Anthropic says a fraud-prevention test ran on under 10% of Claude Desktop personal-plan accounts after researchers found a hidden module performing many device checks. It has pulled the code, says it is deleting the collected data, and plans to remove similar code from its mobile apps.",
+   "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "source_name": "Anthropic",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    }
+   ],
+   "published": "2026-12-30T11:42:49+00:00",
+   "added": "2026-12-30T11:42:49+00:00",
+   "tokens": [
+    "anthropic",
+    "claude",
+    "data",
+    "deleting",
+    "desktop",
+    "device",
+    "hidden",
+    "removes",
+    "scanning",
+    "test"
+   ]
+  },
+  {
+   "id": "b4e1cd16d1998df5",
+   "title": "Researchers from OpenAI and Anthropic allege in court filings that their labs lowered safety standards",
+   "description": "Seven current and former researchers at the two labs signed declarations claiming safety standards were cut to launch products. The filings come in litigation brought by four US states.",
+   "link": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "PYMNTS",
+     "url": "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings"
+    }
+   ],
+   "published": "2026-12-30T11:42:49+00:00",
+   "added": "2026-12-30T11:42:49+00:00",
+   "tokens": [
+    "allege",
+    "anthropic",
+    "court",
+    "filings",
+    "labs",
+    "lowered",
+    "openai",
+    "researchers",
+    "safety",
+    "standards",
+    "their"
+   ]
+  },
+  {
+   "id": "6e350ffb4a5109cf",
+   "title": "Wyoming declares a state of emergency after AI-assisted cyberattacks on state government",
+   "description": "The governor signed an emergency order following a series of attacks on state systems in which personal data was taken. The full scope of the breach has not been disclosed.",
+   "link": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
+   "source_name": "The Next Web",
+   "sources": [],
+   "published": "2026-12-30T11:42:49+00:00",
+   "added": "2026-12-30T11:42:49+00:00",
+   "tokens": [
+    "ai",
+    "assisted",
+    "cyberattacks",
+    "declares",
+    "emergency",
+    "government",
+    "state",
+    "wyoming"
+   ]
+  },
+  {
+   "id": "b8fea574ef994253",
+   "title": "House committee schedules a Feb. 9 hearing with five frontier AI company CEOs",
+   "description": "Rep. Pallone has set a House hearing for early February 2027 with the chief executives of five leading AI developers.",
+   "link": "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/",
+   "source_name": "Unite.AI",
+   "sources": [],
+   "published": "2026-12-30T11:42:49+00:00",
+   "added": "2026-12-30T11:42:49+00:00",
+   "tokens": [
+    "ai",
+    "ceos",
+    "committee",
+    "company",
+    "feb",
+    "five",
+    "frontier",
+    "hearing",
+    "house",
+    "schedules"
+   ]
+  },
+  {
+   "id": "7b5e53c8ba156115",
+   "title": "MiniMax rebuilds its security after its own AI attack simulations repeatedly breached its network",
+   "description": "The Chinese AI developer says AI-driven red-team tests kept reaching deep into internal systems, prompting an overhaul of its defenses. It plans to sell the lessons it learned.",
+   "link": "https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot",
+   "source_name": "The Next Web",
+   "sources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences"
+    }
+   ],
+   "published": "2026-12-30T11:42:49+00:00",
+   "added": "2026-12-30T11:42:49+00:00",
+   "tokens": [
+    "ai",
+    "attack",
+    "breached",
+    "minimax",
+    "network",
+    "own",
+    "rebuilds",
+    "repeatedly",
+    "security",
+    "simulations"
+   ]
   }
  ]
 }
