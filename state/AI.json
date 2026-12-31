@@ -7561,6 +7561,65 @@
     "security",
     "simulations"
    ]
+  },
+  {
+   "id": "cd9f42acd0fb8608",
+   "title": "UK financial regulator warns consumers not to give AI agents their bank logins",
+   "description": "The FCA published research finding 1 in 8 UK adults (12%) would let a personal AI agent invest for them without approving each trade. It urged people never to share banking passwords with an agent, and 32% of respondents wrongly expected no protection if an agent's investment lost money.",
+   "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+   "source_name": "FCA",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+    }
+   ],
+   "published": "2026-12-31T11:36:05+00:00",
+   "added": "2026-12-31T11:36:05+00:00",
+   "tokens": [
+    "agents",
+    "ai",
+    "bank",
+    "consumers",
+    "financial",
+    "give",
+    "logins",
+    "not",
+    "regulator",
+    "their",
+    "uk",
+    "warns"
+   ]
+  },
+  {
+   "id": "94c9022329d995aa",
+   "title": "Moore Threads unveils S6000 training chip, T1000 inference chip and a 100,000-GPU cluster design",
+   "description": "The Chinese GPU maker introduced a new flagship training processor and an inference chip built for clusters of up to 100,000 GPUs. It says a 16-chip S6000 server delivers about 5x the large-model training performance of its prior S5000 platform.",
+   "link": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+   "source_name": "TechNode",
+   "sources": [
+    {
+     "name": "TrendForce",
+     "url": "https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap"
+    }
+   ],
+   "published": "2026-12-31T11:36:05+00:00",
+   "added": "2026-12-31T11:36:05+00:00",
+   "tokens": [
+    "000",
+    "100",
+    "chip",
+    "cluster",
+    "design",
+    "gpu",
+    "inference",
+    "moore",
+    "s6000",
+    "t1000",
+    "threads",
+    "training",
+    "unveils"
+   ]
   }
  ]
 }
