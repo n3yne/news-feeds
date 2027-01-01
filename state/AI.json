@@ -7620,6 +7620,154 @@
     "training",
     "unveils"
    ]
+  },
+  {
+   "id": "f6297ea8b7f80fbb",
+   "title": "FCC approves Starcloud plan for up to 88,000 orbital AI data-center satellites",
+   "description": "The FCC cleared Starcloud to launch up to 88,000 satellites for space-based AI computing, with a requirement to report faults that keep a satellite from holding orbit. It rejected a request for an environmental study and set staged deployment deadlines running to 2040.",
+   "link": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf",
+   "source_name": "FCC",
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/starcloud-88000-satellites-fcc-approval-data-centres-space"
+    }
+   ],
+   "published": "2027-01-01T11:35:53+00:00",
+   "added": "2027-01-01T11:35:53+00:00",
+   "tokens": [
+    "000",
+    "88",
+    "ai",
+    "approves",
+    "center",
+    "data",
+    "fcc",
+    "orbital",
+    "plan",
+    "satellites",
+    "starcloud",
+    "up"
+   ]
+  },
+  {
+   "id": "bf02c6b498e678a3",
+   "title": "OpenAI, Anthropic, Google and others met the White House accord's Dec. 31 safety-auditor deadline",
+   "description": "The director of national intelligence said signatories of the voluntary White House accord on superintelligence hired outside auditors, named internal assurance teams and created board-level safety committees by the deadline. The accord is non-binding and was pitched as an alternative to stricter regulation.",
+   "link": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+   "source_name": "Semafor",
+   "sources": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
+    }
+   ],
+   "published": "2027-01-01T11:35:53+00:00",
+   "added": "2027-01-01T11:35:53+00:00",
+   "tokens": [
+    "31",
+    "accord",
+    "anthropic",
+    "auditor",
+    "deadline",
+    "dec",
+    "google",
+    "house",
+    "met",
+    "openai",
+    "others",
+    "safety",
+    "white"
+   ]
+  },
+  {
+   "id": "545a53be6ca147a4",
+   "title": "Anthropic engineering head apologizes for two Claude Desktop privacy incidents and promises audits",
+   "description": "Rahul Patil apologized for a device-fingerprinting test and for a pipeline that sent chat and project titles to a third-party fraud-detection vendor. Anthropic committed to vendor and data-collection audits, published privacy principles and deletion of unneeded data.",
+   "link": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+   "source_name": "Unite.AI",
+   "sources": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/anthropics-rahul-patil-apologizes-for-two-privacy-incidents"
+    }
+   ],
+   "published": "2027-01-01T11:35:53+00:00",
+   "added": "2027-01-01T11:35:53+00:00",
+   "tokens": [
+    "anthropic",
+    "apologizes",
+    "audits",
+    "claude",
+    "desktop",
+    "engineering",
+    "head",
+    "incidents",
+    "privacy",
+    "promises",
+    "two"
+   ]
+  },
+  {
+   "id": "b649b6c8ed5dd58c",
+   "title": "China plans small, early warning steps in response to US chip export law taking effect Jan. 2",
+   "description": "Chinese government advisers told Bloomberg that Beijing will start with limited measures and escalate only if the Trump administration actually implements the law. Its suspended rare-earth controls are due to lapse Jan. 10.",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/china-chip-retaliation-may-turn-on-trump-evening-briefing-americas",
+   "source_name": "Bloomberg",
+   "sources": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say"
+    }
+   ],
+   "published": "2027-01-01T11:35:53+00:00",
+   "added": "2027-01-01T11:35:53+00:00",
+   "tokens": [
+    "china",
+    "chip",
+    "early",
+    "effect",
+    "export",
+    "jan",
+    "law",
+    "plans",
+    "response",
+    "small",
+    "steps",
+    "taking",
+    "us",
+    "warning"
+   ]
+  },
+  {
+   "id": "f2b581cbbf7858d4",
+   "title": "OpenAI tells court its first Jony Ive device won't ship before end of February 2027",
+   "description": "In a filing in a trademark case brought by iyO, OpenAI said its first Ive-designed hardware will not reach customers before the end of February 2027, and it has dropped the 'io' name. Separately, Bloomberg reports Apple plans four AI devices for 2027.",
+   "link": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f",
+   "source_name": "Financial Times",
+   "sources": [
+    {
+     "name": "AI Weekly",
+     "url": "https://aiweekly.co/alerts/openais-jony-ive-donut-apple-smart-glasses-target-2027"
+    }
+   ],
+   "published": "2027-01-01T11:35:53+00:00",
+   "added": "2027-01-01T11:35:53+00:00",
+   "tokens": [
+    "2027",
+    "before",
+    "court",
+    "device",
+    "end",
+    "february",
+    "first",
+    "ive",
+    "jony",
+    "openai",
+    "ship",
+    "tells",
+    "won"
+   ]
   }
  ]
 }

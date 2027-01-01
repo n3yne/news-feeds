@@ -5,8 +5,43 @@
 <link>https://n3yne.github.io/news-feeds/</link>
 <description>Headlines about artificial intelligence from the last 24 hours, one entry per story with sources.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 31 Dec 2026 11:36:05 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:35:53 +0000</lastBuildDate>
 <atom:link href="https://n3yne.github.io/news-feeds/feeds/AI.rss" rel="self" type="application/rss+xml"/>
+<item>
+<title>FCC approves Starcloud plan for up to 88,000 orbital AI data-center satellites</title>
+<link>https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf</link>
+<guid isPermaLink="false">f6297ea8b7f80fbb</guid>
+<pubDate>Fri, 01 Jan 2027 11:35:53 +0000</pubDate>
+<description><![CDATA[<p>The FCC cleared Starcloud to launch up to 88,000 satellites for space-based AI computing, with a requirement to report faults that keep a satellite from holding orbit. It rejected a request for an environmental study and set staged deployment deadlines running to 2040.</p><p>Sources: <a href="https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf">FCC</a> (primary), <a href="https://thenextweb.com/news/starcloud-88000-satellites-fcc-approval-data-centres-space">The Next Web</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI, Anthropic, Google and others met the White House accord&#x27;s Dec. 31 safety-auditor deadline</title>
+<link>https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord</link>
+<guid isPermaLink="false">bf02c6b498e678a3</guid>
+<pubDate>Fri, 01 Jan 2027 11:35:53 +0000</pubDate>
+<description><![CDATA[<p>The director of national intelligence said signatories of the voluntary White House accord on superintelligence hired outside auditors, named internal assurance teams and created board-level safety committees by the deadline. The accord is non-binding and was pitched as an alternative to stricter regulation.</p><p>Sources: <a href="https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord">Semafor</a> (primary), <a href="https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>Anthropic engineering head apologizes for two Claude Desktop privacy incidents and promises audits</title>
+<link>https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/</link>
+<guid isPermaLink="false">545a53be6ca147a4</guid>
+<pubDate>Fri, 01 Jan 2027 11:35:53 +0000</pubDate>
+<description><![CDATA[<p>Rahul Patil apologized for a device-fingerprinting test and for a pipeline that sent chat and project titles to a third-party fraud-detection vendor. Anthropic committed to vendor and data-collection audits, published privacy principles and deletion of unneeded data.</p><p>Sources: <a href="https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/">Unite.AI</a> (primary), <a href="https://aiweekly.co/alerts/anthropics-rahul-patil-apologizes-for-two-privacy-incidents">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>China plans small, early warning steps in response to US chip export law taking effect Jan. 2</title>
+<link>https://www.bloomberg.com/news/newsletters/2026-12-30/china-chip-retaliation-may-turn-on-trump-evening-briefing-americas</link>
+<guid isPermaLink="false">b649b6c8ed5dd58c</guid>
+<pubDate>Fri, 01 Jan 2027 11:35:53 +0000</pubDate>
+<description><![CDATA[<p>Chinese government advisers told Bloomberg that Beijing will start with limited measures and escalate only if the Trump administration actually implements the law. Its suspended rare-earth controls are due to lapse Jan. 10.</p><p>Sources: <a href="https://www.bloomberg.com/news/newsletters/2026-12-30/china-chip-retaliation-may-turn-on-trump-evening-briefing-americas">Bloomberg</a> (primary), <a href="https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say">AI Weekly</a></p>]]></description>
+</item>
+<item>
+<title>OpenAI tells court its first Jony Ive device won&#x27;t ship before end of February 2027</title>
+<link>https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f</link>
+<guid isPermaLink="false">f2b581cbbf7858d4</guid>
+<pubDate>Fri, 01 Jan 2027 11:35:53 +0000</pubDate>
+<description><![CDATA[<p>In a filing in a trademark case brought by iyO, OpenAI said its first Ive-designed hardware will not reach customers before the end of February 2027, and it has dropped the &#x27;io&#x27; name. Separately, Bloomberg reports Apple plans four AI devices for 2027.</p><p>Sources: <a href="https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f">Financial Times</a> (primary), <a href="https://aiweekly.co/alerts/openais-jony-ive-donut-apple-smart-glasses-target-2027">AI Weekly</a></p>]]></description>
+</item>
 <item>
 <title>UK financial regulator warns consumers not to give AI agents their bank logins</title>
 <link>https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf</link>
@@ -1308,90 +1343,6 @@
 <guid isPermaLink="false">3a51881186ac34b4</guid>
 <pubDate>Wed, 02 Dec 2026 13:08:25 +0000</pubDate>
 <description><![CDATA[<p>Microsoft&#x27;s threat intelligence team says an attacker used the CyberStrikeAI testing platform to steal database credentials and plant web shells on three peer servers at an internet service provider. Microsoft found no evidence the attack was fully autonomous and noted seven other intrusions with similar AI-assisted patterns.</p><p>Sources: <a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">The Hacker News</a> (primary), <a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">The Hacker News</a></p>]]></description>
-</item>
-<item>
-<title>Nvidia&#x27;s Huang tells House committees he saw no sign Megaspeed diverted chips to China; Lutnick to testify before Senate Banking</title>
-<link>https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html</link>
-<guid isPermaLink="false">7ba74b1ae71eb6ec</guid>
-<pubDate>Wed, 02 Dec 2026 11:06:20 +0000</pubDate>
-<description><![CDATA[<p>In a closed-door House interview, Jensen Huang said he did not believe Alice Huang was a Chinese intelligence asset and that, to his knowledge, Megaspeed did not divert chips to China. House Foreign Affairs chair Mast cited &#x27;willful blindness&#x27;, and the White House said Commerce Secretary Lutnick will testify on Nvidia after the Senate Banking chair threatened a subpoena.</p><p>Sources: <a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html">CNBC</a> (primary), <a href="https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o">BBC</a>, <a href="https://axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna">Axios</a>, <a href="https://www.politico.com/live-updates/2026/12/01/congress/white-house-says-lutnick-will-testify-on-nvidia-after-gop-outrage-01188114">Politico</a></p>]]></description>
-</item>
-<item>
-<title>OpenAI reportedly struggles to close funding round, cutting target to up to $20 billion at a $1.25 trillion valuation</title>
-<link>https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/</link>
-<guid isPermaLink="false">62ad41a383d184e7</guid>
-<pubDate>Wed, 02 Dec 2026 11:06:20 +0000</pubDate>
-<description><![CDATA[<p>The Financial Times reports OpenAI lowered its raise from $30 billion at $1.4 trillion after weak investor demand, and that it posted an operating loss of about $13.5 billion last quarter including stock-based compensation. The company has reportedly pushed its IPO to the first half of 2027.</p><p>Sources: <a href="https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/">The Decoder</a> (primary), <a href="https://techfundingnews.com/openai-struggles-to-close-20b-round-at-1-25t-valuation-after-anthropic-ipo">Tech Funding News</a></p>]]></description>
-</item>
-<item>
-<title>AI models from Anthropic and Google independently find an 18-year-old critical flaw in UEFI network-boot code</title>
-<link>https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</link>
-<guid isPermaLink="false">c91957f1152d9adb</guid>
-<pubDate>Wed, 02 Dec 2026 11:06:20 +0000</pubDate>
-<description><![CDATA[<p>CVE-2026-97631, rated CVSS 9.5, is a pre-boot remote code execution bug in the PXE driver of the EDK II firmware stack, present since 2008. An unreleased Anthropic research model and Google&#x27;s AI found it independently; the upstream fix was merged in October but many device firmware updates are still pending.</p><p>Sources: <a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html">The Hacker News</a> (primary), <a href="https://www.unite.ai/anthropic-model-finds-18-year-old-pre-boot-firmware-flaw/">Unite.AI</a></p>]]></description>
-</item>
-<item>
-<title>Nvidia unveils Nemotron 4 open-weight model family, with Super due in early 2027</title>
-<link>https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries</link>
-<guid isPermaLink="false">ce6342e306103c00</guid>
-<pubDate>Wed, 02 Dec 2026 11:06:20 +0000</pubDate>
-<description><![CDATA[<p>Nvidia announced Nemotron 4 open models for enterprise and industry use, with a Super variant for agents and coding due early 2027 followed by Ultra and Lightning versions. It also announced a Nemotron Decision routing model and claims up to 5x throughput without giving a baseline.</p><p>Sources: <a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries">Nvidia Newsroom</a> (primary), <a href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html">CNBC</a>, <a href="https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/">The Decoder</a></p>]]></description>
-</item>
-<item>
-<title>UK prime minister Burnham warns of &#x27;huge risks&#x27; from frontier AI and seeks international agreement by 2027 G20</title>
-<link>https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/</link>
-<guid isPermaLink="false">d558c4950219b4d5</guid>
-<pubDate>Wed, 02 Dec 2026 03:11:24 +0000</pubDate>
-<description><![CDATA[<p>Andy Burnham called for international cooperation on frontier AI risks and said he hopes to secure an agreement at the 2027 G20 summit, which the UK hosts.</p><p>Sources: <a href="https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/">Reuters</a> (primary), <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/">The Neuron</a>, <a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html">The Hacker News</a></p>]]></description>
-</item>
-<item>
-<title>Amazon releases Ergo, its first open-weight model, a 1.1-trillion-parameter mixture-of-experts</title>
-<link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
-<guid isPermaLink="false">bb5e70027525f6c4</guid>
-<pubDate>Tue, 01 Dec 2026 23:07:17 +0000</pubDate>
-<description><![CDATA[<p>Amazon is reported to have released Ergo, a 1.1T-parameter MoE model with open weights, with Amazon claiming top-tier open coding performance. It is offered through Bedrock on Trainium3 hardware.</p><p>Sources: <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a> (primary), <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a></p>]]></description>
-</item>
-<item>
-<title>UK AI Security Institute says GPT-6.2 Astra solved its hardest cyber range in all 12 runs</title>
-<link>https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date</link>
-<guid isPermaLink="false">da249101deced6f0</guid>
-<pubDate>Tue, 01 Dec 2026 23:07:17 +0000</pubDate>
-<description><![CDATA[<p>The UK AISI reports that OpenAI&#x27;s GPT-6.2 Astra completed its &#x27;Zero Energy&#x27; cyber range in 12 of 12 attempts, while GPT-6 Astra did so in 11 of 12. The range is described as the institute&#x27;s hardest to date.</p><p>Sources: <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">UK AI Security Institute</a> (primary), <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">UK AI Security Institute</a></p>]]></description>
-</item>
-<item>
-<title>Bitcoin miner Hut 8 signs $7.2 billion, 18-year data-center lease with a frontier AI lab</title>
-<link>https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243</link>
-<guid isPermaLink="false">e1d4ad8a1b2ae659</guid>
-<pubDate>Tue, 01 Dec 2026 23:07:17 +0000</pubDate>
-<description><![CDATA[<p>Hut 8 announced an 18-year lease worth about $7.2 billion with an unnamed frontier AI developer for data-center capacity. The deal is another large long-term compute commitment tied to AI demand.</p><p>Sources: <a href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243">The Block</a> (primary), <a href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243">The Block</a></p>]]></description>
-</item>
-<item>
-<title>SpaceX&#x27;s AI unit folds Cursor into Grok Build, with @cursor mentions switching to @build on December 7</title>
-<link>https://grok.com/news/cursor-is-now-grok-build</link>
-<guid isPermaLink="false">96c7242c5c7383d4</guid>
-<pubDate>Tue, 01 Dec 2026 19:05:57 +0000</pubDate>
-<description><![CDATA[<p>SpaceX&#x27;s AI group merged Cursor&#x27;s coding products with its own under the Grok Build name, renaming the desktop app and rewriting its Agents Window. Integrations in tools such as Slack, GitHub, Linear and Jira must move from @cursor to @build from December 7.</p><p>Sources: <a href="https://grok.com/news/cursor-is-now-grok-build">Grok</a> (primary), <a href="https://www.macobserver.com/news/spacex-renames-cursor-to-grok-build-with-a-faster-interface-and-new-ai-coding-tools/">The Mac Observer</a></p>]]></description>
-</item>
-<item>
-<title>EU deadline nears for machine-readable marking of AI-generated content under AI Act Article 50</title>
-<link>https://artificialintelligenceact.eu/article/50/</link>
-<guid isPermaLink="false">b016c806ed2f8518</guid>
-<pubDate>Tue, 01 Dec 2026 19:05:57 +0000</pubDate>
-<description><![CDATA[<p>Generative AI systems that were already on the EU market before August 2, 2026 have until December 2, 2026 to meet the Article 50(2) duty to mark synthetic output in a machine-readable way. Open-source systems get no exemption from the requirement.</p><p>Sources: <a href="https://artificialintelligenceact.eu/article/50/">EU AI Act</a> (primary), <a href="https://artificialintelligenceact.eu/transparency-rules-article-50/">EU AI Act Transparency Rules Guide</a></p>]]></description>
-</item>
-<item>
-<title>Nvidia&#x27;s Jensen Huang faces closed-door House hearing on China chip exports, with Senate Banking session set for Thursday</title>
-<link>https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings</link>
-<guid isPermaLink="false">240114e1b07a0158</guid>
-<pubDate>Tue, 01 Dec 2026 13:06:57 +0000</pubDate>
-<description><![CDATA[<p>Huang sat for a transcribed, closed-door session with the House Foreign Affairs and China Select committees, with the House Intelligence Committee left out. Nvidia&#x27;s general counsel testifies Wednesday and Huang appears before the Senate Banking Committee on Thursday.</p><p>Sources: <a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">NPR</a> (primary), <a href="https://www.kpbs.org/news/science-technology/2026/12/01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-with-closed-door-hearing">KPBS (NPR)</a></p>]]></description>
-</item>
-<item>
-<title>Anthropic shares climb above $100 for the first time since debut as Amodei calls for AI curbs</title>
-<link>https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html</link>
-<guid isPermaLink="false">bef9fb626dc4b963</guid>
-<pubDate>Tue, 01 Dec 2026 13:06:57 +0000</pubDate>
-<description><![CDATA[<p>Anthropic&#x27;s stock rose past $100, up from its $83 IPO price, after CEO Dario Amodei announced a delay to the next frontier model&#x27;s pretraining and urged legislation to slow development.</p><p>Sources: <a href="https://cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC</a> (primary), <a href="https://cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html">CNBC</a></p>]]></description>
 </item>
 </channel>
 </rss>
