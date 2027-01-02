@@ -7768,6 +7768,141 @@
     "tells",
     "won"
    ]
+  },
+  {
+   "id": "baa8130d8f5e7424",
+   "title": "US agencies name four classes of public-key cryptography to replace first after AI-found weaknesses",
+   "description": "NSA, CISA, the DNI and NIST issued joint guidance saying frontier AI systems have turned up weaknesses in several public-key algorithm families, and urged priority upgrades for DSA, older Diffie-Hellman groups, pairing-based schemes and prime-field elliptic curves such as P-256. The agencies did not say whether the flaws are practically exploitable yet.",
+   "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "source_name": "The Record",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries"
+    }
+   ],
+   "published": "2027-01-02T11:42:35+00:00",
+   "added": "2027-01-02T11:42:35+00:00",
+   "tokens": [
+    "agencies",
+    "ai",
+    "classes",
+    "cryptography",
+    "first",
+    "found",
+    "four",
+    "key",
+    "name",
+    "public",
+    "replace",
+    "us",
+    "weaknesses"
+   ]
+  },
+  {
+   "id": "8cc70acf75a65fb3",
+   "title": "New York's RAISE Act for frontier AI developers takes effect as several other state AI laws start Jan. 1",
+   "description": "New York's frontier-model safety law became effective on Jan. 1, requiring large developers to register and report critical safety incidents within 72 hours, with penalties up to $3 million after a first violation. Other states, including Colorado, Illinois and California, also began enforcing new AI disclosure and chatbot rules at the turn of the year.",
+   "link": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+   "source_name": "Wiley",
+   "sources": [
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352"
+    }
+   ],
+   "published": "2027-01-02T11:42:35+00:00",
+   "added": "2027-01-02T11:42:35+00:00",
+   "tokens": [
+    "act",
+    "ai",
+    "developers",
+    "effect",
+    "frontier",
+    "jan",
+    "laws",
+    "other",
+    "raise",
+    "several",
+    "start",
+    "state",
+    "takes",
+    "york"
+   ]
+  },
+  {
+   "id": "806fad2eef563557",
+   "title": "Two Claude subscribers sue Anthropic in proposed class action over hidden Desktop device check",
+   "description": "A complaint filed Dec. 30 in federal court in San Francisco alleges Claude Desktop ran an undisclosed device-scanning test on paying users' computers, with 11 claims under California, Texas and Michigan law and two proposed nationwide classes. Anthropic says the test ran Dec. 15 to 27 on under 10% of eligible individual accounts and did not read chats.",
+   "link": "https://digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit",
+   "source_name": "Digital Trends",
+   "sources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+    },
+    {
+     "name": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/anthropic-sued-claude-subscribers-computer-inspections-1842237"
+    }
+   ],
+   "published": "2027-01-02T11:42:35+00:00",
+   "added": "2027-01-02T11:42:35+00:00",
+   "tokens": [
+    "action",
+    "anthropic",
+    "check",
+    "class",
+    "claude",
+    "desktop",
+    "device",
+    "hidden",
+    "proposed",
+    "subscribers",
+    "sue",
+    "two"
+   ]
+  },
+  {
+   "id": "90f724a692a382dd",
+   "title": "Igor Babuschkin's River AI releases open-weight 2.66-trillion-parameter River-1-Base model",
+   "description": "River AI, founded by an xAI co-founder, published a mixture-of-experts base model with 2.66 trillion total and about 52.8 billion active parameters and a 1M-token context window. The company says a small team trained it on 2,304 GB300 GPUs; the weights are on Hugging Face under a license requiring derivatives to keep the River name.",
+   "link": "https://river.ai/river-1-base",
+   "source_name": "River AI",
+   "sources": [
+    {
+     "name": "Let's Data Science",
+     "url": "https://letsdatascience.com/news/river-ai-releases-266t-parameter-open-weight-model-river-1-b-4b1eef1c"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/river-ai-releases-river-1-base-open-model"
+    }
+   ],
+   "published": "2027-01-02T11:42:35+00:00",
+   "added": "2027-01-02T11:42:35+00:00",
+   "tokens": [
+    "66",
+    "ai",
+    "babuschkin",
+    "base",
+    "igor",
+    "model",
+    "open",
+    "parameter",
+    "releases",
+    "river",
+    "trillion",
+    "weight"
+   ]
   }
  ]
 }
